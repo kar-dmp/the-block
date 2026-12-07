@@ -1,31 +1,35 @@
-import Box from '@mui/material/Box'
 import Link from '@mui/material/Link'
-import Typography from '@mui/material/Typography'
+import Typography, { type TypographyProps } from '@mui/material/Typography'
 import { Link as RouterLink } from 'react-router'
 import type { Vehicle } from '../../types/vehicle.ts'
 
 type VehicleCardSummaryProps = {
   vehicle: Vehicle
+  component?: 'h1' | 'h2'
+  variant?: TypographyProps['variant']
+  linked?: boolean
+  includeTrim?: boolean
 }
 
-export function VehicleCardSummary({ vehicle }: VehicleCardSummaryProps) {
-  const title = `${vehicle.year} ${vehicle.make} ${vehicle.model} ${vehicle.trim}`
+export function VehicleCardSummary({
+  vehicle,
+  component = 'h2',
+  variant = 'subtitle1',
+  linked = true,
+  includeTrim = true,
+}: VehicleCardSummaryProps) {
+  const name = `${vehicle.year} ${vehicle.make} ${vehicle.model}`
+  const title = includeTrim ? `${name} ${vehicle.trim}` : name
 
   return (
-    <Box sx={{ gridArea: 'summary', minWidth: 0 }}>
-      <Typography variant="subtitle1" component="h2">
-        <Link
-          component={RouterLink}
-          to={`/vehicles/${vehicle.id}`}
-          underline="none"
-          color="inherit"
-        >
+    <Typography variant={variant} component={component}>
+      {linked ? (
+        <Link component={RouterLink} to={`/vehicles/${vehicle.id}`} underline="none" color="inherit">
           {title}
         </Link>
-      </Typography>
-      <Typography variant="body2" color="text.secondary">
-        VIN {vehicle.vin} · {vehicle.body_style} · Lot {vehicle.lot}
-      </Typography>
-    </Box>
+      ) : (
+        title
+      )}
+    </Typography>
   )
 }

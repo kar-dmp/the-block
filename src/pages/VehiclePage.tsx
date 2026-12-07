@@ -1,5 +1,6 @@
 import { Link, useParams } from 'react-router'
-import { formatMoney, getVehicle } from '../data/vehicles.ts'
+import { VehicleDetail } from '../components/VehicleDetail/VehicleDetail.tsx'
+import { getVehicle } from '../data/vehicles.ts'
 
 export function VehiclePage() {
   const { id } = useParams()
@@ -16,26 +17,12 @@ export function VehiclePage() {
     )
   }
 
-  const bid =
-    vehicle.current_bid != null ? formatMoney(vehicle.current_bid) : 'No bids yet'
-
   return (
-    <article>
+    <>
       <p>
         <Link to="/">Back to inventory</Link>
       </p>
-      <header className="page-header">
-        <h1>
-          {vehicle.year} {vehicle.make} {vehicle.model}
-        </h1>
-        <p>
-          {vehicle.trim} · Lot {vehicle.lot} · {vehicle.selling_dealership}
-        </p>
-      </header>
-      <p className="bid">{bid}</p>
-      <p>
-        {vehicle.city}, {vehicle.province} · {vehicle.odometer_km.toLocaleString('en-CA')} km
-      </p>
-    </article>
+      <VehicleDetail key={vehicle.id} vehicle={vehicle} />
+    </>
   )
 }

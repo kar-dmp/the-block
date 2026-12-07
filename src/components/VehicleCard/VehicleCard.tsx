@@ -1,37 +1,50 @@
 import Box from '@mui/material/Box'
 import Card from '@mui/material/Card'
 import CardContent from '@mui/material/CardContent'
+import Typography from '@mui/material/Typography'
 import type { Vehicle } from '../../types/vehicle.ts'
-import { VehicleCardAuction } from './VehicleCardAuction.tsx'
-import { VehicleCardDetails } from './VehicleCardDetails.tsx'
 import { VehicleCardMedia } from './VehicleCardMedia.tsx'
 import { VehicleCardSummary } from './VehicleCardSummary.tsx'
+import { formatLocation, formatOdometer } from '../../util/vehicleDisplay.ts'
+
+export type VehicleCardLayout = 'grid' | 'list'
 
 type VehicleCardProps = {
   vehicle: Vehicle
+  layout: VehicleCardLayout
 }
 
-export function VehicleCard({ vehicle }: VehicleCardProps) {
+function VehicleCardMeta({ vehicle }: { vehicle: Vehicle }) {
   return (
-    <Card component="li">
-      <CardContent>
-        <Box
-          sx={{
-            display: 'grid',
-            gap: 2,
-            alignItems: 'start',
-            gridTemplateColumns: { xs: '1fr', sm: '280px minmax(0, 1fr) auto' },
-            gridTemplateAreas: {
-              xs: '"media" "summary" "details" "bid" "auction"',
-              sm: '"media summary bid" "media details details" "media auction auction"',
-            },
-          }}
-        >
-          <VehicleCardMedia vehicle={vehicle} />
-          <VehicleCardSummary vehicle={vehicle} />
-          <VehicleCardDetails vehicle={vehicle} />
-          <VehicleCardAuction vehicle={vehicle} />
-        </Box>
+    <Box>
+      <Typography variant="body2" color="text.secondary">
+        {vehicle.engine}
+      </Typography>
+      <Typography variant="body2" color="text.secondary">
+        {formatOdometer(vehicle)}
+      </Typography>
+      <Typography variant="body2" color="text.secondary">
+        {formatLocation(vehicle)}
+      </Typography>
+    </Box>
+  )
+}
+
+export function VehicleCard({ vehicle, layout }: VehicleCardProps) {
+  return (
+    <Card
+      component="li"
+      sx={{
+        overflow: 'hidden',
+        height: layout === 'grid' ? '100%' : undefined,
+        display: 'flex',
+        flexDirection: layout === 'grid' ? 'column' : { xs: 'column', sm: 'row' },
+      }}
+    >
+      <VehicleCardMedia vehicle={vehicle} layout={layout} />
+      <CardContent sx={{ flex: 1, minWidth: 0 }}>
+        <VehicleCardSummary vehicle={vehicle} />
+        <VehicleCardMeta vehicle={vehicle} />
       </CardContent>
     </Card>
   )

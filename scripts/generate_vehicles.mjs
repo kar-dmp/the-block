@@ -483,7 +483,9 @@ function formatLocalDateTime(date) {
 
 function generateAuctionStart() {
   const base = new Date();
-  base.setDate(base.getDate() + 1 + randInt(0, 6));
+  // base.setDate(base.getDate() + 1 + randInt(0, 6));
+  // for testing, autions are allowed to start the day prior to present
+  base.setDate(base.getDate() - 1 + randInt(0, 6));
   base.setHours(choice(AUCTION_HOURS), 0, 0, 0);
   return formatLocalDateTime(base);
 }

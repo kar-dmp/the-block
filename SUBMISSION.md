@@ -51,13 +51,15 @@ What would you add, improve, or change?
 1. Scafforld basic project
     - Project must have ability to: Build, Test, Deploy
 2. Outline the UI components based off the data
-
-#0a1b60
-#00448f
-#006db1
-#0095c2
-#00bdc1
-#00e3b5
+    - Vehicle Card
+        - Vehicle Card Summary
+        - Vehicle Card Media
+3. Static Search to query data
+    - TODO filter function
+    - ability to hit enter on your search, then lists results in relevance
+4. Details Page
+5. Bid Flow
+    - User cannot bid until auction starts
 
 
 At a minimum, we want to see:

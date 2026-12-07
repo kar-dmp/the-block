@@ -1,6 +1,6 @@
 [
   {
-    "id": "cccd9c25-c64e-4585-a675-c20861afbb59",
+    "id": "a055d8a6-0a3e-4e13-88e4-e1c7e6079dfc",
     "vin": "CG2UAF4T8LRBBVWJY",
     "year": 2025,
     "make": "Mazda",
@@ -20,7 +20,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Mississauga",
-    "auction_start": "2026-12-13T19:00:00",
+    "auction_start": "2026-12-11T19:00:00",
     "starting_bid": 20500,
     "reserve_price": 29000,
     "buy_now_price": null,
@@ -36,7 +36,7 @@
     "bid_count": 11
   },
   {
-    "id": "b3cae836-246b-401a-8b38-4932327ab2ac",
+    "id": "df56ca9a-74aa-4f51-a456-456ef118d525",
     "vin": "D9V7RWMW31KR4Z96R",
     "year": 2019,
     "make": "Chevrolet",
@@ -59,7 +59,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "London",
-    "auction_start": "2026-12-08T17:00:00",
+    "auction_start": "2026-12-06T17:00:00",
     "starting_bid": 9500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -77,7 +77,7 @@
     "bid_count": 13
   },
   {
-    "id": "3b32980a-de68-4d71-926a-45c7eeab70df",
+    "id": "eb367d99-b639-4a7f-aa08-1e4f1e3eaf13",
     "vin": "56GWTGB07KKMAH9V9",
     "year": 2017,
     "make": "Volkswagen",
@@ -100,7 +100,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Markham",
-    "auction_start": "2026-12-11T12:00:00",
+    "auction_start": "2026-12-09T12:00:00",
     "starting_bid": 8500,
     "reserve_price": 10500,
     "buy_now_price": null,
@@ -117,7 +117,7 @@
     "bid_count": 1
   },
   {
-    "id": "9a450ba1-82be-41cd-9b1d-3d24709fe05a",
+    "id": "b5d36e8f-caa4-4b20-a093-eaa0488de98e",
     "vin": "73RF5U464EX3GNV9T",
     "year": 2023,
     "make": "Ram",
@@ -139,7 +139,7 @@
     "title_status": "clean",
     "province": "British Columbia",
     "city": "Surrey",
-    "auction_start": "2026-12-13T09:00:00",
+    "auction_start": "2026-12-11T09:00:00",
     "starting_bid": 26500,
     "reserve_price": 41000,
     "buy_now_price": 51500,
@@ -156,7 +156,7 @@
     "bid_count": 9
   },
   {
-    "id": "68c5a693-0982-44b2-a2f0-70fc4c9ad425",
+    "id": "20a408ff-7b81-45a3-af92-5baa98e5cc95",
     "vin": "86S0EKEB2RV032GYU",
     "year": 2023,
     "make": "Ford",
@@ -176,7 +176,7 @@
     "title_status": "clean",
     "province": "British Columbia",
     "city": "Burnaby",
-    "auction_start": "2026-12-11T14:00:00",
+    "auction_start": "2026-12-09T14:00:00",
     "starting_bid": 18000,
     "reserve_price": null,
     "buy_now_price": 33500,
@@ -193,7 +193,7 @@
     "bid_count": 2
   },
   {
-    "id": "9a9dc3fd-251e-4e91-9e34-a2bc77d51e77",
+    "id": "410b15d7-86ed-4606-a0ab-7c3d4fbdbe8c",
     "vin": "FCDBJZZV9APMK4UG8",
     "year": 2021,
     "make": "BMW",
@@ -220,7 +220,7 @@
     "title_status": "salvage",
     "province": "British Columbia",
     "city": "Kelowna",
-    "auction_start": "2026-12-11T19:00:00",
+    "auction_start": "2026-12-09T19:00:00",
     "starting_bid": 10500,
     "reserve_price": 14500,
     "buy_now_price": null,
@@ -237,7 +237,7 @@
     "bid_count": 0
   },
   {
-    "id": "9726c366-43d6-4517-ae26-cb08e478805b",
+    "id": "660ba435-fd41-4646-b9c5-2b1b40130689",
     "vin": "MU4X5ZEK9TKX210G4",
     "year": 2024,
     "make": "Subaru",
@@ -257,7 +257,7 @@
     "title_status": "clean",
     "province": "British Columbia",
     "city": "Burnaby",
-    "auction_start": "2026-12-11T09:00:00",
+    "auction_start": "2026-12-09T09:00:00",
     "starting_bid": 22000,
     "reserve_price": 29500,
     "buy_now_price": null,
@@ -273,7 +273,7 @@
     "bid_count": 0
   },
   {
-    "id": "076b30e0-9659-4e6a-94e6-791e2c37c485",
+    "id": "e51538f3-6a8a-45b7-8f17-77d3afb45af6",
     "vin": "0UTWD2Z71BBMHH9W4",
     "year": 2020,
     "make": "Jeep",
@@ -299,7 +299,7 @@
     "title_status": "rebuilt",
     "province": "Ontario",
     "city": "Windsor",
-    "auction_start": "2026-12-08T17:00:00",
+    "auction_start": "2026-12-06T17:00:00",
     "starting_bid": 15000,
     "reserve_price": 18000,
     "buy_now_price": null,
@@ -315,7 +315,7 @@
     "bid_count": 9
   },
   {
-    "id": "5c4963dc-1f58-4705-9474-ed56da84f5e0",
+    "id": "06516d0c-c245-48dd-a4e1-d52ac54c09aa",
     "vin": "7U1B8WKB302J5SGYT",
     "year": 2024,
     "make": "Tesla",
@@ -335,7 +335,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Ottawa",
-    "auction_start": "2026-12-08T10:00:00",
+    "auction_start": "2026-12-06T10:00:00",
     "starting_bid": 27000,
     "reserve_price": null,
     "buy_now_price": null,
@@ -350,7 +350,7 @@
     "bid_count": 12
   },
   {
-    "id": "951eb14b-d0eb-403e-9327-c39cb7276ecb",
+    "id": "693ee85f-bd44-4cd6-b2ca-ec22b529712b",
     "vin": "3BWVSTSR5A0AZGN07",
     "year": 2021,
     "make": "Chevrolet",
@@ -376,7 +376,7 @@
     "title_status": "clean",
     "province": "Alberta",
     "city": "Edmonton",
-    "auction_start": "2026-12-14T14:00:00",
+    "auction_start": "2026-12-12T14:00:00",
     "starting_bid": 9000,
     "reserve_price": 13500,
     "buy_now_price": 17000,
@@ -393,7 +393,7 @@
     "bid_count": 0
   },
   {
-    "id": "27102563-8e2c-4b9b-aa9a-fa5470714592",
+    "id": "4fd95759-86bd-4546-8205-345ff54827bf",
     "vin": "FC9BT5Z234R7YJFN0",
     "year": 2020,
     "make": "Kia",
@@ -419,7 +419,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Sherbrooke",
-    "auction_start": "2026-12-09T16:00:00",
+    "auction_start": "2026-12-07T16:00:00",
     "starting_bid": 15000,
     "reserve_price": null,
     "buy_now_price": null,
@@ -437,7 +437,7 @@
     "bid_count": 0
   },
   {
-    "id": "7ebe2614-1e59-4d75-9357-3ac616ce3abf",
+    "id": "47b6453c-9507-44b3-9a6d-88c63d8a3cec",
     "vin": "4NWF9FZ05VX62ABD7",
     "year": 2020,
     "make": "Mazda",
@@ -461,7 +461,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Sherbrooke",
-    "auction_start": "2026-12-11T09:00:00",
+    "auction_start": "2026-12-09T09:00:00",
     "starting_bid": 8500,
     "reserve_price": 12500,
     "buy_now_price": null,
@@ -478,7 +478,7 @@
     "bid_count": 0
   },
   {
-    "id": "e3d9b3f5-aa0f-471b-9d41-ad4e39aa51fb",
+    "id": "79c8d7e5-568a-4ddf-baa8-7cd467a3fb8a",
     "vin": "MY96ZM7T9HEL9T9AY",
     "year": 2020,
     "make": "Mazda",
@@ -501,7 +501,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Quebec City",
-    "auction_start": "2026-12-09T20:00:00",
+    "auction_start": "2026-12-07T20:00:00",
     "starting_bid": 14000,
     "reserve_price": 20000,
     "buy_now_price": null,
@@ -518,7 +518,7 @@
     "bid_count": 0
   },
   {
-    "id": "ac339826-c59d-4ada-b2b3-2e3bea68ecc4",
+    "id": "92bbdfca-8415-49a4-9283-c96108a6ea89",
     "vin": "PFA0NLAE6KBS0E0HK",
     "year": 2021,
     "make": "Nissan",
@@ -541,7 +541,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Sherbrooke",
-    "auction_start": "2026-12-10T16:00:00",
+    "auction_start": "2026-12-08T16:00:00",
     "starting_bid": 14500,
     "reserve_price": 21500,
     "buy_now_price": null,
@@ -558,7 +558,7 @@
     "bid_count": 0
   },
   {
-    "id": "0ee6868c-66ac-410c-9300-e7d55eb80c00",
+    "id": "20533e1b-3832-4ba3-b1ff-43f5235fe0e9",
     "vin": "U66CH7N05RLNMY56H",
     "year": 2018,
     "make": "GMC",
@@ -584,7 +584,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Toronto",
-    "auction_start": "2026-12-11T17:00:00",
+    "auction_start": "2026-12-09T17:00:00",
     "starting_bid": 12000,
     "reserve_price": 17500,
     "buy_now_price": null,
@@ -601,7 +601,7 @@
     "bid_count": 0
   },
   {
-    "id": "ec95acad-a460-4983-98ef-a2ac6a860a9b",
+    "id": "950d323c-9f2a-43b2-abfa-be34b78120f3",
     "vin": "VCX5G4H94PAPBNSPA",
     "year": 2018,
     "make": "Ram",
@@ -625,7 +625,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Kitchener",
-    "auction_start": "2026-12-09T10:00:00",
+    "auction_start": "2026-12-07T10:00:00",
     "starting_bid": 14500,
     "reserve_price": 24500,
     "buy_now_price": null,
@@ -643,7 +643,7 @@
     "bid_count": 18
   },
   {
-    "id": "6f83190a-920c-432e-bc68-81bc8f9c9d74",
+    "id": "690043c6-66ee-47c3-8854-18475e2117f5",
     "vin": "XZ3A4HUN0K69VGB3B",
     "year": 2026,
     "make": "Subaru",
@@ -663,7 +663,7 @@
     "title_status": "clean",
     "province": "Manitoba",
     "city": "Brandon",
-    "auction_start": "2026-12-14T20:00:00",
+    "auction_start": "2026-12-12T20:00:00",
     "starting_bid": 18000,
     "reserve_price": null,
     "buy_now_price": null,
@@ -678,7 +678,7 @@
     "bid_count": 0
   },
   {
-    "id": "30cc4b04-4325-4f7a-bc0b-9034a07ec355",
+    "id": "53855ad3-1e46-4613-af90-f8525e2e04cd",
     "vin": "R0CXYY5542ESYPG97",
     "year": 2019,
     "make": "Ford",
@@ -702,7 +702,7 @@
     "title_status": "salvage",
     "province": "Ontario",
     "city": "Barrie",
-    "auction_start": "2026-12-14T10:00:00",
+    "auction_start": "2026-12-12T10:00:00",
     "starting_bid": 4000,
     "reserve_price": 5500,
     "buy_now_price": null,
@@ -718,7 +718,7 @@
     "bid_count": 0
   },
   {
-    "id": "c80b24de-333d-4ac1-859d-f3608313bc10",
+    "id": "f944dc86-05c9-4f26-b3d4-43266997b5a6",
     "vin": "MYWK251Y4NW9KPPKZ",
     "year": 2021,
     "make": "GMC",
@@ -740,7 +740,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Mississauga",
-    "auction_start": "2026-12-12T18:00:00",
+    "auction_start": "2026-12-10T18:00:00",
     "starting_bid": 20500,
     "reserve_price": 32500,
     "buy_now_price": null,
@@ -756,7 +756,7 @@
     "bid_count": 14
   },
   {
-    "id": "91342f6c-2b7a-49cb-9181-64d9cf48c192",
+    "id": "b52e8f39-defe-414b-8f1a-c725b3c2cddd",
     "vin": "3J4NJB018TJXXK63X",
     "year": 2025,
     "make": "Nissan",
@@ -776,7 +776,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Mississauga",
-    "auction_start": "2026-12-14T13:00:00",
+    "auction_start": "2026-12-12T13:00:00",
     "starting_bid": 13500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -794,7 +794,7 @@
     "bid_count": 0
   },
   {
-    "id": "7bdc56d3-47c7-43ce-bb3a-ef7dd782256b",
+    "id": "88067d51-3b35-4b1d-aec7-8ea0d0b3c7b9",
     "vin": "K9YJLGH69YN1FWSWM",
     "year": 2025,
     "make": "GMC",
@@ -814,7 +814,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Montreal",
-    "auction_start": "2026-12-11T16:00:00",
+    "auction_start": "2026-12-09T16:00:00",
     "starting_bid": 49000,
     "reserve_price": 61000,
     "buy_now_price": 68500,
@@ -830,7 +830,7 @@
     "bid_count": 0
   },
   {
-    "id": "6cf97add-1f5f-4856-a1a0-bf28ee8d5786",
+    "id": "a1ee03f8-40f3-4d26-b04a-87e69859f455",
     "vin": "CJH3SEKX718T5705M",
     "year": 2022,
     "make": "Subaru",
@@ -853,7 +853,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Quebec City",
-    "auction_start": "2026-12-11T16:00:00",
+    "auction_start": "2026-12-09T16:00:00",
     "starting_bid": 17500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -870,7 +870,7 @@
     "bid_count": 1
   },
   {
-    "id": "dfe0908b-1786-4972-8b31-b1f4d94c82ae",
+    "id": "81b5d4ae-b4cf-4290-8ddf-d1d5fb057828",
     "vin": "NG1GZH2K0EG88ML61",
     "year": 2023,
     "make": "Nissan",
@@ -890,7 +890,7 @@
     "title_status": "clean",
     "province": "Alberta",
     "city": "Airdrie",
-    "auction_start": "2026-12-09T15:00:00",
+    "auction_start": "2026-12-07T15:00:00",
     "starting_bid": 18000,
     "reserve_price": 24000,
     "buy_now_price": null,
@@ -905,7 +905,7 @@
     "bid_count": 0
   },
   {
-    "id": "69a7fc5d-169e-445a-8d23-916cfa484368",
+    "id": "96d3de85-4188-42ae-bee9-665af392b68f",
     "vin": "4CBXNEX52CBGJ76PT",
     "year": 2025,
     "make": "Subaru",
@@ -925,7 +925,7 @@
     "title_status": "clean",
     "province": "Alberta",
     "city": "Edmonton",
-    "auction_start": "2026-12-09T12:00:00",
+    "auction_start": "2026-12-07T12:00:00",
     "starting_bid": 31000,
     "reserve_price": 40000,
     "buy_now_price": null,
@@ -941,7 +941,7 @@
     "bid_count": 0
   },
   {
-    "id": "2b29fe76-52f4-40a0-8b6e-584cf29b6cbb",
+    "id": "0b3369f0-e8b0-4afe-b182-eb898d5ceb41",
     "vin": "R75XPXH71Z4UXMYVJ",
     "year": 2026,
     "make": "Hyundai",
@@ -963,7 +963,7 @@
     "title_status": "rebuilt",
     "province": "Quebec",
     "city": "Laval",
-    "auction_start": "2026-12-10T14:00:00",
+    "auction_start": "2026-12-08T14:00:00",
     "starting_bid": 12500,
     "reserve_price": 18500,
     "buy_now_price": null,
@@ -978,7 +978,7 @@
     "bid_count": 1
   },
   {
-    "id": "8132b973-47a4-4252-9638-5c3496853fde",
+    "id": "0ab8c47f-57d5-4057-9527-8b881dabd77a",
     "vin": "XNHZ77236GGE70SVK",
     "year": 2018,
     "make": "Hyundai",
@@ -1001,7 +1001,7 @@
     "title_status": "clean",
     "province": "Alberta",
     "city": "Edmonton",
-    "auction_start": "2026-12-10T13:00:00",
+    "auction_start": "2026-12-08T13:00:00",
     "starting_bid": 7500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -1019,7 +1019,7 @@
     "bid_count": 0
   },
   {
-    "id": "74c904d3-b911-4007-9a82-f910e6f1057f",
+    "id": "af2a26da-e2ff-4a7c-8d13-6bc22617e462",
     "vin": "7X1KFBA20BCKTRD18",
     "year": 2016,
     "make": "Jeep",
@@ -1044,7 +1044,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "London",
-    "auction_start": "2026-12-10T10:00:00",
+    "auction_start": "2026-12-08T10:00:00",
     "starting_bid": 12500,
     "reserve_price": 15500,
     "buy_now_price": 19500,
@@ -1061,7 +1061,7 @@
     "bid_count": 14
   },
   {
-    "id": "50c67180-4df9-4583-b14a-7005858ca0ad",
+    "id": "d85f6dee-3722-42d8-bcee-759709ba05f0",
     "vin": "PPD3ZF776RK0HGY7N",
     "year": 2017,
     "make": "Kia",
@@ -1084,7 +1084,7 @@
     "title_status": "clean",
     "province": "Saskatchewan",
     "city": "Saskatoon",
-    "auction_start": "2026-12-14T13:00:00",
+    "auction_start": "2026-12-12T13:00:00",
     "starting_bid": 4000,
     "reserve_price": null,
     "buy_now_price": null,
@@ -1100,7 +1100,7 @@
     "bid_count": 0
   },
   {
-    "id": "3c9aa6a9-5c62-4fb6-a50f-603d6ca39406",
+    "id": "399935e8-2c38-4fe1-a40c-8a6ec678c688",
     "vin": "82VGRF6858JF0VDFU",
     "year": 2021,
     "make": "Tesla",
@@ -1120,7 +1120,7 @@
     "title_status": "rebuilt",
     "province": "British Columbia",
     "city": "Victoria",
-    "auction_start": "2026-12-14T15:00:00",
+    "auction_start": "2026-12-12T15:00:00",
     "starting_bid": 17000,
     "reserve_price": null,
     "buy_now_price": 28500,
@@ -1137,7 +1137,7 @@
     "bid_count": 0
   },
   {
-    "id": "689d6cd7-7de1-4e55-bf9d-e977d4e0d9cf",
+    "id": "a71fd7b0-db75-4769-9c53-c804ddf090b5",
     "vin": "LV1G87BM8UHB382GL",
     "year": 2018,
     "make": "Ram",
@@ -1162,7 +1162,7 @@
     "title_status": "salvage",
     "province": "Quebec",
     "city": "Montreal",
-    "auction_start": "2026-12-09T20:00:00",
+    "auction_start": "2026-12-07T20:00:00",
     "starting_bid": 6000,
     "reserve_price": null,
     "buy_now_price": null,
@@ -1178,7 +1178,7 @@
     "bid_count": 0
   },
   {
-    "id": "0c2c1335-8d1d-48b8-a1b5-fa03618ec887",
+    "id": "7da90587-4167-48e1-a78a-fc0df650327b",
     "vin": "D4LLZSME6W00ALSZD",
     "year": 2018,
     "make": "Tesla",
@@ -1203,7 +1203,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Kitchener",
-    "auction_start": "2026-12-13T16:00:00",
+    "auction_start": "2026-12-11T16:00:00",
     "starting_bid": 10000,
     "reserve_price": 19000,
     "buy_now_price": null,
@@ -1219,7 +1219,7 @@
     "bid_count": 14
   },
   {
-    "id": "f3ba658e-a09f-4a41-9dd6-c86b6396a076",
+    "id": "c316f54f-799b-4184-8995-31dea787da05",
     "vin": "7T7F490H86TVKD48A",
     "year": 2016,
     "make": "Nissan",
@@ -1242,7 +1242,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Vaughan",
-    "auction_start": "2026-12-11T17:00:00",
+    "auction_start": "2026-12-09T17:00:00",
     "starting_bid": 5500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -1260,7 +1260,7 @@
     "bid_count": 16
   },
   {
-    "id": "16303794-dc54-430e-8ba7-f5484676e4d1",
+    "id": "0c058a44-73db-4f6a-be33-0d2a6413c20d",
     "vin": "NXSCX8FB93HBVZT2C",
     "year": 2023,
     "make": "Mazda",
@@ -1282,7 +1282,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Kitchener",
-    "auction_start": "2026-12-08T20:00:00",
+    "auction_start": "2026-12-06T20:00:00",
     "starting_bid": 13500,
     "reserve_price": 22000,
     "buy_now_price": null,
@@ -1299,7 +1299,7 @@
     "bid_count": 0
   },
   {
-    "id": "63f9eade-2a07-4f31-9c1f-e528f10a4bfa",
+    "id": "9e86a025-d69d-4a81-9f5f-713bf7ba24a2",
     "vin": "XCKUDEG41F1RLBWY0",
     "year": 2022,
     "make": "Subaru",
@@ -1323,7 +1323,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Windsor",
-    "auction_start": "2026-12-13T10:00:00",
+    "auction_start": "2026-12-11T10:00:00",
     "starting_bid": 11500,
     "reserve_price": 20500,
     "buy_now_price": null,
@@ -1339,7 +1339,7 @@
     "bid_count": 0
   },
   {
-    "id": "524b9786-2ddb-420a-a9d1-144e33a9353d",
+    "id": "78cdcd20-393a-403c-b00e-92024f72bec7",
     "vin": "RKTM6KJ35G0LZX7PG",
     "year": 2020,
     "make": "Toyota",
@@ -1359,7 +1359,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Sherbrooke",
-    "auction_start": "2026-12-13T18:00:00",
+    "auction_start": "2026-12-11T18:00:00",
     "starting_bid": 9000,
     "reserve_price": null,
     "buy_now_price": null,
@@ -1376,7 +1376,7 @@
     "bid_count": 8
   },
   {
-    "id": "32bef0af-9179-4fea-9ea6-cddb56a6b786",
+    "id": "0970504c-7422-412f-b41e-61240ccb41be",
     "vin": "3B60YA8F0FG85JBA9",
     "year": 2016,
     "make": "Jeep",
@@ -1400,7 +1400,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Vaughan",
-    "auction_start": "2026-12-14T13:00:00",
+    "auction_start": "2026-12-12T13:00:00",
     "starting_bid": 8500,
     "reserve_price": 12000,
     "buy_now_price": 14000,
@@ -1416,7 +1416,7 @@
     "bid_count": 17
   },
   {
-    "id": "20509b46-4dae-4a14-b1b6-974e59507bcf",
+    "id": "146c7885-50a4-4bc2-b0ea-80f3b395fe1a",
     "vin": "PYZS55D894GTLTZTK",
     "year": 2018,
     "make": "Nissan",
@@ -1441,7 +1441,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Gatineau",
-    "auction_start": "2026-12-11T10:00:00",
+    "auction_start": "2026-12-09T10:00:00",
     "starting_bid": 6000,
     "reserve_price": 10000,
     "buy_now_price": null,
@@ -1459,7 +1459,7 @@
     "bid_count": 5
   },
   {
-    "id": "155b97e2-245d-41d4-bc72-eee67c315bdc",
+    "id": "ebcbc0f5-9fa9-4c9e-afd3-c6d24ffda64b",
     "vin": "7NGFG1K91R4ZXR6BY",
     "year": 2017,
     "make": "Ford",
@@ -1484,7 +1484,7 @@
     "title_status": "rebuilt",
     "province": "Alberta",
     "city": "Edmonton",
-    "auction_start": "2026-12-14T19:00:00",
+    "auction_start": "2026-12-12T19:00:00",
     "starting_bid": 5500,
     "reserve_price": 9000,
     "buy_now_price": null,
@@ -1500,7 +1500,7 @@
     "bid_count": 5
   },
   {
-    "id": "81d3e6cd-e045-42d9-8588-55ecc1682c09",
+    "id": "4fe6ce2c-bd3b-47cb-8db7-9b12f4fd566c",
     "vin": "ZLE7EHEJ7AY78VHXH",
     "year": 2019,
     "make": "Chevrolet",
@@ -1526,7 +1526,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Laval",
-    "auction_start": "2026-12-09T13:00:00",
+    "auction_start": "2026-12-07T13:00:00",
     "starting_bid": 6500,
     "reserve_price": 10000,
     "buy_now_price": null,
@@ -1541,7 +1541,7 @@
     "bid_count": 0
   },
   {
-    "id": "5d246bef-cc50-4157-8f3e-b0b2a402ed0a",
+    "id": "b6933ed1-ab0d-41b6-b15e-995ec9960c1e",
     "vin": "LJS99SU10DAE5U6NH",
     "year": 2022,
     "make": "Nissan",
@@ -1561,7 +1561,7 @@
     "title_status": "clean",
     "province": "Nova Scotia",
     "city": "Dartmouth",
-    "auction_start": "2026-12-11T12:00:00",
+    "auction_start": "2026-12-09T12:00:00",
     "starting_bid": 15500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -1578,7 +1578,7 @@
     "bid_count": 0
   },
   {
-    "id": "29b01226-3f45-4fd8-8c39-df5491cab69b",
+    "id": "89790c2c-d6f5-442a-bdd3-6f5b0679ac7a",
     "vin": "XXFSLCZ80H2E74NJ9",
     "year": 2022,
     "make": "Hyundai",
@@ -1602,7 +1602,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Kitchener",
-    "auction_start": "2026-12-08T12:00:00",
+    "auction_start": "2026-12-06T12:00:00",
     "starting_bid": 15500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -1619,7 +1619,7 @@
     "bid_count": 0
   },
   {
-    "id": "88c09a2e-80cd-4c52-9709-3c89104b2a91",
+    "id": "d828225b-0115-4368-bb92-f11ada32e750",
     "vin": "4CJYUZS54GRG9BXZZ",
     "year": 2025,
     "make": "Mazda",
@@ -1639,7 +1639,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "London",
-    "auction_start": "2026-12-10T11:00:00",
+    "auction_start": "2026-12-08T11:00:00",
     "starting_bid": 23000,
     "reserve_price": null,
     "buy_now_price": null,
@@ -1656,7 +1656,7 @@
     "bid_count": 0
   },
   {
-    "id": "041a38ed-62a0-4213-92d1-914c6c5f4910",
+    "id": "b743b35a-85a5-4d29-bb47-915d89506469",
     "vin": "7H56HBSE9BKWU39LU",
     "year": 2016,
     "make": "Kia",
@@ -1679,7 +1679,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Vaughan",
-    "auction_start": "2026-12-08T17:00:00",
+    "auction_start": "2026-12-06T17:00:00",
     "starting_bid": 5000,
     "reserve_price": 6500,
     "buy_now_price": 7000,
@@ -1695,7 +1695,7 @@
     "bid_count": 0
   },
   {
-    "id": "90d5ab11-ea93-4416-a01a-ea7a4809f703",
+    "id": "03645928-685d-42a9-90fd-9ffa3d00502a",
     "vin": "6SXGWHG43XW8ZA75V",
     "year": 2022,
     "make": "Mazda",
@@ -1715,7 +1715,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Brampton",
-    "auction_start": "2026-12-11T15:00:00",
+    "auction_start": "2026-12-09T15:00:00",
     "starting_bid": 9500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -1733,7 +1733,7 @@
     "bid_count": 0
   },
   {
-    "id": "6d94e5d6-5254-422c-a8c2-e9e74eae0905",
+    "id": "f1c9fcc9-79f8-4f7b-ad3d-06ad3d22121e",
     "vin": "YGYZ7DLZ6N02CM9LD",
     "year": 2026,
     "make": "Jeep",
@@ -1753,7 +1753,7 @@
     "title_status": "clean",
     "province": "Alberta",
     "city": "Edmonton",
-    "auction_start": "2026-12-14T15:00:00",
+    "auction_start": "2026-12-12T15:00:00",
     "starting_bid": 33000,
     "reserve_price": null,
     "buy_now_price": null,
@@ -1770,7 +1770,7 @@
     "bid_count": 0
   },
   {
-    "id": "0beb898a-e82d-4969-a737-269064c2be31",
+    "id": "3efee0df-a35e-4206-b6c3-674965c7a032",
     "vin": "A31YZLJL14TE9RAMC",
     "year": 2023,
     "make": "Kia",
@@ -1792,7 +1792,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "London",
-    "auction_start": "2026-12-08T14:00:00",
+    "auction_start": "2026-12-06T14:00:00",
     "starting_bid": 13000,
     "reserve_price": 16500,
     "buy_now_price": null,
@@ -1808,7 +1808,7 @@
     "bid_count": 0
   },
   {
-    "id": "536cc742-f884-4b1e-8f44-3e1ce67d680d",
+    "id": "4d1b7fb6-2858-4953-96d6-c5864065300c",
     "vin": "9DAX8BWE9ZPKZ5S8E",
     "year": 2025,
     "make": "Honda",
@@ -1828,7 +1828,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Sherbrooke",
-    "auction_start": "2026-12-13T15:00:00",
+    "auction_start": "2026-12-11T15:00:00",
     "starting_bid": 26500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -1845,7 +1845,7 @@
     "bid_count": 0
   },
   {
-    "id": "aec7a9ab-63fe-4401-af38-2a948c756f04",
+    "id": "2c94df64-504d-40a8-bdc4-b871a64cdede",
     "vin": "BC5YPRKP5FUEEHKGN",
     "year": 2024,
     "make": "Subaru",
@@ -1865,7 +1865,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Barrie",
-    "auction_start": "2026-12-10T12:00:00",
+    "auction_start": "2026-12-08T12:00:00",
     "starting_bid": 17000,
     "reserve_price": 21500,
     "buy_now_price": null,
@@ -1880,7 +1880,7 @@
     "bid_count": 0
   },
   {
-    "id": "30f1f070-7c23-4975-9584-03ddaf6bcd41",
+    "id": "599fef43-4aa9-4539-be5e-78c74caf0d23",
     "vin": "G0UCL53H58NSTV433",
     "year": 2025,
     "make": "Nissan",
@@ -1902,7 +1902,7 @@
     "title_status": "clean",
     "province": "Alberta",
     "city": "Lethbridge",
-    "auction_start": "2026-12-13T18:00:00",
+    "auction_start": "2026-12-11T18:00:00",
     "starting_bid": 19500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -1918,7 +1918,7 @@
     "bid_count": 0
   },
   {
-    "id": "8daec9c2-3a6d-4027-9de6-af64a3a4b28d",
+    "id": "e538c9e8-77bb-4398-b436-e6a16367a923",
     "vin": "BMYB60NH9EHLCZJ0R",
     "year": 2018,
     "make": "Mazda",
@@ -1943,7 +1943,7 @@
     "title_status": "salvage",
     "province": "Quebec",
     "city": "Quebec City",
-    "auction_start": "2026-12-13T17:00:00",
+    "auction_start": "2026-12-11T17:00:00",
     "starting_bid": 3000,
     "reserve_price": null,
     "buy_now_price": null,
@@ -1961,7 +1961,7 @@
     "bid_count": 0
   },
   {
-    "id": "a5c0cde9-6811-46b6-a34a-6f8ca207736e",
+    "id": "65a284db-81fe-4e95-b2dd-7e4ccbc88cef",
     "vin": "6LN1B7KN0V2N7KV60",
     "year": 2017,
     "make": "Nissan",
@@ -1984,7 +1984,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Hamilton",
-    "auction_start": "2026-12-12T19:00:00",
+    "auction_start": "2026-12-10T19:00:00",
     "starting_bid": 5500,
     "reserve_price": 9000,
     "buy_now_price": 11000,
@@ -2001,7 +2001,7 @@
     "bid_count": 6
   },
   {
-    "id": "573b67b5-3b97-4054-b4ec-fb6760fcbc46",
+    "id": "995a6b64-f4cf-4f08-b77a-281120d0dc99",
     "vin": "41WAJZMW9ST5PPTK3",
     "year": 2018,
     "make": "Volkswagen",
@@ -2025,7 +2025,7 @@
     "title_status": "clean",
     "province": "British Columbia",
     "city": "Kelowna",
-    "auction_start": "2026-12-11T18:00:00",
+    "auction_start": "2026-12-09T18:00:00",
     "starting_bid": 8500,
     "reserve_price": null,
     "buy_now_price": 15000,
@@ -2041,7 +2041,7 @@
     "bid_count": 0
   },
   {
-    "id": "03fab404-c6a2-41e3-b7bb-b56401768dc6",
+    "id": "3a6860c6-dbfa-4e6a-a2b9-cd985996ae9f",
     "vin": "N9BGYF358ACY47DL1",
     "year": 2016,
     "make": "Subaru",
@@ -2067,7 +2067,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Windsor",
-    "auction_start": "2026-12-08T14:00:00",
+    "auction_start": "2026-12-06T14:00:00",
     "starting_bid": 6000,
     "reserve_price": 8500,
     "buy_now_price": 10000,
@@ -2083,7 +2083,7 @@
     "bid_count": 0
   },
   {
-    "id": "c7ffde92-e33a-4262-a54e-e0bd954491cd",
+    "id": "cac3fa39-e099-4c0b-aec4-5d5af6646b7e",
     "vin": "KGDBD8DM827UDYY6V",
     "year": 2025,
     "make": "Subaru",
@@ -2106,7 +2106,7 @@
     "title_status": "rebuilt",
     "province": "Alberta",
     "city": "Edmonton",
-    "auction_start": "2026-12-08T15:00:00",
+    "auction_start": "2026-12-06T15:00:00",
     "starting_bid": 11000,
     "reserve_price": 15000,
     "buy_now_price": null,
@@ -2121,7 +2121,7 @@
     "bid_count": 18
   },
   {
-    "id": "a44e9c22-7f51-4648-9b04-751af079f6c6",
+    "id": "39e531ed-e1e9-4ba1-a48e-7ddd398e2a54",
     "vin": "HZU0U29D1X9ND2EBG",
     "year": 2020,
     "make": "BMW",
@@ -2146,7 +2146,7 @@
     "title_status": "rebuilt",
     "province": "Alberta",
     "city": "Calgary",
-    "auction_start": "2026-12-09T12:00:00",
+    "auction_start": "2026-12-07T12:00:00",
     "starting_bid": 14000,
     "reserve_price": null,
     "buy_now_price": null,
@@ -2162,7 +2162,7 @@
     "bid_count": 0
   },
   {
-    "id": "c425f537-b4d4-4574-8727-2ca2cd4638ca",
+    "id": "ece9bac5-a9a8-4431-a642-4ee9d3834bf2",
     "vin": "LZTN40K861WVANJBZ",
     "year": 2024,
     "make": "Subaru",
@@ -2182,7 +2182,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Windsor",
-    "auction_start": "2026-12-11T11:00:00",
+    "auction_start": "2026-12-09T11:00:00",
     "starting_bid": 22500,
     "reserve_price": 28500,
     "buy_now_price": null,
@@ -2198,7 +2198,7 @@
     "bid_count": 0
   },
   {
-    "id": "3da8408f-cfe1-4503-a2d2-423ac7fefbd6",
+    "id": "6a44579b-e322-42a7-8c69-2d3dce1cbfd9",
     "vin": "1KJRWW3A8LCK2J3HR",
     "year": 2018,
     "make": "GMC",
@@ -2224,7 +2224,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Markham",
-    "auction_start": "2026-12-14T14:00:00",
+    "auction_start": "2026-12-12T14:00:00",
     "starting_bid": 8500,
     "reserve_price": 14000,
     "buy_now_price": 15500,
@@ -2239,7 +2239,7 @@
     "bid_count": 9
   },
   {
-    "id": "4424f871-bc21-4b6c-b438-0d1082f83bd4",
+    "id": "9d892b65-4511-42b3-a1fc-22fd4a786b26",
     "vin": "331ZTJ31422V3XSNJ",
     "year": 2026,
     "make": "GMC",
@@ -2259,7 +2259,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Brampton",
-    "auction_start": "2026-12-12T13:00:00",
+    "auction_start": "2026-12-10T13:00:00",
     "starting_bid": 21000,
     "reserve_price": 32000,
     "buy_now_price": null,
@@ -2277,7 +2277,7 @@
     "bid_count": 7
   },
   {
-    "id": "5db7f245-10fb-47cc-a19e-f417fa23a07d",
+    "id": "d315f3a8-7d97-42fe-93bc-01cf12050ad1",
     "vin": "JWLKST580LN43AXUZ",
     "year": 2020,
     "make": "Tesla",
@@ -2297,7 +2297,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Kitchener",
-    "auction_start": "2026-12-09T20:00:00",
+    "auction_start": "2026-12-07T20:00:00",
     "starting_bid": 24000,
     "reserve_price": null,
     "buy_now_price": null,
@@ -2314,7 +2314,7 @@
     "bid_count": 0
   },
   {
-    "id": "e2373089-63d8-4f2b-972d-b26834574157",
+    "id": "e574714e-cd13-4cf8-bfd8-8ec417312f7c",
     "vin": "W68U754S8GW8M90BK",
     "year": 2021,
     "make": "Mazda",
@@ -2334,7 +2334,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "London",
-    "auction_start": "2026-12-13T09:00:00",
+    "auction_start": "2026-12-11T09:00:00",
     "starting_bid": 10000,
     "reserve_price": 18000,
     "buy_now_price": null,
@@ -2349,7 +2349,7 @@
     "bid_count": 0
   },
   {
-    "id": "eb541753-d131-453c-b819-e2ddedc3043d",
+    "id": "328db6b4-fff1-41f8-ba5e-98d0a7e6b0f6",
     "vin": "RJ37EJR24ULPML38E",
     "year": 2024,
     "make": "Jeep",
@@ -2369,7 +2369,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Hamilton",
-    "auction_start": "2026-12-11T16:00:00",
+    "auction_start": "2026-12-09T16:00:00",
     "starting_bid": 25500,
     "reserve_price": 35500,
     "buy_now_price": null,
@@ -2387,7 +2387,7 @@
     "bid_count": 12
   },
   {
-    "id": "9729d581-a8c6-4521-8e4e-fc55799151df",
+    "id": "2afee1ef-fe8b-4a74-8e18-2374e92ffff2",
     "vin": "B6J8908L3PC3P4BFT",
     "year": 2025,
     "make": "Ford",
@@ -2407,7 +2407,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Laval",
-    "auction_start": "2026-12-14T16:00:00",
+    "auction_start": "2026-12-12T16:00:00",
     "starting_bid": 20500,
     "reserve_price": 30000,
     "buy_now_price": null,
@@ -2422,7 +2422,7 @@
     "bid_count": 6
   },
   {
-    "id": "6e7f0421-2844-4447-8a1c-5ce407b80225",
+    "id": "53258955-a90f-4d6a-b5c8-cccd83bc731f",
     "vin": "NSYJ3A7M3M2K2JPTU",
     "year": 2026,
     "make": "Mazda",
@@ -2442,7 +2442,7 @@
     "title_status": "clean",
     "province": "Alberta",
     "city": "Calgary",
-    "auction_start": "2026-12-09T09:00:00",
+    "auction_start": "2026-12-07T09:00:00",
     "starting_bid": 25500,
     "reserve_price": 46500,
     "buy_now_price": null,
@@ -2459,7 +2459,7 @@
     "bid_count": 0
   },
   {
-    "id": "cd04ae1a-edc7-426f-a8da-2a33889bca4b",
+    "id": "1aa7d981-ac10-4029-9d97-8189fc576e47",
     "vin": "HPZ3MU1K2X3XNXWLN",
     "year": 2024,
     "make": "Honda",
@@ -2482,7 +2482,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Markham",
-    "auction_start": "2026-12-11T14:00:00",
+    "auction_start": "2026-12-09T14:00:00",
     "starting_bid": 10500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -2500,7 +2500,7 @@
     "bid_count": 15
   },
   {
-    "id": "4f751e19-91a2-490a-9acf-ca72f801bd75",
+    "id": "279c7268-984c-4a2b-902e-7e3228cd8966",
     "vin": "8KAZ4X846XPA5R0DX",
     "year": 2016,
     "make": "Subaru",
@@ -2524,7 +2524,7 @@
     "title_status": "salvage",
     "province": "Ontario",
     "city": "Hamilton",
-    "auction_start": "2026-12-12T11:00:00",
+    "auction_start": "2026-12-10T11:00:00",
     "starting_bid": 3500,
     "reserve_price": 4500,
     "buy_now_price": null,
@@ -2539,7 +2539,7 @@
     "bid_count": 0
   },
   {
-    "id": "c7243510-7e6b-4082-8b47-19d39d35e7b0",
+    "id": "e68750cb-46da-49eb-ad70-45979b0d95f5",
     "vin": "7LWYZDL84DSPD3UYY",
     "year": 2017,
     "make": "Volkswagen",
@@ -2562,7 +2562,7 @@
     "title_status": "clean",
     "province": "British Columbia",
     "city": "Abbotsford",
-    "auction_start": "2026-12-14T10:00:00",
+    "auction_start": "2026-12-12T10:00:00",
     "starting_bid": 10500,
     "reserve_price": 14000,
     "buy_now_price": null,
@@ -2579,7 +2579,7 @@
     "bid_count": 18
   },
   {
-    "id": "fe366bf4-5999-402e-918d-fd71840da3c1",
+    "id": "13c225de-0468-486d-8de3-adb7c8ff7e9c",
     "vin": "MHGX0RTP5ATWBKMRB",
     "year": 2019,
     "make": "Hyundai",
@@ -2602,7 +2602,7 @@
     "title_status": "clean",
     "province": "Saskatchewan",
     "city": "Regina",
-    "auction_start": "2026-12-11T17:00:00",
+    "auction_start": "2026-12-09T17:00:00",
     "starting_bid": 8500,
     "reserve_price": 12500,
     "buy_now_price": null,
@@ -2620,7 +2620,7 @@
     "bid_count": 0
   },
   {
-    "id": "9734e8cc-fe26-4c9c-a89a-fc11bdb451cf",
+    "id": "9a4cb14a-6caf-4b91-872d-5d079eb71b50",
     "vin": "GRA266J4596KLVKA3",
     "year": 2025,
     "make": "Tesla",
@@ -2640,7 +2640,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Quebec City",
-    "auction_start": "2026-12-13T20:00:00",
+    "auction_start": "2026-12-11T20:00:00",
     "starting_bid": 35500,
     "reserve_price": 47000,
     "buy_now_price": null,
@@ -2658,7 +2658,7 @@
     "bid_count": 8
   },
   {
-    "id": "24353da2-e28f-43f2-978b-90c289f53462",
+    "id": "d32e964d-a224-46a8-9712-704dd41ea1e1",
     "vin": "KNGMWKJU84JB2SWTY",
     "year": 2019,
     "make": "Volkswagen",
@@ -2684,7 +2684,7 @@
     "title_status": "clean",
     "province": "British Columbia",
     "city": "Victoria",
-    "auction_start": "2026-12-13T16:00:00",
+    "auction_start": "2026-12-11T16:00:00",
     "starting_bid": 7500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -2701,7 +2701,7 @@
     "bid_count": 0
   },
   {
-    "id": "bb011f97-c57b-4ebe-9701-a79feb38883d",
+    "id": "7d7cef30-5d2b-433e-9b8e-026062b47890",
     "vin": "MZZSB4KC1M0H69X4G",
     "year": 2022,
     "make": "Volkswagen",
@@ -2725,7 +2725,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Kitchener",
-    "auction_start": "2026-12-12T20:00:00",
+    "auction_start": "2026-12-10T20:00:00",
     "starting_bid": 13500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -2740,7 +2740,7 @@
     "bid_count": 0
   },
   {
-    "id": "4ae7e183-328e-410d-8062-17838f07875d",
+    "id": "0f1d2139-baeb-4179-8da8-c8ad1f448225",
     "vin": "5S0L8WWT56K5V27BB",
     "year": 2026,
     "make": "Ford",
@@ -2762,7 +2762,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Toronto",
-    "auction_start": "2026-12-12T15:00:00",
+    "auction_start": "2026-12-10T15:00:00",
     "starting_bid": 23000,
     "reserve_price": 39500,
     "buy_now_price": null,
@@ -2780,7 +2780,7 @@
     "bid_count": 0
   },
   {
-    "id": "c40cea6c-4e2b-46c5-80cc-688b51bdf91c",
+    "id": "2e627d62-6e4f-413f-9613-7417a2e0ea53",
     "vin": "Z6ZST7ES570NSUE2N",
     "year": 2022,
     "make": "Toyota",
@@ -2800,7 +2800,7 @@
     "title_status": "clean",
     "province": "Alberta",
     "city": "Lethbridge",
-    "auction_start": "2026-12-10T20:00:00",
+    "auction_start": "2026-12-08T20:00:00",
     "starting_bid": 9000,
     "reserve_price": 15000,
     "buy_now_price": 18000,
@@ -2818,7 +2818,7 @@
     "bid_count": 10
   },
   {
-    "id": "470bc95b-ae0a-4960-89b3-16221fcf8acb",
+    "id": "4ae83191-a0d1-45e7-8fdf-15d822348fb1",
     "vin": "V2CKBE3G7AXSML4KK",
     "year": 2021,
     "make": "Ram",
@@ -2840,7 +2840,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Windsor",
-    "auction_start": "2026-12-13T19:00:00",
+    "auction_start": "2026-12-11T19:00:00",
     "starting_bid": 18000,
     "reserve_price": null,
     "buy_now_price": null,
@@ -2855,7 +2855,7 @@
     "bid_count": 0
   },
   {
-    "id": "f1d4855c-2135-4f04-83b7-3d7c19218461",
+    "id": "98256a1b-47ad-4e46-af37-1dda382b45b1",
     "vin": "0883FKSF8V0M10V65",
     "year": 2023,
     "make": "BMW",
@@ -2877,7 +2877,7 @@
     "title_status": "clean",
     "province": "British Columbia",
     "city": "Burnaby",
-    "auction_start": "2026-12-13T18:00:00",
+    "auction_start": "2026-12-11T18:00:00",
     "starting_bid": 20500,
     "reserve_price": 27000,
     "buy_now_price": null,
@@ -2893,7 +2893,7 @@
     "bid_count": 3
   },
   {
-    "id": "ee69fe18-0bc1-496f-bd8e-cf34ef022ea8",
+    "id": "4f3afcc8-4010-4baa-9b34-f7631827d55d",
     "vin": "CEZZHMYK94KPFNXNT",
     "year": 2023,
     "make": "Ford",
@@ -2917,7 +2917,7 @@
     "title_status": "clean",
     "province": "Alberta",
     "city": "Calgary",
-    "auction_start": "2026-12-13T10:00:00",
+    "auction_start": "2026-12-11T10:00:00",
     "starting_bid": 26000,
     "reserve_price": 30000,
     "buy_now_price": null,
@@ -2933,7 +2933,7 @@
     "bid_count": 0
   },
   {
-    "id": "796f52e5-38a0-4cf5-8ef5-341bf29f6d2f",
+    "id": "efc32f80-2164-4795-999c-46d435ffe18b",
     "vin": "RT40S14R6DZ6D19Z1",
     "year": 2026,
     "make": "Hyundai",
@@ -2953,7 +2953,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "London",
-    "auction_start": "2026-12-11T10:00:00",
+    "auction_start": "2026-12-09T10:00:00",
     "starting_bid": 27500,
     "reserve_price": 37500,
     "buy_now_price": null,
@@ -2969,7 +2969,7 @@
     "bid_count": 4
   },
   {
-    "id": "67de0fb8-ae97-4182-b53c-45e76129e481",
+    "id": "3da1a9eb-c65a-4682-a399-378baa419ab4",
     "vin": "DUWSGWPF8GUA5GYG9",
     "year": 2020,
     "make": "Jeep",
@@ -2993,7 +2993,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Quebec City",
-    "auction_start": "2026-12-13T14:00:00",
+    "auction_start": "2026-12-11T14:00:00",
     "starting_bid": 14500,
     "reserve_price": 22500,
     "buy_now_price": null,
@@ -3008,7 +3008,7 @@
     "bid_count": 0
   },
   {
-    "id": "55c37b9c-1f2c-4c9c-9afb-ef4880bc1882",
+    "id": "f11c257a-f48e-4c68-b7ce-0595650e11f2",
     "vin": "GSR1XW964U101J04R",
     "year": 2020,
     "make": "Honda",
@@ -3032,7 +3032,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Ottawa",
-    "auction_start": "2026-12-13T13:00:00",
+    "auction_start": "2026-12-11T13:00:00",
     "starting_bid": 9000,
     "reserve_price": 13500,
     "buy_now_price": null,
@@ -3048,7 +3048,7 @@
     "bid_count": 18
   },
   {
-    "id": "7eaf7833-4e58-4813-85fd-cac934f1393c",
+    "id": "fa75b51c-5999-40e7-acf6-f39f9fc007d9",
     "vin": "KLPNPHXV33TDE22YC",
     "year": 2016,
     "make": "Subaru",
@@ -3074,7 +3074,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Vaughan",
-    "auction_start": "2026-12-13T09:00:00",
+    "auction_start": "2026-12-11T09:00:00",
     "starting_bid": 5500,
     "reserve_price": 8000,
     "buy_now_price": null,
@@ -3089,7 +3089,7 @@
     "bid_count": 0
   },
   {
-    "id": "8ea22a4b-3881-4bb0-a3a9-885dcbbfa587",
+    "id": "87e24ebd-aac6-48a7-8e19-c269b62426dd",
     "vin": "9SMTEHBG9JBCPJ5LK",
     "year": 2019,
     "make": "Jeep",
@@ -3111,7 +3111,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Laval",
-    "auction_start": "2026-12-12T18:00:00",
+    "auction_start": "2026-12-10T18:00:00",
     "starting_bid": 14000,
     "reserve_price": 20000,
     "buy_now_price": null,
@@ -3128,7 +3128,7 @@
     "bid_count": 11
   },
   {
-    "id": "84bd384b-34ef-4d0d-8e59-1f68d5e9fcba",
+    "id": "61da274b-d5b0-4e32-bc7c-efd6f4f2a85c",
     "vin": "3MPRZJBB9FA1E40HD",
     "year": 2026,
     "make": "BMW",
@@ -3153,7 +3153,7 @@
     "title_status": "rebuilt",
     "province": "Ontario",
     "city": "London",
-    "auction_start": "2026-12-13T19:00:00",
+    "auction_start": "2026-12-11T19:00:00",
     "starting_bid": 27500,
     "reserve_price": 40000,
     "buy_now_price": null,
@@ -3171,7 +3171,7 @@
     "bid_count": 0
   },
   {
-    "id": "28c3dc22-e361-4b18-9dd6-d6dfef5e7442",
+    "id": "c9e31c78-91d4-4b57-a0ed-21f32720f151",
     "vin": "HU7T4H8X95WHH9VEP",
     "year": 2024,
     "make": "Subaru",
@@ -3191,7 +3191,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Longueuil",
-    "auction_start": "2026-12-12T12:00:00",
+    "auction_start": "2026-12-10T12:00:00",
     "starting_bid": 12000,
     "reserve_price": 20000,
     "buy_now_price": null,
@@ -3208,7 +3208,7 @@
     "bid_count": 0
   },
   {
-    "id": "969d4417-b9c7-4a2a-8b3d-52fa26d7b6be",
+    "id": "e7fe1a34-1dbb-41b6-86b8-20ee11a87f3d",
     "vin": "E1FPDCW44R2EXC120",
     "year": 2017,
     "make": "Chevrolet",
@@ -3232,7 +3232,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Gatineau",
-    "auction_start": "2026-12-10T11:00:00",
+    "auction_start": "2026-12-08T11:00:00",
     "starting_bid": 9500,
     "reserve_price": 15000,
     "buy_now_price": null,
@@ -3247,7 +3247,7 @@
     "bid_count": 0
   },
   {
-    "id": "798e6288-b329-4962-b10c-6de1cb58f1a5",
+    "id": "76c67fe4-774c-4624-99b4-cc5fe82f7f2f",
     "vin": "TE6G1HDH10N44PFUY",
     "year": 2023,
     "make": "Mazda",
@@ -3267,7 +3267,7 @@
     "title_status": "clean",
     "province": "Nova Scotia",
     "city": "Halifax",
-    "auction_start": "2026-12-12T13:00:00",
+    "auction_start": "2026-12-10T13:00:00",
     "starting_bid": 19500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -3284,7 +3284,7 @@
     "bid_count": 16
   },
   {
-    "id": "263f53ad-43e4-4deb-a1f3-5eb32f5e7130",
+    "id": "33455f0f-9d61-455f-8829-6e3e0b6ad379",
     "vin": "G7BAS3L66U8XUDPR0",
     "year": 2019,
     "make": "Honda",
@@ -3309,7 +3309,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Hamilton",
-    "auction_start": "2026-12-08T19:00:00",
+    "auction_start": "2026-12-06T19:00:00",
     "starting_bid": 8000,
     "reserve_price": 13000,
     "buy_now_price": null,
@@ -3327,7 +3327,7 @@
     "bid_count": 0
   },
   {
-    "id": "c2c0b87f-fe98-417d-b0a0-6abb1aa6f64c",
+    "id": "7fb902b1-acaa-4b74-be8e-7087f58a8792",
     "vin": "BR8BK7GA3WZ5VE569",
     "year": 2021,
     "make": "Ram",
@@ -3350,7 +3350,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Quebec City",
-    "auction_start": "2026-12-12T20:00:00",
+    "auction_start": "2026-12-10T20:00:00",
     "starting_bid": 25500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -3366,7 +3366,7 @@
     "bid_count": 12
   },
   {
-    "id": "bd867a87-73ac-48fb-9da3-164d3533a4c9",
+    "id": "b752e645-54ac-40df-8546-831ca3fedfbd",
     "vin": "1KN9V5330BFZ5KB4K",
     "year": 2026,
     "make": "Ram",
@@ -3389,7 +3389,7 @@
     "title_status": "salvage",
     "province": "British Columbia",
     "city": "Kelowna",
-    "auction_start": "2026-12-12T12:00:00",
+    "auction_start": "2026-12-10T12:00:00",
     "starting_bid": 15500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -3404,7 +3404,7 @@
     "bid_count": 6
   },
   {
-    "id": "bb58f0c5-7b24-46fe-bd5f-e037aa92adb4",
+    "id": "4ab10f17-9ca7-4158-94ea-521e3dd37f1e",
     "vin": "GH1FTH4956YP94GR0",
     "year": 2021,
     "make": "Subaru",
@@ -3424,7 +3424,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Gatineau",
-    "auction_start": "2026-12-10T10:00:00",
+    "auction_start": "2026-12-08T10:00:00",
     "starting_bid": 11500,
     "reserve_price": null,
     "buy_now_price": 21500,
@@ -3439,7 +3439,7 @@
     "bid_count": 0
   },
   {
-    "id": "952489b5-197b-4b4a-ae52-a9211af82f9f",
+    "id": "2e81ae79-ba36-49ad-a40a-84c134f10ef9",
     "vin": "73YNDPER219A98HRS",
     "year": 2020,
     "make": "GMC",
@@ -3465,7 +3465,7 @@
     "title_status": "rebuilt",
     "province": "Ontario",
     "city": "Markham",
-    "auction_start": "2026-12-14T15:00:00",
+    "auction_start": "2026-12-12T15:00:00",
     "starting_bid": 7500,
     "reserve_price": 10500,
     "buy_now_price": null,
@@ -3483,7 +3483,7 @@
     "bid_count": 0
   },
   {
-    "id": "f9fd967e-1962-40bb-8c4a-abcf98399a0a",
+    "id": "bc07ea52-90f8-4581-a01a-eaeb2b7ff267",
     "vin": "J0KPREVU4N1VWN166",
     "year": 2021,
     "make": "BMW",
@@ -3503,7 +3503,7 @@
     "title_status": "clean",
     "province": "Alberta",
     "city": "Red Deer",
-    "auction_start": "2026-12-10T13:00:00",
+    "auction_start": "2026-12-08T13:00:00",
     "starting_bid": 29000,
     "reserve_price": null,
     "buy_now_price": null,
@@ -3519,7 +3519,7 @@
     "bid_count": 0
   },
   {
-    "id": "93546961-d253-4440-acfa-463e176d97c2",
+    "id": "c2fd8a4e-17f3-4fe7-a49b-ff015c5c339d",
     "vin": "ZD1THVKP7MC0X5CA5",
     "year": 2022,
     "make": "Toyota",
@@ -3542,7 +3542,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Vaughan",
-    "auction_start": "2026-12-13T17:00:00",
+    "auction_start": "2026-12-11T17:00:00",
     "starting_bid": 19000,
     "reserve_price": 27500,
     "buy_now_price": null,
@@ -3557,7 +3557,7 @@
     "bid_count": 15
   },
   {
-    "id": "07772d6f-5c1c-46e0-978b-6c8905291a3f",
+    "id": "845d7aaf-bef7-4623-b597-e3e2b36f9f1f",
     "vin": "12VACC2A72WV4M18T",
     "year": 2019,
     "make": "Volkswagen",
@@ -3583,7 +3583,7 @@
     "title_status": "clean",
     "province": "Nova Scotia",
     "city": "Halifax",
-    "auction_start": "2026-12-14T10:00:00",
+    "auction_start": "2026-12-12T10:00:00",
     "starting_bid": 8500,
     "reserve_price": 13000,
     "buy_now_price": null,
@@ -3600,7 +3600,7 @@
     "bid_count": 16
   },
   {
-    "id": "1f831ac8-21c2-41fd-8f06-c0deadfab6c1",
+    "id": "7525ed11-7984-455c-8a30-e91ef22b5438",
     "vin": "JK8V5D0E7C775YNFP",
     "year": 2018,
     "make": "Honda",
@@ -3626,7 +3626,7 @@
     "title_status": "salvage",
     "province": "Quebec",
     "city": "Montreal",
-    "auction_start": "2026-12-09T19:00:00",
+    "auction_start": "2026-12-07T19:00:00",
     "starting_bid": 5500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -3644,7 +3644,7 @@
     "bid_count": 0
   },
   {
-    "id": "faf33e56-237f-4e9a-afed-905915ad7573",
+    "id": "a4a851cb-93d5-46fe-8601-e7f596727074",
     "vin": "J6H0BG4A3KSSU5UTK",
     "year": 2019,
     "make": "Jeep",
@@ -3669,7 +3669,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Mississauga",
-    "auction_start": "2026-12-13T19:00:00",
+    "auction_start": "2026-12-11T19:00:00",
     "starting_bid": 14000,
     "reserve_price": 21000,
     "buy_now_price": null,
@@ -3684,7 +3684,7 @@
     "bid_count": 0
   },
   {
-    "id": "841ad2cf-b3f6-4129-8d9d-a80491466139",
+    "id": "447a0a8c-df2c-489c-89ae-42c7ad0d2ec2",
     "vin": "S138A6VC50NZBUAHW",
     "year": 2025,
     "make": "Ford",
@@ -3704,7 +3704,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Quebec City",
-    "auction_start": "2026-12-10T17:00:00",
+    "auction_start": "2026-12-08T17:00:00",
     "starting_bid": 23500,
     "reserve_price": 36500,
     "buy_now_price": null,
@@ -3719,7 +3719,7 @@
     "bid_count": 0
   },
   {
-    "id": "0a82fc65-4fb4-4ee2-a226-e02a818a1c7e",
+    "id": "d53419a7-52e3-4ca4-a493-11700598afb1",
     "vin": "R4EX8YHY4APBA5FAW",
     "year": 2021,
     "make": "Nissan",
@@ -3739,7 +3739,7 @@
     "title_status": "clean",
     "province": "British Columbia",
     "city": "Vancouver",
-    "auction_start": "2026-12-10T10:00:00",
+    "auction_start": "2026-12-08T10:00:00",
     "starting_bid": 10000,
     "reserve_price": 14500,
     "buy_now_price": null,
@@ -3757,7 +3757,7 @@
     "bid_count": 0
   },
   {
-    "id": "ffbe8103-a3cd-4346-8259-8cf3fae3174d",
+    "id": "81237f08-ee2c-4826-bcfc-312d9aabc6f6",
     "vin": "KVVAZMG453BDY7BEC",
     "year": 2018,
     "make": "Nissan",
@@ -3781,7 +3781,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Montreal",
-    "auction_start": "2026-12-13T10:00:00",
+    "auction_start": "2026-12-11T10:00:00",
     "starting_bid": 7500,
     "reserve_price": 12000,
     "buy_now_price": null,
@@ -3797,7 +3797,7 @@
     "bid_count": 7
   },
   {
-    "id": "692fe450-1e56-4d4b-b853-cf06719b8fa5",
+    "id": "829b5560-4535-41bb-9c89-c67c82585e70",
     "vin": "JBGZRGZD7LM5UFHH8",
     "year": 2020,
     "make": "Honda",
@@ -3821,7 +3821,7 @@
     "title_status": "clean",
     "province": "Alberta",
     "city": "Airdrie",
-    "auction_start": "2026-12-11T18:00:00",
+    "auction_start": "2026-12-09T18:00:00",
     "starting_bid": 22000,
     "reserve_price": 29500,
     "buy_now_price": 33500,
@@ -3838,7 +3838,7 @@
     "bid_count": 5
   },
   {
-    "id": "51cd7a0e-9d57-4a4c-b993-4bc3dbdcfc53",
+    "id": "dcffdb1c-425b-48e5-a105-f33cae3cd410",
     "vin": "GNPPX2ZX4ZUGBBV8U",
     "year": 2018,
     "make": "Honda",
@@ -3864,7 +3864,7 @@
     "title_status": "salvage",
     "province": "Ontario",
     "city": "Hamilton",
-    "auction_start": "2026-12-12T13:00:00",
+    "auction_start": "2026-12-10T13:00:00",
     "starting_bid": 3000,
     "reserve_price": 4500,
     "buy_now_price": null,
@@ -3882,7 +3882,7 @@
     "bid_count": 14
   },
   {
-    "id": "754814ec-2391-451e-a555-a904814eb1cf",
+    "id": "f72d256f-aa40-4f43-b8d6-bfef8064e5e2",
     "vin": "FR9V4Z1J31P9SU8UL",
     "year": 2018,
     "make": "Kia",
@@ -3906,7 +3906,7 @@
     "title_status": "clean",
     "province": "Alberta",
     "city": "Airdrie",
-    "auction_start": "2026-12-10T20:00:00",
+    "auction_start": "2026-12-08T20:00:00",
     "starting_bid": 6500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -3924,7 +3924,7 @@
     "bid_count": 0
   },
   {
-    "id": "c60a32b7-4912-460e-9eee-39829ac5b410",
+    "id": "ca4cbfb0-6c8f-4f28-b62a-4b79d3b9a088",
     "vin": "0169V129708KX8ZF5",
     "year": 2025,
     "make": "GMC",
@@ -3947,7 +3947,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Barrie",
-    "auction_start": "2026-12-14T19:00:00",
+    "auction_start": "2026-12-12T19:00:00",
     "starting_bid": 25000,
     "reserve_price": 37000,
     "buy_now_price": null,
@@ -3964,7 +3964,7 @@
     "bid_count": 0
   },
   {
-    "id": "bd72b0c9-3ff2-4f93-94fc-3019507998ee",
+    "id": "8e2aebd2-e0f9-4237-a180-d63b089b438d",
     "vin": "39VA98EH0HSXC03HT",
     "year": 2016,
     "make": "Mazda",
@@ -3991,7 +3991,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Vaughan",
-    "auction_start": "2026-12-09T15:00:00",
+    "auction_start": "2026-12-07T15:00:00",
     "starting_bid": 3000,
     "reserve_price": 4500,
     "buy_now_price": null,
@@ -4009,7 +4009,7 @@
     "bid_count": 0
   },
   {
-    "id": "992c01da-5d89-4b66-8e9e-3e968e112053",
+    "id": "47504816-8d98-4fb2-a705-6bbffb7915b5",
     "vin": "60PP6JRU2EAHC11Y9",
     "year": 2016,
     "make": "Mazda",
@@ -4035,7 +4035,7 @@
     "title_status": "clean",
     "province": "Alberta",
     "city": "Edmonton",
-    "auction_start": "2026-12-09T18:00:00",
+    "auction_start": "2026-12-07T18:00:00",
     "starting_bid": 5000,
     "reserve_price": 9000,
     "buy_now_price": 10000,
@@ -4051,7 +4051,7 @@
     "bid_count": 0
   },
   {
-    "id": "be8c2155-b67b-4c47-9594-a85751c2071d",
+    "id": "8c7fa1a4-ec0c-49b0-b748-6221d2383713",
     "vin": "TNG1WUWK9E1DN72XA",
     "year": 2017,
     "make": "Volkswagen",
@@ -4074,7 +4074,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Kitchener",
-    "auction_start": "2026-12-08T16:00:00",
+    "auction_start": "2026-12-06T16:00:00",
     "starting_bid": 8000,
     "reserve_price": null,
     "buy_now_price": null,
@@ -4090,7 +4090,7 @@
     "bid_count": 0
   },
   {
-    "id": "52865b01-dcc6-4c33-bd97-dbc70be91590",
+    "id": "9b734291-ecc3-4d79-bcb7-787a87fb419f",
     "vin": "S0SU6YVV8DHD72E0K",
     "year": 2024,
     "make": "BMW",
@@ -4110,7 +4110,7 @@
     "title_status": "clean",
     "province": "British Columbia",
     "city": "Langley",
-    "auction_start": "2026-12-14T10:00:00",
+    "auction_start": "2026-12-12T10:00:00",
     "starting_bid": 30000,
     "reserve_price": null,
     "buy_now_price": 59000,
@@ -4125,7 +4125,7 @@
     "bid_count": 0
   },
   {
-    "id": "34ff695d-2676-457d-84d9-f708a4f50d48",
+    "id": "149deddb-6022-4c91-a5db-2f4a9bc03e93",
     "vin": "T5GSPXZN213KBGVXB",
     "year": 2023,
     "make": "Kia",
@@ -4148,7 +4148,7 @@
     "title_status": "clean",
     "province": "British Columbia",
     "city": "Kelowna",
-    "auction_start": "2026-12-09T16:00:00",
+    "auction_start": "2026-12-07T16:00:00",
     "starting_bid": 16000,
     "reserve_price": 21000,
     "buy_now_price": null,
@@ -4163,7 +4163,7 @@
     "bid_count": 4
   },
   {
-    "id": "82525f09-43ec-4537-8a66-9157be955f36",
+    "id": "7f835e09-a6d0-41c7-ae3c-e10496bc08cd",
     "vin": "8204NEZY776LSCJNW",
     "year": 2022,
     "make": "Tesla",
@@ -4187,7 +4187,7 @@
     "title_status": "clean",
     "province": "Nova Scotia",
     "city": "Halifax",
-    "auction_start": "2026-12-11T12:00:00",
+    "auction_start": "2026-12-09T12:00:00",
     "starting_bid": 45000,
     "reserve_price": null,
     "buy_now_price": null,
@@ -4204,7 +4204,7 @@
     "bid_count": 14
   },
   {
-    "id": "38764e9e-d0b4-4c0f-a791-0b17549995f8",
+    "id": "84dfa9c9-961f-45ab-8e53-c0b28ed5a41b",
     "vin": "L4GWRY365AWESST2T",
     "year": 2021,
     "make": "Tesla",
@@ -4230,7 +4230,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Brampton",
-    "auction_start": "2026-12-11T17:00:00",
+    "auction_start": "2026-12-09T17:00:00",
     "starting_bid": 30500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -4246,7 +4246,7 @@
     "bid_count": 7
   },
   {
-    "id": "dbc9c752-3f90-4e4e-80db-87ced4cccb81",
+    "id": "6b80e045-cfef-487b-983d-4b3c58fc31e9",
     "vin": "L1SAYTVM4B109KAEX",
     "year": 2022,
     "make": "Hyundai",
@@ -4268,7 +4268,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Toronto",
-    "auction_start": "2026-12-14T13:00:00",
+    "auction_start": "2026-12-12T13:00:00",
     "starting_bid": 16000,
     "reserve_price": null,
     "buy_now_price": null,
@@ -4284,7 +4284,7 @@
     "bid_count": 0
   },
   {
-    "id": "664ee930-2a36-4e7d-83a1-300c9598d732",
+    "id": "8c80ddf8-a152-4c62-ba08-cec38c03427b",
     "vin": "D4AUXHT46SDRCU3Y6",
     "year": 2026,
     "make": "Nissan",
@@ -4306,7 +4306,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Mississauga",
-    "auction_start": "2026-12-09T20:00:00",
+    "auction_start": "2026-12-07T20:00:00",
     "starting_bid": 23500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -4323,7 +4323,7 @@
     "bid_count": 0
   },
   {
-    "id": "22256ecd-5b4d-4b8b-b434-1debb37802c3",
+    "id": "23c89cd6-8a54-4b9c-bc59-9568ce1baf7c",
     "vin": "P27WMPEA3LLJZFMS4",
     "year": 2016,
     "make": "Subaru",
@@ -4347,7 +4347,7 @@
     "title_status": "clean",
     "province": "British Columbia",
     "city": "Langley",
-    "auction_start": "2026-12-12T11:00:00",
+    "auction_start": "2026-12-10T11:00:00",
     "starting_bid": 7000,
     "reserve_price": 9000,
     "buy_now_price": null,
@@ -4365,7 +4365,7 @@
     "bid_count": 0
   },
   {
-    "id": "2666e953-8e0c-4436-b0e1-bdfe52e2f9da",
+    "id": "6b7f6131-5785-4192-a7b6-2655e3edeafe",
     "vin": "CDXYDGM54YR0V3P12",
     "year": 2017,
     "make": "Kia",
@@ -4388,7 +4388,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "London",
-    "auction_start": "2026-12-08T15:00:00",
+    "auction_start": "2026-12-06T15:00:00",
     "starting_bid": 6500,
     "reserve_price": 11000,
     "buy_now_price": null,
@@ -4403,7 +4403,7 @@
     "bid_count": 13
   },
   {
-    "id": "81ac4339-98f3-4a51-aa96-65cd40f912f9",
+    "id": "04de262f-9ae2-4b9c-a51d-1a4244dae1c3",
     "vin": "PTMWY4X74C79V53R6",
     "year": 2020,
     "make": "BMW",
@@ -4430,7 +4430,7 @@
     "title_status": "salvage",
     "province": "Quebec",
     "city": "Quebec City",
-    "auction_start": "2026-12-14T10:00:00",
+    "auction_start": "2026-12-12T10:00:00",
     "starting_bid": 8500,
     "reserve_price": 12000,
     "buy_now_price": null,
@@ -4448,7 +4448,7 @@
     "bid_count": 11
   },
   {
-    "id": "941b7954-bad3-4a0a-beed-fd9d0fa67d64",
+    "id": "709e08d9-3f28-474c-81c1-dd0dc030e9ca",
     "vin": "7TNG57E64GC2HHS9D",
     "year": 2020,
     "make": "Honda",
@@ -4468,7 +4468,7 @@
     "title_status": "clean",
     "province": "Alberta",
     "city": "Lethbridge",
-    "auction_start": "2026-12-12T20:00:00",
+    "auction_start": "2026-12-10T20:00:00",
     "starting_bid": 16000,
     "reserve_price": 27500,
     "buy_now_price": null,
@@ -4483,7 +4483,7 @@
     "bid_count": 17
   },
   {
-    "id": "b3bc5031-9d2e-4c66-ae54-b84478068340",
+    "id": "273d0736-8bc4-482e-886c-b80dbe025cd4",
     "vin": "532LXT2337JZRMFRZ",
     "year": 2026,
     "make": "Ford",
@@ -4503,7 +4503,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Sherbrooke",
-    "auction_start": "2026-12-14T09:00:00",
+    "auction_start": "2026-12-12T09:00:00",
     "starting_bid": 25500,
     "reserve_price": 44000,
     "buy_now_price": null,
@@ -4521,7 +4521,7 @@
     "bid_count": 16
   },
   {
-    "id": "755eb318-9472-40f9-adc6-d7a7e82a0691",
+    "id": "a3e017b7-da10-413c-a559-bba73e44b674",
     "vin": "LA22CLZ51K9G1K7U0",
     "year": 2023,
     "make": "Nissan",
@@ -4544,7 +4544,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Mississauga",
-    "auction_start": "2026-12-14T17:00:00",
+    "auction_start": "2026-12-12T17:00:00",
     "starting_bid": 12000,
     "reserve_price": 17500,
     "buy_now_price": null,
@@ -4559,7 +4559,7 @@
     "bid_count": 0
   },
   {
-    "id": "787e7d72-0896-4cb5-bfab-9dc2a97416c6",
+    "id": "f26ce039-038b-4875-b2dc-98c5dfd70179",
     "vin": "CK00FWEE1CM1PK3GG",
     "year": 2021,
     "make": "Ford",
@@ -4585,7 +4585,7 @@
     "title_status": "rebuilt",
     "province": "Ontario",
     "city": "Barrie",
-    "auction_start": "2026-12-12T12:00:00",
+    "auction_start": "2026-12-10T12:00:00",
     "starting_bid": 10000,
     "reserve_price": null,
     "buy_now_price": null,
@@ -4603,7 +4603,7 @@
     "bid_count": 0
   },
   {
-    "id": "5e77e445-0ad8-4a79-9a32-6d970e478059",
+    "id": "7ddfb94a-3560-42f8-916d-737ea2d1ba30",
     "vin": "3BHN9C8C4NNT603E7",
     "year": 2016,
     "make": "Toyota",
@@ -4627,7 +4627,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Longueuil",
-    "auction_start": "2026-12-09T11:00:00",
+    "auction_start": "2026-12-07T11:00:00",
     "starting_bid": 8500,
     "reserve_price": 14500,
     "buy_now_price": null,
@@ -4643,7 +4643,7 @@
     "bid_count": 5
   },
   {
-    "id": "b891df99-df74-410d-b2be-a8c20fb4df8a",
+    "id": "2492ee2b-eeb2-4feb-8d64-4947574071d9",
     "vin": "B61TZARL81LSCUV8K",
     "year": 2022,
     "make": "GMC",
@@ -4663,7 +4663,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Barrie",
-    "auction_start": "2026-12-12T17:00:00",
+    "auction_start": "2026-12-10T17:00:00",
     "starting_bid": 27500,
     "reserve_price": 33500,
     "buy_now_price": null,
@@ -4680,7 +4680,7 @@
     "bid_count": 0
   },
   {
-    "id": "87cdbdbc-5c7f-4309-8431-2f193f585630",
+    "id": "6dc5d420-93f3-40e1-bc29-0c9831cd54d4",
     "vin": "DH9X28373HA7AJM8R",
     "year": 2026,
     "make": "Mazda",
@@ -4700,7 +4700,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Longueuil",
-    "auction_start": "2026-12-09T11:00:00",
+    "auction_start": "2026-12-07T11:00:00",
     "starting_bid": 25500,
     "reserve_price": 34000,
     "buy_now_price": null,
@@ -4715,7 +4715,7 @@
     "bid_count": 12
   },
   {
-    "id": "706bc88f-f83f-45d4-bf73-b73775570702",
+    "id": "5d1cce53-5ef4-411d-b303-9192e1121aa5",
     "vin": "S682VV0G3AYEWF88R",
     "year": 2018,
     "make": "Kia",
@@ -4739,7 +4739,7 @@
     "title_status": "clean",
     "province": "Alberta",
     "city": "Lethbridge",
-    "auction_start": "2026-12-09T13:00:00",
+    "auction_start": "2026-12-07T13:00:00",
     "starting_bid": 7000,
     "reserve_price": 11500,
     "buy_now_price": null,
@@ -4754,7 +4754,7 @@
     "bid_count": 0
   },
   {
-    "id": "a3a61059-2b83-4586-a2d2-d1a7ebbf310f",
+    "id": "e49400f5-9921-45c9-aa3b-e03043bc557b",
     "vin": "UPD4UBCE1C6J9RXR0",
     "year": 2019,
     "make": "Mazda",
@@ -4777,7 +4777,7 @@
     "title_status": "rebuilt",
     "province": "Quebec",
     "city": "Quebec City",
-    "auction_start": "2026-12-14T11:00:00",
+    "auction_start": "2026-12-12T11:00:00",
     "starting_bid": 4500,
     "reserve_price": 7500,
     "buy_now_price": null,
@@ -4794,7 +4794,7 @@
     "bid_count": 1
   },
   {
-    "id": "be45beee-1014-483a-a9c3-f3d5e7322afa",
+    "id": "af667fd4-3021-42dc-9f77-f1a5b97efdf8",
     "vin": "8R9X74R93S0V1LPXX",
     "year": 2023,
     "make": "Mazda",
@@ -4819,7 +4819,7 @@
     "title_status": "salvage",
     "province": "Quebec",
     "city": "Laval",
-    "auction_start": "2026-12-10T17:00:00",
+    "auction_start": "2026-12-08T17:00:00",
     "starting_bid": 6000,
     "reserve_price": 7500,
     "buy_now_price": 8500,
@@ -4835,7 +4835,7 @@
     "bid_count": 0
   },
   {
-    "id": "d14fcdd6-344d-4014-869e-9f5f7ed4dd1b",
+    "id": "27200abe-9203-4b90-9083-e1b02ac88df8",
     "vin": "4LAVN5MM6BWA97T5C",
     "year": 2022,
     "make": "BMW",
@@ -4855,7 +4855,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Markham",
-    "auction_start": "2026-12-12T17:00:00",
+    "auction_start": "2026-12-10T17:00:00",
     "starting_bid": 19500,
     "reserve_price": 36000,
     "buy_now_price": null,
@@ -4873,7 +4873,7 @@
     "bid_count": 10
   },
   {
-    "id": "1a8c2c10-2fea-4d78-a519-5ca7fc5f0cf4",
+    "id": "a7c2ccd1-b92c-45ea-acee-6d04f5a591ca",
     "vin": "XTPFN39B4ZTRV3GXU",
     "year": 2021,
     "make": "BMW",
@@ -4893,7 +4893,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Sherbrooke",
-    "auction_start": "2026-12-13T12:00:00",
+    "auction_start": "2026-12-11T12:00:00",
     "starting_bid": 22500,
     "reserve_price": null,
     "buy_now_price": 41000,
@@ -4910,7 +4910,7 @@
     "bid_count": 1
   },
   {
-    "id": "06468e20-a8d1-47ae-97ca-5b6711c557d5",
+    "id": "bf5bf90b-2fd5-4ba5-91cf-b0b2c7b9d066",
     "vin": "CDYD4BSU4HLFXTVD8",
     "year": 2018,
     "make": "Kia",
@@ -4934,7 +4934,7 @@
     "title_status": "clean",
     "province": "British Columbia",
     "city": "Burnaby",
-    "auction_start": "2026-12-11T20:00:00",
+    "auction_start": "2026-12-09T20:00:00",
     "starting_bid": 13500,
     "reserve_price": 19000,
     "buy_now_price": null,
@@ -4951,7 +4951,7 @@
     "bid_count": 15
   },
   {
-    "id": "3d167783-f0de-4837-95aa-c0f5e7a5490c",
+    "id": "7fd50e08-56dc-4856-a9e4-8a922cfa413f",
     "vin": "2JHSLXKE2B11VZUR0",
     "year": 2022,
     "make": "GMC",
@@ -4978,7 +4978,7 @@
     "title_status": "salvage",
     "province": "Manitoba",
     "city": "Winnipeg",
-    "auction_start": "2026-12-13T13:00:00",
+    "auction_start": "2026-12-11T13:00:00",
     "starting_bid": 6000,
     "reserve_price": 9000,
     "buy_now_price": null,
@@ -4996,7 +4996,7 @@
     "bid_count": 12
   },
   {
-    "id": "b985be98-e2ee-451f-9f16-d48995fb53a6",
+    "id": "b8d42d2d-f930-4a0c-adcd-e233d054f615",
     "vin": "Z06P4ACK5D9CMYMCB",
     "year": 2021,
     "make": "Nissan",
@@ -5018,7 +5018,7 @@
     "title_status": "clean",
     "province": "Nova Scotia",
     "city": "Halifax",
-    "auction_start": "2026-12-12T10:00:00",
+    "auction_start": "2026-12-10T10:00:00",
     "starting_bid": 11000,
     "reserve_price": null,
     "buy_now_price": 20500,
@@ -5033,7 +5033,7 @@
     "bid_count": 0
   },
   {
-    "id": "5bc4b1a0-2b0a-4be9-956e-02ff92106aea",
+    "id": "a598149d-9d07-49e9-bea8-2897368d9d7a",
     "vin": "92SY4UM78B12YXW5R",
     "year": 2026,
     "make": "GMC",
@@ -5053,7 +5053,7 @@
     "title_status": "clean",
     "province": "British Columbia",
     "city": "Surrey",
-    "auction_start": "2026-12-08T16:00:00",
+    "auction_start": "2026-12-06T16:00:00",
     "starting_bid": 19500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -5070,7 +5070,7 @@
     "bid_count": 15
   },
   {
-    "id": "eb2bf64f-9210-4bf5-8197-38af9e8a8bf1",
+    "id": "144cca9c-1895-4b88-8087-1ff0b1a56146",
     "vin": "7RRVTCGS4GWH5MC1T",
     "year": 2018,
     "make": "Kia",
@@ -5092,7 +5092,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Vaughan",
-    "auction_start": "2026-12-08T20:00:00",
+    "auction_start": "2026-12-06T20:00:00",
     "starting_bid": 9500,
     "reserve_price": 12000,
     "buy_now_price": null,
@@ -5109,7 +5109,7 @@
     "bid_count": 14
   },
   {
-    "id": "58a0253c-864b-44af-b03f-5e1e0cf822ce",
+    "id": "c45fcdc3-2d66-49d5-a285-91b524f91daf",
     "vin": "JFMEF1FX6KDT694G3",
     "year": 2024,
     "make": "Honda",
@@ -5131,7 +5131,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Montreal",
-    "auction_start": "2026-12-10T16:00:00",
+    "auction_start": "2026-12-08T16:00:00",
     "starting_bid": 17000,
     "reserve_price": 22500,
     "buy_now_price": null,
@@ -5148,7 +5148,7 @@
     "bid_count": 0
   },
   {
-    "id": "17e841c3-c470-42ef-a106-920193c47aa4",
+    "id": "cf3f4e71-a58c-434d-85c9-fcd101d84f58",
     "vin": "PS32PR2A3EUETEE1D",
     "year": 2022,
     "make": "Jeep",
@@ -5168,7 +5168,7 @@
     "title_status": "clean",
     "province": "Manitoba",
     "city": "Brandon",
-    "auction_start": "2026-12-12T18:00:00",
+    "auction_start": "2026-12-10T18:00:00",
     "starting_bid": 25000,
     "reserve_price": 29000,
     "buy_now_price": 37000,
@@ -5183,7 +5183,7 @@
     "bid_count": 14
   },
   {
-    "id": "3e3f768c-b93b-44e7-8db3-521abb25d56e",
+    "id": "6a1e36d3-8eac-4af6-9a6e-4c5b3707d80c",
     "vin": "3T3LCBN31E1C5L2G1",
     "year": 2025,
     "make": "Jeep",
@@ -5203,7 +5203,7 @@
     "title_status": "clean",
     "province": "Alberta",
     "city": "Airdrie",
-    "auction_start": "2026-12-08T19:00:00",
+    "auction_start": "2026-12-06T19:00:00",
     "starting_bid": 25500,
     "reserve_price": 34500,
     "buy_now_price": null,
@@ -5220,7 +5220,7 @@
     "bid_count": 0
   },
   {
-    "id": "df91f67e-b200-482e-be01-1e52af6bad7b",
+    "id": "7f8d91b4-2e38-44bb-831b-5b57fdaaf93f",
     "vin": "L99VU30X7UE5VFG7T",
     "year": 2019,
     "make": "Ram",
@@ -5244,7 +5244,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Hamilton",
-    "auction_start": "2026-12-10T19:00:00",
+    "auction_start": "2026-12-08T19:00:00",
     "starting_bid": 14000,
     "reserve_price": null,
     "buy_now_price": null,
@@ -5262,7 +5262,7 @@
     "bid_count": 0
   },
   {
-    "id": "7e5d0eee-0031-4228-95a0-a1a4358f34f3",
+    "id": "4114b643-f787-4610-86f0-9e84c043cd8c",
     "vin": "92GFN0WM7JME8970W",
     "year": 2017,
     "make": "Ford",
@@ -5286,7 +5286,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Sherbrooke",
-    "auction_start": "2026-12-10T12:00:00",
+    "auction_start": "2026-12-08T12:00:00",
     "starting_bid": 10000,
     "reserve_price": 18000,
     "buy_now_price": 19500,
@@ -5301,7 +5301,7 @@
     "bid_count": 7
   },
   {
-    "id": "0dcb6b64-1f26-4d9b-9cde-d7dab1a2129b",
+    "id": "5b0fa2ac-7449-450d-843c-d9a132f1744c",
     "vin": "TXNJXSHK9R2XVN0MP",
     "year": 2025,
     "make": "GMC",
@@ -5321,7 +5321,7 @@
     "title_status": "clean",
     "province": "British Columbia",
     "city": "Richmond",
-    "auction_start": "2026-12-12T13:00:00",
+    "auction_start": "2026-12-10T13:00:00",
     "starting_bid": 17000,
     "reserve_price": 25500,
     "buy_now_price": null,
@@ -5338,7 +5338,7 @@
     "bid_count": 0
   },
   {
-    "id": "bc140f9b-15a5-4ef3-bba1-7381c006eeb9",
+    "id": "fe213602-c113-4d75-aa82-85a3076df4aa",
     "vin": "PT2PURJ94XDU2JF9W",
     "year": 2024,
     "make": "Honda",
@@ -5360,7 +5360,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Sherbrooke",
-    "auction_start": "2026-12-13T11:00:00",
+    "auction_start": "2026-12-11T11:00:00",
     "starting_bid": 25000,
     "reserve_price": 30500,
     "buy_now_price": null,
@@ -5375,7 +5375,7 @@
     "bid_count": 7
   },
   {
-    "id": "be05875c-cb97-45d2-99d4-5ac2c77934ec",
+    "id": "f823ea6c-a032-493b-bdca-5bb9893dfad3",
     "vin": "0FYLWXYU9EZVU6EKD",
     "year": 2017,
     "make": "Chevrolet",
@@ -5398,7 +5398,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Windsor",
-    "auction_start": "2026-12-14T19:00:00",
+    "auction_start": "2026-12-12T19:00:00",
     "starting_bid": 7000,
     "reserve_price": 12000,
     "buy_now_price": null,
@@ -5415,7 +5415,7 @@
     "bid_count": 0
   },
   {
-    "id": "a2df9eca-1ee9-46e6-977c-630a359c93b0",
+    "id": "6d287f6d-198f-40f5-b5ba-219f9821b8b7",
     "vin": "CCBVYE0M84BX5DBCM",
     "year": 2020,
     "make": "Nissan",
@@ -5435,7 +5435,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Hamilton",
-    "auction_start": "2026-12-09T15:00:00",
+    "auction_start": "2026-12-07T15:00:00",
     "starting_bid": 10500,
     "reserve_price": 14500,
     "buy_now_price": null,
@@ -5452,7 +5452,7 @@
     "bid_count": 0
   },
   {
-    "id": "d44e88f6-8db0-4ada-9409-e10343319236",
+    "id": "5ad0333c-2ecb-42c6-aa60-e51213905725",
     "vin": "88M90THE2JM2CDAM2",
     "year": 2018,
     "make": "Ram",
@@ -5472,7 +5472,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Quebec City",
-    "auction_start": "2026-12-11T09:00:00",
+    "auction_start": "2026-12-09T09:00:00",
     "starting_bid": 14500,
     "reserve_price": 19500,
     "buy_now_price": null,
@@ -5487,7 +5487,7 @@
     "bid_count": 1
   },
   {
-    "id": "99f3a27b-8861-4d8d-8be7-2d7daee5b3cf",
+    "id": "29cff66a-17ee-4b42-baa4-31d1a2283991",
     "vin": "FLF13XRC21NCLNW80",
     "year": 2023,
     "make": "BMW",
@@ -5510,7 +5510,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Markham",
-    "auction_start": "2026-12-10T20:00:00",
+    "auction_start": "2026-12-08T20:00:00",
     "starting_bid": 26000,
     "reserve_price": 34500,
     "buy_now_price": null,
@@ -5527,7 +5527,7 @@
     "bid_count": 0
   },
   {
-    "id": "da07f04f-3fab-4885-9c8a-8885ae3d1039",
+    "id": "abd459df-de07-415e-9fd1-614200c4b939",
     "vin": "AHZ4JN6B491XFVSU9",
     "year": 2024,
     "make": "Kia",
@@ -5547,7 +5547,7 @@
     "title_status": "clean",
     "province": "British Columbia",
     "city": "Burnaby",
-    "auction_start": "2026-12-08T10:00:00",
+    "auction_start": "2026-12-06T10:00:00",
     "starting_bid": 13500,
     "reserve_price": 20500,
     "buy_now_price": null,
@@ -5562,7 +5562,7 @@
     "bid_count": 0
   },
   {
-    "id": "86427287-c379-4850-855c-973ccf1fb03f",
+    "id": "f8de9aaa-9d8d-46b7-a8c1-64748862e8ea",
     "vin": "FSM02VBU11YBGS1UZ",
     "year": 2020,
     "make": "Tesla",
@@ -5586,7 +5586,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Vaughan",
-    "auction_start": "2026-12-14T17:00:00",
+    "auction_start": "2026-12-12T17:00:00",
     "starting_bid": 24500,
     "reserve_price": 31500,
     "buy_now_price": null,
@@ -5602,7 +5602,7 @@
     "bid_count": 6
   },
   {
-    "id": "3f6543a3-1476-46dc-b74b-c3bce7182f5c",
+    "id": "9e935e87-0519-429a-a972-916c53673371",
     "vin": "25VE3PTK2AMLSL7P5",
     "year": 2019,
     "make": "Ram",
@@ -5627,7 +5627,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Kitchener",
-    "auction_start": "2026-12-09T16:00:00",
+    "auction_start": "2026-12-07T16:00:00",
     "starting_bid": 15500,
     "reserve_price": 25000,
     "buy_now_price": 30000,
@@ -5643,7 +5643,7 @@
     "bid_count": 0
   },
   {
-    "id": "3c07115d-3b76-4933-9bb7-eb85537379c6",
+    "id": "dd1341c5-6209-4160-b8f4-f5fdffe0dbdd",
     "vin": "6YLWYUY48NHV2UDUH",
     "year": 2025,
     "make": "Jeep",
@@ -5663,7 +5663,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Kitchener",
-    "auction_start": "2026-12-10T18:00:00",
+    "auction_start": "2026-12-08T18:00:00",
     "starting_bid": 27000,
     "reserve_price": 40500,
     "buy_now_price": null,
@@ -5680,7 +5680,7 @@
     "bid_count": 0
   },
   {
-    "id": "482fa6f6-549b-47ea-a44e-0c840e1e0036",
+    "id": "1fc2991b-3573-4422-be8d-c877ea680956",
     "vin": "0HHDF5AV751RHACU5",
     "year": 2017,
     "make": "Volkswagen",
@@ -5705,7 +5705,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Markham",
-    "auction_start": "2026-12-11T12:00:00",
+    "auction_start": "2026-12-09T12:00:00",
     "starting_bid": 7500,
     "reserve_price": 11000,
     "buy_now_price": 13500,
@@ -5722,7 +5722,7 @@
     "bid_count": 0
   },
   {
-    "id": "9690384e-2b61-4402-a255-50c64b90d63d",
+    "id": "a259586a-fd12-4c06-97b7-22e8033de572",
     "vin": "1R9PLSJR786A6803Z",
     "year": 2021,
     "make": "Ram",
@@ -5745,7 +5745,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Hamilton",
-    "auction_start": "2026-12-13T13:00:00",
+    "auction_start": "2026-12-11T13:00:00",
     "starting_bid": 29500,
     "reserve_price": 38000,
     "buy_now_price": null,
@@ -5763,7 +5763,7 @@
     "bid_count": 0
   },
   {
-    "id": "234b7794-bccc-45a5-ab56-a4912479f55a",
+    "id": "6cb39fb4-612a-49cd-a819-22c4610e5094",
     "vin": "FFXEGDLJ5R161PW5J",
     "year": 2023,
     "make": "Kia",
@@ -5785,7 +5785,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Vaughan",
-    "auction_start": "2026-12-11T12:00:00",
+    "auction_start": "2026-12-09T12:00:00",
     "starting_bid": 17500,
     "reserve_price": 26500,
     "buy_now_price": null,
@@ -5802,7 +5802,7 @@
     "bid_count": 0
   },
   {
-    "id": "2d982b16-fa99-4b8d-9552-78d95292b8a2",
+    "id": "501f5a16-e21a-44dd-b3ca-92ac724a895c",
     "vin": "5HL2DCJG0B2CV4UVF",
     "year": 2021,
     "make": "Ford",
@@ -5825,7 +5825,7 @@
     "title_status": "clean",
     "province": "Alberta",
     "city": "Red Deer",
-    "auction_start": "2026-12-10T12:00:00",
+    "auction_start": "2026-12-08T12:00:00",
     "starting_bid": 24500,
     "reserve_price": 36000,
     "buy_now_price": null,
@@ -5840,7 +5840,7 @@
     "bid_count": 0
   },
   {
-    "id": "4400e07f-c53a-4490-b8f5-f71309c438ad",
+    "id": "f1158ceb-2f5c-4b7d-ba19-daafc54a0171",
     "vin": "6TVR2DFY5TEPTD4AW",
     "year": 2016,
     "make": "Ram",
@@ -5865,7 +5865,7 @@
     "title_status": "clean",
     "province": "British Columbia",
     "city": "Langley",
-    "auction_start": "2026-12-13T13:00:00",
+    "auction_start": "2026-12-11T13:00:00",
     "starting_bid": 12500,
     "reserve_price": 16000,
     "buy_now_price": null,
@@ -5882,7 +5882,7 @@
     "bid_count": 0
   },
   {
-    "id": "3aedb096-3689-42d5-aa8f-82dbeb233268",
+    "id": "630227e7-4268-4873-9e2f-321d7b68fe9b",
     "vin": "L9HTV723006H7KDWX",
     "year": 2026,
     "make": "Ford",
@@ -5902,7 +5902,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Barrie",
-    "auction_start": "2026-12-14T10:00:00",
+    "auction_start": "2026-12-12T10:00:00",
     "starting_bid": 18500,
     "reserve_price": 31500,
     "buy_now_price": null,
@@ -5919,7 +5919,7 @@
     "bid_count": 13
   },
   {
-    "id": "b5e98bff-4834-4c44-b681-6816d9c75056",
+    "id": "2cd3bf9a-bfa9-4e44-97fc-f726d1cacd4e",
     "vin": "PVG51NLE01TDE16TU",
     "year": 2025,
     "make": "Volkswagen",
@@ -5941,7 +5941,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Quebec City",
-    "auction_start": "2026-12-08T14:00:00",
+    "auction_start": "2026-12-06T14:00:00",
     "starting_bid": 14000,
     "reserve_price": null,
     "buy_now_price": null,
@@ -5956,7 +5956,7 @@
     "bid_count": 7
   },
   {
-    "id": "f3afcf44-160a-4eca-9b30-a54d64a51e17",
+    "id": "98309b2a-5ec7-4c5c-a568-dc9e98ab6a6c",
     "vin": "D1793GZD8WRX2FMRN",
     "year": 2026,
     "make": "Toyota",
@@ -5976,7 +5976,7 @@
     "title_status": "clean",
     "province": "Nova Scotia",
     "city": "Halifax",
-    "auction_start": "2026-12-14T13:00:00",
+    "auction_start": "2026-12-12T13:00:00",
     "starting_bid": 26000,
     "reserve_price": 37500,
     "buy_now_price": null,
@@ -5992,7 +5992,7 @@
     "bid_count": 0
   },
   {
-    "id": "97339243-8360-4279-af3a-8c27dcbf3180",
+    "id": "88943789-9815-4d9f-8374-14109873e53a",
     "vin": "Z9JN0PCU620CJ99EH",
     "year": 2026,
     "make": "Kia",
@@ -6014,7 +6014,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Markham",
-    "auction_start": "2026-12-13T13:00:00",
+    "auction_start": "2026-12-11T13:00:00",
     "starting_bid": 18500,
     "reserve_price": null,
     "buy_now_price": 39000,
@@ -6031,7 +6031,7 @@
     "bid_count": 0
   },
   {
-    "id": "d79d23c6-d85e-4027-ae37-d7a86e70ae0d",
+    "id": "df598c4b-0277-49a0-b7ee-f84912d4e18b",
     "vin": "CBV5A9RA3LU27L5KW",
     "year": 2024,
     "make": "GMC",
@@ -6051,7 +6051,7 @@
     "title_status": "clean",
     "province": "British Columbia",
     "city": "Surrey",
-    "auction_start": "2026-12-09T17:00:00",
+    "auction_start": "2026-12-07T17:00:00",
     "starting_bid": 18500,
     "reserve_price": 24500,
     "buy_now_price": null,
@@ -6066,7 +6066,7 @@
     "bid_count": 0
   },
   {
-    "id": "34ba35ed-64e1-4cd2-b258-0677980f331e",
+    "id": "db5a00f8-7e2d-40cb-b54e-6e282fc3a753",
     "vin": "0SVB45MA96SRAPN94",
     "year": 2022,
     "make": "Ford",
@@ -6086,7 +6086,7 @@
     "title_status": "clean",
     "province": "British Columbia",
     "city": "Burnaby",
-    "auction_start": "2026-12-12T11:00:00",
+    "auction_start": "2026-12-10T11:00:00",
     "starting_bid": 16500,
     "reserve_price": null,
     "buy_now_price": 24000,
@@ -6103,7 +6103,7 @@
     "bid_count": 11
   },
   {
-    "id": "a356e786-dc82-4c0c-8961-a05cc022c1f8",
+    "id": "b4649d0f-4e37-4059-a804-0eade39eba84",
     "vin": "36GX154047R7ZJEF2",
     "year": 2020,
     "make": "Volkswagen",
@@ -6125,7 +6125,7 @@
     "title_status": "clean",
     "province": "British Columbia",
     "city": "Burnaby",
-    "auction_start": "2026-12-12T18:00:00",
+    "auction_start": "2026-12-10T18:00:00",
     "starting_bid": 8500,
     "reserve_price": 15000,
     "buy_now_price": null,
@@ -6141,7 +6141,7 @@
     "bid_count": 0
   },
   {
-    "id": "1b9565da-8166-4d27-8a04-98a9f392b621",
+    "id": "ef21c6e5-4966-4943-a3a7-491acbdad37a",
     "vin": "BV22HVNS4KWVB1KVH",
     "year": 2026,
     "make": "BMW",
@@ -6167,7 +6167,7 @@
     "title_status": "rebuilt",
     "province": "Quebec",
     "city": "Longueuil",
-    "auction_start": "2026-12-10T13:00:00",
+    "auction_start": "2026-12-08T13:00:00",
     "starting_bid": 30500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -6183,7 +6183,7 @@
     "bid_count": 0
   },
   {
-    "id": "41b0566c-1313-4072-9a52-17f4fb3a8218",
+    "id": "811e398b-9735-4479-a9b5-72356f17b3c7",
     "vin": "LDGUF3Y912FM9SB01",
     "year": 2017,
     "make": "Toyota",
@@ -6208,7 +6208,7 @@
     "title_status": "clean",
     "province": "Alberta",
     "city": "Calgary",
-    "auction_start": "2026-12-08T17:00:00",
+    "auction_start": "2026-12-06T17:00:00",
     "starting_bid": 7000,
     "reserve_price": 10500,
     "buy_now_price": null,
@@ -6224,7 +6224,7 @@
     "bid_count": 0
   },
   {
-    "id": "e66d357e-0fc8-42f1-9f10-13bf193e376c",
+    "id": "0f6e8e79-3924-48a2-8698-68c50f523ee7",
     "vin": "6VVBJ0D79GW4TW1DF",
     "year": 2016,
     "make": "Mazda",
@@ -6250,7 +6250,7 @@
     "title_status": "rebuilt",
     "province": "Ontario",
     "city": "Kitchener",
-    "auction_start": "2026-12-09T14:00:00",
+    "auction_start": "2026-12-07T14:00:00",
     "starting_bid": 2500,
     "reserve_price": 3500,
     "buy_now_price": null,
@@ -6268,7 +6268,7 @@
     "bid_count": 0
   },
   {
-    "id": "fec27ab1-2cfe-4757-b1d6-210391a713df",
+    "id": "1e9faa05-798a-4a40-a7bb-4ddd82e74700",
     "vin": "SBH95Z6F5D4EBC7UD",
     "year": 2023,
     "make": "Ram",
@@ -6291,7 +6291,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Laval",
-    "auction_start": "2026-12-12T17:00:00",
+    "auction_start": "2026-12-10T17:00:00",
     "starting_bid": 33500,
     "reserve_price": null,
     "buy_now_price": 54500,
@@ -6308,7 +6308,7 @@
     "bid_count": 8
   },
   {
-    "id": "1e46eebf-6dfb-40ec-b403-04ee55bed697",
+    "id": "818d5395-42d7-4617-ae4d-3dd2bcbf640a",
     "vin": "8ZJU0XEU7M0AE7MUU",
     "year": 2016,
     "make": "Volkswagen",
@@ -6332,7 +6332,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Vaughan",
-    "auction_start": "2026-12-13T10:00:00",
+    "auction_start": "2026-12-11T10:00:00",
     "starting_bid": 9500,
     "reserve_price": 11500,
     "buy_now_price": null,
@@ -6349,7 +6349,7 @@
     "bid_count": 17
   },
   {
-    "id": "5646b1b9-abbc-455a-8c62-753dfd9c1c9f",
+    "id": "7dac2f30-2475-4c8a-a4b2-4ec4b45a63d9",
     "vin": "4AYRUSAC3VFE0KMCB",
     "year": 2026,
     "make": "Chevrolet",
@@ -6369,7 +6369,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Sherbrooke",
-    "auction_start": "2026-12-08T13:00:00",
+    "auction_start": "2026-12-06T13:00:00",
     "starting_bid": 25500,
     "reserve_price": 29500,
     "buy_now_price": null,
@@ -6385,7 +6385,7 @@
     "bid_count": 17
   },
   {
-    "id": "86706bf9-1f95-4d63-9f2d-f0c036e60853",
+    "id": "96be0d90-ba82-4980-8c40-2d8a7e908957",
     "vin": "UDUA095P8U81D9BSN",
     "year": 2022,
     "make": "Hyundai",
@@ -6405,7 +6405,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Windsor",
-    "auction_start": "2026-12-10T15:00:00",
+    "auction_start": "2026-12-08T15:00:00",
     "starting_bid": 17500,
     "reserve_price": null,
     "buy_now_price": 25500,
@@ -6420,7 +6420,7 @@
     "bid_count": 0
   },
   {
-    "id": "bd830adb-9f59-4276-819a-53a0929dcdc6",
+    "id": "aa7ac4fd-e839-4da4-bff2-32b67e56c108",
     "vin": "A6CMXDF37X7XXDR3H",
     "year": 2020,
     "make": "Honda",
@@ -6442,7 +6442,7 @@
     "title_status": "clean",
     "province": "Alberta",
     "city": "Calgary",
-    "auction_start": "2026-12-14T16:00:00",
+    "auction_start": "2026-12-12T16:00:00",
     "starting_bid": 12000,
     "reserve_price": null,
     "buy_now_price": 19500,
@@ -6458,7 +6458,7 @@
     "bid_count": 0
   },
   {
-    "id": "af468261-b60f-4f42-baa6-1175a6931b80",
+    "id": "76c2ad8e-6365-4d8c-8b5b-1fdff9aef2d7",
     "vin": "A8NYAM8T7KPZZHD22",
     "year": 2021,
     "make": "BMW",
@@ -6482,7 +6482,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Longueuil",
-    "auction_start": "2026-12-12T20:00:00",
+    "auction_start": "2026-12-10T20:00:00",
     "starting_bid": 19000,
     "reserve_price": null,
     "buy_now_price": 41000,
@@ -6500,7 +6500,7 @@
     "bid_count": 4
   },
   {
-    "id": "c289e14a-8176-42e3-9455-be86a5d53d66",
+    "id": "56a5e92e-a9a8-47ca-8e69-53696adce57d",
     "vin": "59754R0G1L9NRATS3",
     "year": 2016,
     "make": "Ford",
@@ -6525,7 +6525,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "London",
-    "auction_start": "2026-12-14T12:00:00",
+    "auction_start": "2026-12-12T12:00:00",
     "starting_bid": 4500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -6541,7 +6541,7 @@
     "bid_count": 0
   },
   {
-    "id": "08c52aab-a504-47ed-bda8-1323e5861159",
+    "id": "09bd449f-c9b1-463b-afde-b88f5ed4700e",
     "vin": "3ULS67UN2202586LE",
     "year": 2017,
     "make": "Mazda",
@@ -6567,7 +6567,7 @@
     "title_status": "salvage",
     "province": "Ontario",
     "city": "Kitchener",
-    "auction_start": "2026-12-10T18:00:00",
+    "auction_start": "2026-12-08T18:00:00",
     "starting_bid": 2500,
     "reserve_price": 3000,
     "buy_now_price": null,
@@ -6585,7 +6585,7 @@
     "bid_count": 0
   },
   {
-    "id": "5d012878-ecfb-40f8-a8f0-2b28d65188f3",
+    "id": "69642525-5ecf-4d63-a50e-c4f3137f3c77",
     "vin": "JX5EYVFR7RJ7T4E0C",
     "year": 2025,
     "make": "Ram",
@@ -6605,7 +6605,7 @@
     "title_status": "clean",
     "province": "Manitoba",
     "city": "Brandon",
-    "auction_start": "2026-12-10T20:00:00",
+    "auction_start": "2026-12-08T20:00:00",
     "starting_bid": 24000,
     "reserve_price": null,
     "buy_now_price": null,
@@ -6621,7 +6621,7 @@
     "bid_count": 4
   },
   {
-    "id": "c3fcc961-07c3-400f-b3b1-c990ba110c16",
+    "id": "dc13b2af-6b8d-4e92-896e-d3d982138e1f",
     "vin": "DUFJRX3K1P8CESNEE",
     "year": 2017,
     "make": "Ram",
@@ -6644,7 +6644,7 @@
     "title_status": "clean",
     "province": "British Columbia",
     "city": "Surrey",
-    "auction_start": "2026-12-11T11:00:00",
+    "auction_start": "2026-12-09T11:00:00",
     "starting_bid": 16000,
     "reserve_price": 21000,
     "buy_now_price": 24000,
@@ -6660,7 +6660,7 @@
     "bid_count": 5
   },
   {
-    "id": "7d961762-b22e-40d8-8de7-324991ac8281",
+    "id": "577c24ed-4806-4aaf-949a-d1d2705bb16d",
     "vin": "WWBW3MLK44YE1PLFA",
     "year": 2023,
     "make": "Hyundai",
@@ -6680,7 +6680,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Hamilton",
-    "auction_start": "2026-12-11T19:00:00",
+    "auction_start": "2026-12-09T19:00:00",
     "starting_bid": 13000,
     "reserve_price": 20000,
     "buy_now_price": null,
@@ -6695,7 +6695,7 @@
     "bid_count": 14
   },
   {
-    "id": "ddb6c05f-8d8f-44a3-9ad9-ab615771db80",
+    "id": "96333527-7421-4cf9-8502-f59aeb02c9ae",
     "vin": "0DC9XCMM66U5L8PSJ",
     "year": 2020,
     "make": "Subaru",
@@ -6721,7 +6721,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Montreal",
-    "auction_start": "2026-12-14T12:00:00",
+    "auction_start": "2026-12-12T12:00:00",
     "starting_bid": 9500,
     "reserve_price": 13000,
     "buy_now_price": 14500,
@@ -6738,7 +6738,7 @@
     "bid_count": 13
   },
   {
-    "id": "ad8c73c9-0fd2-4e6d-9030-d838ef35f069",
+    "id": "7577a1de-b8c3-4202-b33c-0b6edb1915e7",
     "vin": "M93TZBXW8FMZYM3KR",
     "year": 2025,
     "make": "Toyota",
@@ -6758,7 +6758,7 @@
     "title_status": "rebuilt",
     "province": "Ontario",
     "city": "Hamilton",
-    "auction_start": "2026-12-08T09:00:00",
+    "auction_start": "2026-12-06T09:00:00",
     "starting_bid": 13500,
     "reserve_price": 20500,
     "buy_now_price": 24500,
@@ -6773,7 +6773,7 @@
     "bid_count": 5
   },
   {
-    "id": "4023467f-5573-4eda-bf10-d9a858f5a250",
+    "id": "58f4f157-5138-4046-a52e-3d7c2eecd4fb",
     "vin": "AYWNRW4F0W7L0YLR5",
     "year": 2026,
     "make": "Mazda",
@@ -6795,7 +6795,7 @@
     "title_status": "clean",
     "province": "Alberta",
     "city": "Airdrie",
-    "auction_start": "2026-12-10T19:00:00",
+    "auction_start": "2026-12-08T19:00:00",
     "starting_bid": 21500,
     "reserve_price": 33000,
     "buy_now_price": null,
@@ -6811,7 +6811,7 @@
     "bid_count": 1
   },
   {
-    "id": "cd8f56c8-2172-4bfb-b1bb-81aa4d64a192",
+    "id": "f44955eb-79a7-4565-995e-481777c7c23c",
     "vin": "UG6XPYHC9D1KY29X1",
     "year": 2020,
     "make": "Jeep",
@@ -6834,7 +6834,7 @@
     "title_status": "clean",
     "province": "Alberta",
     "city": "Edmonton",
-    "auction_start": "2026-12-08T14:00:00",
+    "auction_start": "2026-12-06T14:00:00",
     "starting_bid": 10000,
     "reserve_price": 17500,
     "buy_now_price": null,
@@ -6850,7 +6850,7 @@
     "bid_count": 0
   },
   {
-    "id": "96514faf-8d09-4edf-86e4-96a058e0c18a",
+    "id": "a65bf419-1649-48c4-9ab8-9442d2039190",
     "vin": "BEBB13GS8KSECNMMH",
     "year": 2019,
     "make": "Nissan",
@@ -6875,7 +6875,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Montreal",
-    "auction_start": "2026-12-09T12:00:00",
+    "auction_start": "2026-12-07T12:00:00",
     "starting_bid": 8500,
     "reserve_price": 11500,
     "buy_now_price": 14000,
@@ -6892,7 +6892,7 @@
     "bid_count": 5
   },
   {
-    "id": "11444f0a-6a50-4ea1-81a6-abc0baa04cdf",
+    "id": "4b27d6e8-098c-445f-a409-2079a684b76c",
     "vin": "L537FSX68Y25CU7LV",
     "year": 2017,
     "make": "BMW",
@@ -6918,7 +6918,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Ottawa",
-    "auction_start": "2026-12-11T11:00:00",
+    "auction_start": "2026-12-09T11:00:00",
     "starting_bid": 16000,
     "reserve_price": 22000,
     "buy_now_price": null,
@@ -6935,7 +6935,7 @@
     "bid_count": 3
   },
   {
-    "id": "2320ab88-0263-4026-8ca4-868c51ae98b5",
+    "id": "d16caa75-80cf-40da-8a9b-a63a74475ac2",
     "vin": "5B9VS98U3JZBC95R9",
     "year": 2022,
     "make": "GMC",
@@ -6955,7 +6955,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Laval",
-    "auction_start": "2026-12-14T10:00:00",
+    "auction_start": "2026-12-12T10:00:00",
     "starting_bid": 13000,
     "reserve_price": 21500,
     "buy_now_price": null,
@@ -6971,7 +6971,7 @@
     "bid_count": 0
   },
   {
-    "id": "ad83f4e4-5a78-42a3-a6d0-2d5f457f458e",
+    "id": "edfdc768-b246-456e-9180-b4a9c8c178b3",
     "vin": "9VJ9XEE52GPMG0CFS",
     "year": 2025,
     "make": "Nissan",
@@ -6995,7 +6995,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Toronto",
-    "auction_start": "2026-12-09T16:00:00",
+    "auction_start": "2026-12-07T16:00:00",
     "starting_bid": 16500,
     "reserve_price": 24500,
     "buy_now_price": null,
@@ -7011,7 +7011,7 @@
     "bid_count": 0
   },
   {
-    "id": "3f34875d-f666-4d4a-8ee6-0b86fbd9c42f",
+    "id": "351243a6-8cdb-4f7c-9401-63eb0ec4507d",
     "vin": "X36LFSM05KDKN2NM2",
     "year": 2022,
     "make": "Ram",
@@ -7031,7 +7031,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Markham",
-    "auction_start": "2026-12-12T14:00:00",
+    "auction_start": "2026-12-10T14:00:00",
     "starting_bid": 20000,
     "reserve_price": 32000,
     "buy_now_price": null,
@@ -7048,7 +7048,7 @@
     "bid_count": 16
   },
   {
-    "id": "0605e353-f5c4-4dea-a905-10f326267fa1",
+    "id": "e4840c59-1563-4714-b4ee-f8367b73e4d4",
     "vin": "D378VAWK3K0LPJM36",
     "year": 2020,
     "make": "GMC",
@@ -7068,7 +7068,7 @@
     "title_status": "clean",
     "province": "British Columbia",
     "city": "Victoria",
-    "auction_start": "2026-12-09T18:00:00",
+    "auction_start": "2026-12-07T18:00:00",
     "starting_bid": 20500,
     "reserve_price": 34000,
     "buy_now_price": null,
@@ -7084,7 +7084,7 @@
     "bid_count": 18
   },
   {
-    "id": "bb2b4e53-e339-477e-9c34-8b76f54cc75a",
+    "id": "587dc244-5fe5-4a19-8a44-e332a9edf5f9",
     "vin": "0YTHTDNJ582J5T9R5",
     "year": 2023,
     "make": "Tesla",
@@ -7104,7 +7104,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Quebec City",
-    "auction_start": "2026-12-09T15:00:00",
+    "auction_start": "2026-12-07T15:00:00",
     "starting_bid": 24000,
     "reserve_price": 35000,
     "buy_now_price": null,
@@ -7120,7 +7120,7 @@
     "bid_count": 7
   },
   {
-    "id": "7da090ea-4f94-4faa-8a8d-7b7d5e41fd34",
+    "id": "7c34b249-03d6-4a28-9192-66b65cb56724",
     "vin": "N9CU9G8X2S6YS6745",
     "year": 2017,
     "make": "BMW",
@@ -7146,7 +7146,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Mississauga",
-    "auction_start": "2026-12-08T13:00:00",
+    "auction_start": "2026-12-06T13:00:00",
     "starting_bid": 10500,
     "reserve_price": 16000,
     "buy_now_price": null,
@@ -7162,7 +7162,7 @@
     "bid_count": 14
   },
   {
-    "id": "a5735782-8187-452d-948b-88a1bd727fea",
+    "id": "85cdb42e-83bf-40e3-8251-3f498306f1ac",
     "vin": "26MC7BD37EPNCTC39",
     "year": 2025,
     "make": "Honda",
@@ -7182,7 +7182,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Toronto",
-    "auction_start": "2026-12-13T17:00:00",
+    "auction_start": "2026-12-11T17:00:00",
     "starting_bid": 16500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -7200,7 +7200,7 @@
     "bid_count": 1
   },
   {
-    "id": "c8c09448-3804-473d-ae9e-c073653b3f0f",
+    "id": "0a314f5a-ecc1-4917-aa97-ea16e05519da",
     "vin": "NM8MVPWA9D5Z48692",
     "year": 2019,
     "make": "Honda",
@@ -7223,7 +7223,7 @@
     "title_status": "clean",
     "province": "Manitoba",
     "city": "Winnipeg",
-    "auction_start": "2026-12-11T15:00:00",
+    "auction_start": "2026-12-09T15:00:00",
     "starting_bid": 7000,
     "reserve_price": 9500,
     "buy_now_price": null,
@@ -7238,7 +7238,7 @@
     "bid_count": 0
   },
   {
-    "id": "61b37e2c-f160-4281-a7f9-fd076dd7e595",
+    "id": "4e1df9c2-a2c3-4310-9985-a06e94018b6a",
     "vin": "6SHX4WFJ6YYDUFJR5",
     "year": 2023,
     "make": "Chevrolet",
@@ -7261,7 +7261,7 @@
     "title_status": "rebuilt",
     "province": "Quebec",
     "city": "Montreal",
-    "auction_start": "2026-12-11T15:00:00",
+    "auction_start": "2026-12-09T15:00:00",
     "starting_bid": 5000,
     "reserve_price": 8000,
     "buy_now_price": null,
@@ -7278,7 +7278,7 @@
     "bid_count": 0
   },
   {
-    "id": "4b9c6595-7ede-4b13-aef3-6df117bcae6e",
+    "id": "dc4e68de-ed5a-4bd0-a680-25040f8947f9",
     "vin": "4D3B8CBA9711RHW9Y",
     "year": 2025,
     "make": "Volkswagen",
@@ -7298,7 +7298,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Quebec City",
-    "auction_start": "2026-12-12T16:00:00",
+    "auction_start": "2026-12-10T16:00:00",
     "starting_bid": 22000,
     "reserve_price": 35000,
     "buy_now_price": 42500,
@@ -7314,7 +7314,7 @@
     "bid_count": 16
   },
   {
-    "id": "8a5fe123-dc52-44b5-b844-71072970499a",
+    "id": "6f04e0b7-42d1-4e2d-ad2a-65d085861ec7",
     "vin": "3R9E02XT9DT6S745N",
     "year": 2021,
     "make": "Ford",
@@ -7334,7 +7334,7 @@
     "title_status": "rebuilt",
     "province": "British Columbia",
     "city": "Richmond",
-    "auction_start": "2026-12-10T09:00:00",
+    "auction_start": "2026-12-08T09:00:00",
     "starting_bid": 7000,
     "reserve_price": 10500,
     "buy_now_price": null,
@@ -7350,7 +7350,7 @@
     "bid_count": 0
   },
   {
-    "id": "9c889cf7-efb5-4c64-9b7f-e2e545ec9e11",
+    "id": "4281ec37-6fb1-4c8f-bc36-df09a05b3a9f",
     "vin": "TXUX049V0AFN2H25Y",
     "year": 2024,
     "make": "Nissan",
@@ -7376,7 +7376,7 @@
     "title_status": "rebuilt",
     "province": "Ontario",
     "city": "Toronto",
-    "auction_start": "2026-12-12T13:00:00",
+    "auction_start": "2026-12-10T13:00:00",
     "starting_bid": 8500,
     "reserve_price": 11500,
     "buy_now_price": null,
@@ -7392,7 +7392,7 @@
     "bid_count": 0
   },
   {
-    "id": "88177cc1-af5b-4be1-845a-4523ed7bd2e1",
+    "id": "1407f715-06d6-47d5-83f5-2b33c577d6f2",
     "vin": "UMJP9DHX8C2XZJY38",
     "year": 2026,
     "make": "Kia",
@@ -7419,7 +7419,7 @@
     "title_status": "salvage",
     "province": "Ontario",
     "city": "Kitchener",
-    "auction_start": "2026-12-12T11:00:00",
+    "auction_start": "2026-12-10T11:00:00",
     "starting_bid": 8000,
     "reserve_price": 14000,
     "buy_now_price": 18000,
@@ -7435,7 +7435,7 @@
     "bid_count": 0
   },
   {
-    "id": "2cf91ee0-da06-4f07-8afe-0c42e9bcffa2",
+    "id": "366ae263-9605-474c-b9c6-6ef4e262bcf0",
     "vin": "2PLSKYMF5UFTVYEPZ",
     "year": 2018,
     "make": "Volkswagen",
@@ -7460,7 +7460,7 @@
     "title_status": "clean",
     "province": "Quebec",
     "city": "Longueuil",
-    "auction_start": "2026-12-09T17:00:00",
+    "auction_start": "2026-12-07T17:00:00",
     "starting_bid": 11000,
     "reserve_price": 15000,
     "buy_now_price": null,
@@ -7478,7 +7478,7 @@
     "bid_count": 0
   },
   {
-    "id": "389a4b62-09b9-4b6f-8039-9b47b3477e8c",
+    "id": "409eb7cc-6c69-4564-9239-c24630e9ecb7",
     "vin": "HA562G0V0NWJ01N67",
     "year": 2023,
     "make": "GMC",
@@ -7498,7 +7498,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Hamilton",
-    "auction_start": "2026-12-08T13:00:00",
+    "auction_start": "2026-12-06T13:00:00",
     "starting_bid": 17000,
     "reserve_price": null,
     "buy_now_price": 33000,
@@ -7515,7 +7515,7 @@
     "bid_count": 9
   },
   {
-    "id": "981d03ee-dc58-4135-b3d9-a4efc602d329",
+    "id": "618c1a70-60a0-4214-bc3c-e2e4169ce1ad",
     "vin": "W5ZZL7FP02FFEAKU2",
     "year": 2019,
     "make": "Volkswagen",
@@ -7538,7 +7538,7 @@
     "title_status": "clean",
     "province": "Manitoba",
     "city": "Brandon",
-    "auction_start": "2026-12-09T12:00:00",
+    "auction_start": "2026-12-07T12:00:00",
     "starting_bid": 7500,
     "reserve_price": null,
     "buy_now_price": null,
@@ -7553,7 +7553,7 @@
     "bid_count": 0
   },
   {
-    "id": "6905ac21-191f-4bf1-9c36-d4fea62bf813",
+    "id": "3bc34603-f737-4403-ba04-e130f1ddf071",
     "vin": "86UXNVHD6SSVEPLER",
     "year": 2020,
     "make": "Kia",
@@ -7576,7 +7576,7 @@
     "title_status": "salvage",
     "province": "Quebec",
     "city": "Laval",
-    "auction_start": "2026-12-09T14:00:00",
+    "auction_start": "2026-12-07T14:00:00",
     "starting_bid": 8000,
     "reserve_price": 11500,
     "buy_now_price": null,
@@ -7591,7 +7591,7 @@
     "bid_count": 16
   },
   {
-    "id": "21ff9bad-32b9-469d-b8e2-b19585645451",
+    "id": "029f93b2-c466-4a99-9f6a-8a452a463a14",
     "vin": "61AZAYLK9UZ7W78ZW",
     "year": 2025,
     "make": "Ram",
@@ -7611,7 +7611,7 @@
     "title_status": "clean",
     "province": "British Columbia",
     "city": "Abbotsford",
-    "auction_start": "2026-12-14T13:00:00",
+    "auction_start": "2026-12-12T13:00:00",
     "starting_bid": 29000,
     "reserve_price": 49500,
     "buy_now_price": null,
@@ -7626,7 +7626,7 @@
     "bid_count": 4
   },
   {
-    "id": "5466e9db-6b13-42fe-b7e2-9042a20c5b02",
+    "id": "ed1ecbff-01da-4b0e-8ba3-f5e274bcb900",
     "vin": "6BGJ8JNY0PM78D8EH",
     "year": 2017,
     "make": "Chevrolet",
@@ -7651,7 +7651,7 @@
     "title_status": "clean",
     "province": "Alberta",
     "city": "Airdrie",
-    "auction_start": "2026-12-08T15:00:00",
+    "auction_start": "2026-12-06T15:00:00",
     "starting_bid": 6000,
     "reserve_price": 9000,
     "buy_now_price": null,
@@ -7666,7 +7666,7 @@
     "bid_count": 14
   },
   {
-    "id": "20e6b4e6-8ec1-49c0-a384-5cd7069743cd",
+    "id": "6655d08b-5d4f-4859-89a7-47d19f245f3b",
     "vin": "B46MSVX22ZF1KLW1Y",
     "year": 2020,
     "make": "Ford",
@@ -7688,7 +7688,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Markham",
-    "auction_start": "2026-12-14T15:00:00",
+    "auction_start": "2026-12-12T15:00:00",
     "starting_bid": 11000,
     "reserve_price": 17500,
     "buy_now_price": null,
@@ -7703,7 +7703,7 @@
     "bid_count": 0
   },
   {
-    "id": "68fd7573-22f0-4b00-8c0e-3923c29f6bd1",
+    "id": "5d9509a3-6957-417d-96e8-af2e8c651ea0",
     "vin": "EZ73RMG76X31G4JN4",
     "year": 2024,
     "make": "Ram",
@@ -7723,7 +7723,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Ottawa",
-    "auction_start": "2026-12-08T11:00:00",
+    "auction_start": "2026-12-06T11:00:00",
     "starting_bid": 27000,
     "reserve_price": 40000,
     "buy_now_price": 50000,
@@ -7738,7 +7738,7 @@
     "bid_count": 10
   },
   {
-    "id": "4df72382-bc4d-4db5-9754-d6d60bc4c954",
+    "id": "3c6101e5-35f5-4f6f-968d-ba58bfe04edf",
     "vin": "2A4XMBJP2FK5KU8FB",
     "year": 2017,
     "make": "Ram",
@@ -7764,7 +7764,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Barrie",
-    "auction_start": "2026-12-09T16:00:00",
+    "auction_start": "2026-12-07T16:00:00",
     "starting_bid": 12500,
     "reserve_price": null,
     "buy_now_price": 19000,
@@ -7780,7 +7780,7 @@
     "bid_count": 3
   },
   {
-    "id": "ef29d937-3bc4-43b4-a24e-3f22580b0522",
+    "id": "a4314d9c-3c46-4fcc-ab49-2ca7ba53e87b",
     "vin": "M8JEVXS42P63U30F6",
     "year": 2023,
     "make": "GMC",
@@ -7800,7 +7800,7 @@
     "title_status": "clean",
     "province": "Ontario",
     "city": "Kitchener",
-    "auction_start": "2026-12-08T14:00:00",
+    "auction_start": "2026-12-06T14:00:00",
     "starting_bid": 23000,
     "reserve_price": 31500,
     "buy_now_price": null,

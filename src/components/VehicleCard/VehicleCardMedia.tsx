@@ -1,26 +1,42 @@
 import Box from '@mui/material/Box'
 import Typography from '@mui/material/Typography'
 import type { Vehicle } from '../../types/vehicle.ts'
+import type { VehicleCardLayout } from './VehicleCard.tsx'
+
+export type VehicleMediaLayout = VehicleCardLayout | 'detail' | 'thumb'
 
 type VehicleCardMediaProps = {
   vehicle: Vehicle
+  layout: VehicleMediaLayout
+  imageIndex?: number
 }
 
-export function VehicleCardMedia({ vehicle }: VehicleCardMediaProps) {
-  const name = `${vehicle.year} ${vehicle.make} ${vehicle.model}`
+const frames = {
+  grid: { width: '100%', aspectRatio: '4 / 3' },
+  list: {
+    width: { xs: '100%', sm: 168 },
+    aspectRatio: { xs: '4 / 3', sm: 'auto' },
+    height: { sm: 112 },
+    flexShrink: 0,
+  },
+  detail: { width: '100%', aspectRatio: '4 / 3' },
+  thumb: { width: 96, aspectRatio: '4 / 3', display: 'block' },
+} as const
 
-  if (vehicle.images.length === 0) {
+export function VehicleCardMedia({ vehicle, layout, imageIndex = 0 }: VehicleCardMediaProps) {
+  const name = `${vehicle.year} ${vehicle.make} ${vehicle.model}`
+  const frame = frames[layout]
+  const src = vehicle.images[imageIndex]
+
+  if (!src) {
     return (
       <Box
         sx={{
-          gridArea: 'media',
+          ...frame,
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
-          aspectRatio: '4 / 3',
-          border: 1,
-          borderColor: 'divider',
-          borderRadius: 1,
+          bgcolor: 'action.hover',
         }}
       >
         <Typography variant="body2" color="text.secondary">
@@ -30,51 +46,17 @@ export function VehicleCardMedia({ vehicle }: VehicleCardMediaProps) {
     )
   }
 
-  const [main, ...rest] = vehicle.images
-
   return (
-    <Box sx={{ gridArea: 'media', minWidth: 0 }}>
-      <Box
-        component="img"
-        src={main}
-        alt={`${name} photo 1`}
-        loading="lazy"
-        sx={{
-          display: 'block',
-          width: '100%',
-          aspectRatio: '4 / 3',
-          objectFit: 'cover',
-          borderRadius: 1,
-        }}
-      />
-      {rest.length > 0 ? (
-        <Box
-          sx={{
-            display: 'flex',
-            gap: 0.5,
-            mt: 0.5,
-            overflowX: 'auto',
-          }}
-        >
-          {rest.map((src, index) => (
-            <Box
-              key={`${src}-${index}`}
-              component="img"
-              src={src}
-              alt={`${name} photo ${index + 2}`}
-              loading="lazy"
-              sx={{
-                display: 'block',
-                width: 64,
-                height: 48,
-                flexShrink: 0,
-                objectFit: 'cover',
-                borderRadius: 0.5,
-              }}
-            />
-          ))}
-        </Box>
-      ) : null}
-    </Box>
+    <Box
+      component="img"
+      src={src}
+      alt={`${name} photo ${imageIndex + 1}`}
+      loading="lazy"
+      sx={{
+        ...frame,
+        display: 'block',
+        objectFit: 'cover',
+      }}
+    />
   )
 }

@@ -43,3 +43,9 @@ What you tested and how.
 ## What I'd Do With More Time
 
 What would you add, improve, or change?
+
+
+### Personal Notes
+1. Scafforld basic project
+    - Build, Test, Deploy
+2. 

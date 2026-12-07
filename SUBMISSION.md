@@ -52,6 +52,13 @@ What would you add, improve, or change?
     - Project must have ability to: Build, Test, Deploy
 2. Outline the UI components based off the data
 
+#0a1b60
+#00448f
+#006db1
+#0095c2
+#00bdc1
+#00e3b5
+
 
 At a minimum, we want to see:
 

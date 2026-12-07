@@ -1,6 +1,6 @@
 :root {
-  color: #1a1a2e;
-  background: #f6f4ef;
+  color: #0a1b60;
+  background: #ffffff;
   font-family: "Segoe UI", system-ui, sans-serif;
   line-height: 1.5;
 }
@@ -27,8 +27,8 @@ a {
   justify-content: space-between;
   gap: 1rem;
   padding: 1rem 1.25rem;
-  background: #1a1a2e;
-  color: #f6f4ef;
+  background: #00448f;
+  color: #ffffff;
 }
 
 .brand {
@@ -49,8 +49,8 @@ nav {
 }
 
 .nav-link.active {
-  background: #f6f4ef;
-  color: #1a1a2e;
+  background: #00e3b5;
+  color: #0a1b60;
 }
 
 main {
@@ -64,34 +64,9 @@ main {
   font-size: 1.75rem;
 }
 
-.page-header p,
-.meta {
+.page-header p {
   margin: 0;
-  color: #5c584f;
-}
-
-.vehicle-list {
-  list-style: none;
-  margin: 1.25rem 0 0;
-  padding: 0;
-  display: grid;
-  gap: 0.5rem;
-}
-
-.vehicle-list a {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 0.35rem 1rem;
-  padding: 0.85rem 1rem;
-  background: #fff;
-  border: 1px solid #e4dfd4;
-  border-radius: 0.75rem;
-  text-decoration: none;
-}
-
-.vehicle-list a:hover {
-  border-color: #1a1a2e;
+  color: #006db1;
 }
 
 .bid {

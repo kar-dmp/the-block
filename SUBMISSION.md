@@ -8,13 +8,15 @@ Delete what you don't need, add what you want.
 
 ---
 
-# [Your Project Name]
+# [the-block Hsieh]
 
 ## How to Run
 
 Step-by-step instructions to get the project running locally.
 
 ## Time Spent
+- 1 Hour spent on initial setup (majority of time playing with gh-pages, I wanted the demo easily viewable: https://chrishsieh.com/the-block/)
+- 
 
 Roughly how much time you spent and how you approached the time box.
 
@@ -47,5 +49,22 @@ What would you add, improve, or change?
 
 ### Personal Notes
 1. Scafforld basic project
-    - Build, Test, Deploy
-2. 
+    - Project must have ability to: Build, Test, Deploy
+2. Outline the UI components based off the data
+
+
+At a minimum, we want to see:
+
+- Inventory browsing and search
+- A clear vehicle detail experience
+- A bid flow with updated visible state
+- A usable experience on desktop and mobile
+- A repo we can clone and run by following your README
+
+## Stretch Ideas
+
+These are optional. Only do them if the basics are solid.
+
+- We care more about judgment than about any specific extra feature.
+- If you go beyond the basics, focus on improvements that make the buyer experience clearer, more useful, or more trustworthy.
+- That could show up in product decisions, UX details, implementation quality, or any other thoughtful extension that fits the timebox.

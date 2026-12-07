@@ -21,16 +21,6 @@ a {
   min-height: 100vh;
 }
 
-.site-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 1rem 1.25rem;
-  background: #00448f;
-  color: #ffffff;
-}
-
 .brand {
   font-weight: 700;
   letter-spacing: 0.02em;
@@ -72,11 +62,4 @@ main {
 .bid {
   font-size: 1.25rem;
   font-weight: 650;
-}
-
-@media (max-width: 640px) {
-  .site-header {
-    align-items: flex-start;
-    flex-direction: column;
-  }
 }

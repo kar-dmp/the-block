@@ -22,9 +22,10 @@ See [How to run locally](README.md#how-to-run-locally) in the README.
     
 
 <!-- Roughly how much time you spent and how you approached the time box. -->
-
+ß
 ## Assumptions and Scope
 <!-- What you intentionally included, skipped, or simplified. -->
+- Added simple gh-pages flow for ease of sharing demo. https://chrishsieh.com/the-block/
 - Bid flow is limited. It shows an example of a working happy path.
 - No Loading states, or error states. 
 - Included multiple views for browsing inventory (grid, list), in attempt for better experience on different platforms.
@@ -38,7 +39,14 @@ See [How to run locally](README.md#how-to-run-locally) in the README.
 ## What I Built
 <!-- A brief description of your project and your approach. -->
 I built what I believe is a good starting point for the frontend portion of OPENLANE's vehicle inventory browsing and buyer bidding experience.
-We have a few main views:
+
+My process was scaffolding a basic UI project using React and Vite, then working with AI to create an initial POC for me to personally play with. Once I setup the basics and got hands on, I then switched back to designing the experience and created a flow in Figma: [`docs/DesignFrames.pdf`](docs/DesignFrames.pdf)
+
+<details><summary>Example design</summary><img alt="Example design" src="docs/ExDesign.png" /></details>
+
+Once the design was created, I wanted to build dynamic cards to display for the inventory, much of which was re-usable for the Details page. After the read-only portions were complete I built out the bid flow on top of it.
+
+List of Main Views
 1. Vehicle Inventory - A 'wall' display with multiple vehicles, where a user can search and select one.
 2. Vehicle Details Page - Upon selection of a vehicle, a user can see more detailed information on a standalone page dynamically rendered based off the vehicles info.
 3. Bid Flow - If allowed, a user may select to start a dedicated flow to place a bid. 
@@ -75,6 +83,7 @@ I try to avoid adding state at all costs (stateless components are easier to tes
 <!-- What would you add, improve, or change? -->
 - See 3 & 4 above on the tests. Add Playwright.
 - I'd like to see some performance tests and fallback behavior.
+- I'd cleanup under `src/util/*` and test the files further. They are static utility files, but can be and should be further organized.
 - You could take the experience very far, additional features I thought of were:
     - Adding favorites.
     - Profile Page.
@@ -82,7 +91,7 @@ I try to avoid adding state at all costs (stateless components are easier to tes
     - Error Pages.
     - Loading States.
 - Would update the nav bar more to try and very fine tune. E.g. Consider having an entirely seperate component for mobile / desktop breakpoints. It is core to the expereience. 
-
+- More tinkering with the tsconfig, also I'd add prettier for ensuring synced formatting.
 
 <!-- At a minimum, we want to see:
 

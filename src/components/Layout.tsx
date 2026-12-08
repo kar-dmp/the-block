@@ -2,7 +2,6 @@ import AppBar from '@mui/material/AppBar'
 import Box from '@mui/material/Box'
 import Toolbar from '@mui/material/Toolbar'
 import { NavLink, Outlet } from 'react-router'
-import { Search } from './Search.tsx'
 
 const links = [
   { to: '/', label: 'Inventory', end: true },
@@ -15,18 +14,13 @@ export function Layout() {
       <AppBar position="sticky" color="primary" elevation={0}>
         <Toolbar
           sx={{
-            display: 'grid',
+            display: 'flex',
             alignItems: 'center',
-            columnGap: 2,
-            rowGap: 1,
-            gridTemplateColumns: { xs: '1fr auto', sm: '1fr minmax(0, 28rem) 1fr' },
-            gridTemplateAreas: {
-              xs: '"brand nav" "search search"',
-              sm: '"brand search nav"',
-            },
+            justifyContent: 'space-between',
+            gap: 2,
           }}
         >
-          <Box sx={{ gridArea: 'brand', minWidth: 0 }}>
+          <Box sx={{ minWidth: 0 }}>
             <NavLink to="/" className="brand" end>
               <img
                 src={`${import.meta.env.BASE_URL}logo-light.svg`}
@@ -36,10 +30,7 @@ export function Layout() {
               />
             </NavLink>
           </Box>
-          <Box sx={{ gridArea: 'search', minWidth: 0 }}>
-            <Search />
-          </Box>
-          <nav aria-label="Primary" style={{ gridArea: 'nav', justifySelf: 'end' }}>
+          <nav aria-label="Primary">
             {links.map((link) => (
               <NavLink
                 key={link.to}

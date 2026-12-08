@@ -1,4 +1,5 @@
 export { VehicleCard, type VehicleCardLayout } from './VehicleCard.tsx'
+export { VehicleCardAuction } from './VehicleCardAuction.tsx'
 export { VehicleCardFact } from './VehicleCardFact.tsx'
 export { VehicleCardMedia, type VehicleMediaLayout } from './VehicleCardMedia.tsx'
 export { VehicleCardSummary } from './VehicleCardSummary.tsx'

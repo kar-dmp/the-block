@@ -8,14 +8,14 @@ import { VehicleCard, type VehicleCardLayout } from '../components/VehicleCard/i
 import { vehicles } from '../util/data/vehicles.ts'
 
 export function InventoryPage() {
-  const [layout, setLayout] = useState<VehicleCardLayout>('list')
+  const [layout, setLayout] = useState<VehicleCardLayout>('grid')
 
   return (
     <section>
       <Box
         component="header"
         className="page-header"
-        sx={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: 2 }}
+        sx={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 2 }}
       >
         <div>
           <h1>Inventory</h1>
@@ -23,21 +23,46 @@ export function InventoryPage() {
         </div>
         <ToggleButtonGroup
           exclusive
-          size="small"
           value={layout}
           aria-label="Inventory layout"
           onChange={(_, next: VehicleCardLayout | null) => {
             if (next) setLayout(next)
           }}
-          sx={{ flexShrink: 0 }}
+          sx={{
+            flexShrink: 0,
+            bgcolor: 'background.paper',
+            border: 1,
+            borderColor: 'divider',
+            borderRadius: 3,
+            p: 0.5,
+            gap: 0.5,
+            '& .MuiToggleButtonGroup-grouped, & .MuiToggleButtonGroup-grouped:not(:first-of-type), & .MuiToggleButtonGroup-grouped:not(:last-of-type)': {
+              border: 0,
+              borderRadius: 2,
+              m: 0,
+            },
+            '& .MuiToggleButton-root': {
+              color: '#24332c',
+              px: 1.25,
+              py: 1,
+              '&:hover': {
+                bgcolor: 'action.hover',
+              },
+              '&.Mui-selected': {
+                bgcolor: '#e7f0e1',
+                color: '#24332c',
+                '&:hover': {
+                  bgcolor: '#dce8d4',
+                },
+              },
+            },
+          }}
         >
-          <ToggleButton value="list" aria-label="List" sx={{ gap: 0.75, textTransform: 'none' }}>
-            <ViewListIcon sx={{ fontSize: 16 }} />
-            List
+          <ToggleButton value="grid" aria-label="Grid">
+            <GridViewIcon />
           </ToggleButton>
-          <ToggleButton value="grid" aria-label="Grid" sx={{ gap: 0.75, textTransform: 'none' }}>
-            <GridViewIcon sx={{ fontSize: 16 }} />
-            Grid
+          <ToggleButton value="list" aria-label="List">
+            <ViewListIcon />
           </ToggleButton>
         </ToggleButtonGroup>
       </Box>
@@ -52,7 +77,7 @@ export function InventoryPage() {
           gap: 2,
           alignItems: 'stretch',
           gridTemplateColumns:
-            layout === 'list' ? '1fr' : { xs: '1fr', sm: '1fr 1fr', md: 'repeat(4, 1fr)' },
+            layout === 'list' ? '1fr' : { xs: '1fr', sm: '1fr 1fr', md: 'repeat(3, 1fr)' },
         }}
       >
         {vehicles.map((vehicle) => (

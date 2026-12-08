@@ -1,3 +1,5 @@
+import PlaceOutlinedIcon from '@mui/icons-material/PlaceOutlined'
+import SpeedIcon from '@mui/icons-material/Speed'
 import Box from '@mui/material/Box'
 import Card from '@mui/material/Card'
 import CardContent from '@mui/material/CardContent'
@@ -5,6 +7,7 @@ import Typography from '@mui/material/Typography'
 import { Link as RouterLink } from 'react-router'
 import type { Vehicle } from '../../types/vehicle.ts'
 import { formatLocation, formatOdometer } from '../../util/vehicleDisplay.ts'
+import { VehicleCardAuction } from './VehicleCardAuction.tsx'
 import { VehicleCardMedia } from './VehicleCardMedia.tsx'
 import { VehicleCardSummary } from './VehicleCardSummary.tsx'
 
@@ -15,17 +18,19 @@ type VehicleCardProps = {
   layout: VehicleCardLayout
 }
 
-function VehicleCardMeta({ vehicle }: { vehicle: Vehicle }) {
+function VehicleCardListDetails({ vehicle }: { vehicle: Vehicle }) {
   return (
-    <Box>
-      <Typography variant="body2" color="text.secondary">
-        {vehicle.engine}
-      </Typography>
-      <Typography variant="body2" color="text.secondary">
-        {formatOdometer(vehicle)}
-      </Typography>
-      <Typography variant="body2" color="text.secondary">
+    <Box sx={{ display: 'grid', gap: 0.25, mt: 1 }}>
+      <Typography
+        variant="body2"
+        color="text.secondary"
+        sx={{ display: 'flex', alignItems: 'center', gap: 0.5 }}
+      >
+        <PlaceOutlinedIcon aria-hidden sx={{ fontSize: 16 }} />
         {formatLocation(vehicle)}
+      </Typography>
+      <Typography variant="body2" color="text.secondary">
+        {vehicle.engine} · {vehicle.drivetrain} · {vehicle.exterior_color}
       </Typography>
     </Box>
   )
@@ -53,15 +58,30 @@ export function VehicleCard({ vehicle, layout }: VehicleCardProps) {
               easing: theme.transitions.easing.easeInOut,
             }),
           '&:hover, &:focus-visible': {
-            borderColor: 'secondary.light',
-            boxShadow: (theme) => `0 0 0 1px ${theme.palette.secondary.light}`,
+            borderColor: '#4a90d0',
+            boxShadow: '0 0 0 1px #4a90d0',
           },
         }}
       >
         <VehicleCardMedia vehicle={vehicle} layout={layout} />
         <CardContent sx={{ flex: 1, minWidth: 0 }}>
-          <VehicleCardSummary vehicle={vehicle} linked={false} />
-          <VehicleCardMeta vehicle={vehicle} />
+          <VehicleCardAuction vehicle={vehicle}>
+            <VehicleCardSummary vehicle={vehicle} linked={false} includeTrim={false} fit />
+            {vehicle.trim ? (
+              <Typography variant="body2" color="text.secondary" sx={{ mt: 0.25 }}>
+                {vehicle.trim}
+              </Typography>
+            ) : null}
+            <Typography
+              variant="body2"
+              color="text.secondary"
+              sx={{ display: 'flex', alignItems: 'center', gap: 0.5, mt: 1.5 }}
+            >
+              <SpeedIcon aria-hidden sx={{ fontSize: 16 }} />
+              {formatOdometer(vehicle)}
+            </Typography>
+            {layout === 'list' ? <VehicleCardListDetails vehicle={vehicle} /> : null}
+          </VehicleCardAuction>
         </CardContent>
       </Card>
     </Box>

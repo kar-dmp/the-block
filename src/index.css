@@ -29,13 +29,20 @@ a {
 }
 
 .brand img {
-  display: block;
   width: auto;
   max-width: 100%;
-  height: 24px;
   object-fit: contain;
   object-position: left center;
+}
+
+.brand-wordmark {
+  height: 24px;
   filter: brightness(0);
+}
+
+.brand-mark {
+  width: 32px;
+  height: 32px;
 }
 
 main {

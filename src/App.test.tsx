@@ -40,7 +40,8 @@ test('navigates to the bids page', async () => {
   await user.click(screen.getByRole('link', { name: 'Bids' }))
 
   expect(screen.getByRole('heading', { name: 'Bids' })).toBeInTheDocument()
-  expect(screen.getByText(/Bids you place will show up here/)).toBeInTheDocument()
+  expect(screen.getByRole('link', { name: '2025 Mazda CX-5 Turbo' })).toBeInTheDocument()
+  expect(screen.getByText(/current bids/)).toBeInTheDocument()
 })
 
 test('places a bid on an open auction and lists it', async () => {
@@ -57,21 +58,11 @@ test('places a bid on an open auction and lists it', async () => {
   expect(screen.getByText(/does not meet the seller's minimum/)).toBeInTheDocument()
 
   await user.click(screen.getByRole('button', { name: 'Confirm bid' }))
-  expect(screen.getByRole('heading', { name: 'Bid placed' })).toBeInTheDocument()
-  expect(screen.getByText('Bid recorded')).toBeInTheDocument()
-
-  await user.click(screen.getByRole('link', { name: 'View current bids' }))
-  expect(screen.getByRole('heading', { name: 'Current bids' })).toBeInTheDocument()
-  expect(screen.getByText('You')).toBeInTheDocument()
-  expect(screen.getByText('Your bid')).toBeInTheDocument()
-
-  await user.click(screen.getByRole('link', { name: 'Back to vehicle' }))
-  expect(screen.getByText('$16,000')).toBeInTheDocument()
-
-  await user.click(screen.getByRole('link', { name: 'Bids' }))
   expect(screen.getByRole('heading', { name: 'Bids' })).toBeInTheDocument()
-  expect(screen.getByRole('link', { name: '2020 Jeep Grand Cherokee Overland' })).toBeInTheDocument()
-  expect(screen.getByText('$16,000')).toBeInTheDocument()
+
+  const jeep = screen.getByRole('link', { name: '2020 Jeep Grand Cherokee Overland' })
+  expect(jeep.closest('li')).toHaveTextContent('Your bid')
+  expect(jeep.closest('li')).toHaveTextContent('$16,000')
 })
 
 test('keeps bidding closed until a future auction opens', async () => {

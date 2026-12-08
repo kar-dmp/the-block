@@ -18,7 +18,7 @@ const factGrid = {
   gridTemplateColumns: { xs: '1fr', sm: '1fr 1fr', md: '1fr 1fr 1fr' },
 } as const
 
-export function VehiclePage() {
+export function VehicleDetailsPage() {
   const { id } = useParams()
   const vehicle = id ? getVehicle(id) : undefined
 

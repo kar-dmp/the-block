@@ -6,10 +6,9 @@ import {
   biddingDeadline,
   canPlaceBid,
   highestBid,
+  currentBids,
   isAuctionLive,
   isBelowReserve,
-  latestActivity,
-  latestBidsByVehicle,
   minimumBid,
 } from './bids.ts'
 import type { PlacedBid } from './session/store.ts'
@@ -62,30 +61,20 @@ test('raises the minimum after the buyer bids and counts those bids', () => {
   expect(bidCount(vehicle(), bids)).toBe(11)
 })
 
-test('shows the dataset bid until the buyer places one', () => {
-  expect(latestActivity(vehicle(), [])).toEqual({
-    bidder: 'Bidder not provided',
-    status: 'Highest bid',
-    amount: 15500,
-  })
+test('lists the current bid for every vehicle that has one', () => {
+  const listings = [
+    vehicle(),
+    vehicle({ id: 'mazda', current_bid: null, bid_count: 0 }),
+    vehicle({ id: 'empty', current_bid: null, bid_count: 0 }),
+  ]
 
-  expect(latestActivity(vehicle(), [bid(16000), bid(16500)])).toEqual({
-    bidder: 'You',
-    status: 'Your bid',
-    amount: 16500,
-  })
-
-  expect(latestActivity(vehicle({ current_bid: null, bid_count: 0 }), [])).toBeNull()
-})
-
-test('keeps one row per vehicle with the latest amount in first-bid order', () => {
-  expect(
-    latestBidsByVehicle([
-      bid(16000, 'jeep', 't1'),
-      bid(10000, 'mazda', 't2'),
-      bid(16500, 'jeep', 't3'),
-    ]),
-  ).toEqual([bid(16500, 'jeep', 't3'), bid(10000, 'mazda', 't2')])
+  expect(currentBids(listings, [bid(16000, 'mazda')])).toEqual([
+    { vehicleId: 'jeep', amount: 15500, yours: false },
+    { vehicleId: 'mazda', amount: 16000, yours: true },
+  ])
+  expect(currentBids([vehicle()], [bid(16000), bid(16500)])).toEqual([
+    { vehicleId: 'jeep', amount: 16500, yours: true },
+  ])
 })
 
 test('steps the amount without going below the minimum', () => {

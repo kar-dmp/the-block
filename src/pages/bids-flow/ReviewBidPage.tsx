@@ -52,7 +52,7 @@ export function ReviewBidPage() {
     placed.current = true
     setPlacing(true)
     session.placeBid(vehicle.id, offer)
-    navigate(`/vehicles/${vehicle.id}/bid/done`, { replace: true })
+    navigate('/bids', { replace: true })
   }
 
   return (

@@ -66,13 +66,6 @@ export function AuctionPanel({ vehicle }: { vehicle: Vehicle }) {
             >
               Place a bid
             </Button>
-            <Button
-              component={RouterLink}
-              to={`/vehicles/${vehicle.id}/bids`}
-              variant="outlined"
-            >
-              View current bids
-            </Button>
             <Typography variant="body2" color="text.secondary">
               Demo auction · No real bids are submitted.
             </Typography>

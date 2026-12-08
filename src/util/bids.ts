@@ -9,10 +9,10 @@ export type PricedVehicle = Pick<
   'id' | 'current_bid' | 'starting_bid' | 'bid_count' | 'reserve_price'
 >
 
-export type BidActivity = {
-  bidder: 'You' | 'Bidder not provided'
-  status: 'Your bid' | 'Highest bid'
+export type CurrentBid = {
+  vehicleId: string
   amount: number
+  yours: boolean
 }
 
 export function userBids(bids: PlacedBid[], vehicleId: string) {
@@ -27,18 +27,17 @@ export function latestUserBid(bids: PlacedBid[], vehicleId: string) {
   return null
 }
 
-export function latestBidsByVehicle(bids: PlacedBid[]) {
-  const order: string[] = []
-  const latest = new Map<string, PlacedBid>()
-
-  for (const bid of bids) {
-    if (!latest.has(bid.vehicleId)) order.push(bid.vehicleId)
-    latest.set(bid.vehicleId, bid)
-  }
-
-  return order.flatMap((vehicleId) => {
-    const bid = latest.get(vehicleId)
-    return bid ? [bid] : []
+export function currentBids(listings: PricedVehicle[], bids: PlacedBid[]): CurrentBid[] {
+  return listings.flatMap((listing) => {
+    const amount = highestBid(listing, bids)
+    if (amount == null) return []
+    return [
+      {
+        vehicleId: listing.id,
+        amount,
+        yours: latestUserBid(bids, listing.id)?.amount === amount,
+      },
+    ]
   })
 }
 
@@ -57,21 +56,6 @@ export function minimumBid(vehicle: PricedVehicle, bids: PlacedBid[]) {
 
 export function bidCount(vehicle: PricedVehicle, bids: PlacedBid[]) {
   return vehicle.bid_count + userBids(bids, vehicle.id).length
-}
-
-export function latestActivity(vehicle: PricedVehicle, bids: PlacedBid[]): BidActivity | null {
-  const latest = latestUserBid(bids, vehicle.id)
-  if (latest) {
-    return { bidder: 'You', status: 'Your bid', amount: latest.amount }
-  }
-  if (vehicle.current_bid != null) {
-    return {
-      bidder: 'Bidder not provided',
-      status: 'Highest bid',
-      amount: vehicle.current_bid,
-    }
-  }
-  return null
 }
 
 export function canPlaceBid(

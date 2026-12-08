@@ -1,6 +1,6 @@
 :root {
-  color: #0a1b60;
-  background: #ffffff;
+  color: #183d6aaa;
+  background: #f6f6f0;
   font-family: "Segoe UI", system-ui, sans-serif;
   line-height: 1.5;
 }
@@ -35,22 +35,7 @@ a {
   height: 24px;
   object-fit: contain;
   object-position: left center;
-}
-
-nav {
-  display: flex;
-  gap: 0.5rem;
-}
-
-.nav-link {
-  padding: 0.35rem 0.75rem;
-  border-radius: 999px;
-  text-decoration: none;
-}
-
-.nav-link.active {
-  background: #00e3b5;
-  color: #0a1b60;
+  filter: brightness(0);
 }
 
 main {

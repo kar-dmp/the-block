@@ -21,11 +21,6 @@ const steps = [
     title: 'Review your bid',
     description: 'Check the amount and the auction information before you confirm.',
   },
-  {
-    label: 'Done',
-    title: 'Bid placed',
-    description: "Your bid was recorded in this demo. It doesn't mean you've won the auction.",
-  },
 ] as const
 
 export type BidOutletContext = {
@@ -34,7 +29,6 @@ export type BidOutletContext = {
 
 function stepIndex(pathname: string) {
   if (pathname.endsWith('/review')) return 1
-  if (pathname.endsWith('/done')) return 2
   return 0
 }
 

@@ -1,5 +1,6 @@
 import AppBar from '@mui/material/AppBar'
 import Box from '@mui/material/Box'
+import Button from '@mui/material/Button'
 import Toolbar from '@mui/material/Toolbar'
 import { NavLink, Outlet } from 'react-router'
 
@@ -11,7 +12,12 @@ const links = [
 export function Layout() {
   return (
     <div className="app">
-      <AppBar position="sticky" color="primary" elevation={0}>
+      <AppBar
+        position="sticky"
+        color="transparent"
+        elevation={0}
+        sx={{ bgcolor: 'background.paper', color: 'text.primary', borderBottom: 1, borderColor: 'divider' }}
+      >
         <Toolbar
           sx={{
             display: 'flex',
@@ -30,18 +36,33 @@ export function Layout() {
               />
             </NavLink>
           </Box>
-          <nav aria-label="Primary">
+          <Box component="nav" aria-label="Primary" sx={{ display: 'flex', gap: 1 }}>
             {links.map((link) => (
-              <NavLink
+              <Button
                 key={link.to}
+                component={NavLink}
                 to={link.to}
                 end={link.end}
-                className={({ isActive }) => (isActive ? 'nav-link active' : 'nav-link')}
+                color="inherit"
+                disableElevation
+                sx={{
+                  px: 1.5,
+                  color: 'grey.500',
+                  fontWeight: 500,
+                  '&:hover': {
+                    color: 'text.primary',
+                    backgroundColor: 'action.hover',
+                  },
+                  '&.active': {
+                    color: 'text.primary',
+                    fontWeight: 700,
+                  },
+                }}
               >
                 {link.label}
-              </NavLink>
+              </Button>
             ))}
-          </nav>
+          </Box>
         </Toolbar>
       </AppBar>
       <main>

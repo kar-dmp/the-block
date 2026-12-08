@@ -1,6 +1,7 @@
 import type { RouteObject } from 'react-router'
 import { Layout } from './components/Layout.tsx'
 import { BidFlowLayout } from './pages/bids-flow/BidFlowLayout.tsx'
+import { BidRecordedPage } from './pages/bids-flow/BidRecordedPage.tsx'
 import { ChooseBidPage } from './pages/bids-flow/ChooseBidPage.tsx'
 import { ReviewBidPage } from './pages/bids-flow/ReviewBidPage.tsx'
 import { BidsPage } from './pages/BidsPage.tsx'
@@ -20,6 +21,7 @@ export const routes: RouteObject[] = [
         children: [
           { index: true, element: <ChooseBidPage /> },
           { path: 'review', element: <ReviewBidPage /> },
+          { path: 'recorded', element: <BidRecordedPage /> },
         ],
       },
       { path: 'bids', element: <BidsPage /> },

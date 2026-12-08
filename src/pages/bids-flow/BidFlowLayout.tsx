@@ -21,6 +21,11 @@ const steps = [
     title: 'Review your bid',
     description: 'Check the amount and the auction information before you confirm.',
   },
+  {
+    label: 'Done',
+    title: 'Bid recorded',
+    description: 'Your bid is saved for this lot.',
+  },
 ] as const
 
 export type BidOutletContext = {
@@ -28,6 +33,7 @@ export type BidOutletContext = {
 }
 
 function stepIndex(pathname: string) {
+  if (pathname.endsWith('/recorded')) return 2
   if (pathname.endsWith('/review')) return 1
   return 0
 }
@@ -64,6 +70,7 @@ function BidFlow({
 }) {
   const { live, remainingMs } = useAuction(vehicle)
   const current = steps[step] ?? steps[0]
+  const recorded = step === 2
   const backTo =
     step === 1
       ? `/vehicles/${vehicle.id}/bid${amount ? `?amount=${amount}` : ''}`
@@ -71,9 +78,11 @@ function BidFlow({
 
   return (
     <Box component="section" sx={{ display: 'grid', gap: 2 }}>
-      <p>
-        <Link to={backTo}>{step === 1 ? 'Back to bid amount' : 'Back to vehicle'}</Link>
-      </p>
+      {recorded ? null : (
+        <p>
+          <Link to={backTo}>{step === 1 ? 'Back to bid amount' : 'Back to vehicle'}</Link>
+        </p>
+      )}
       <Stepper activeStep={step} alternativeLabel>
         {steps.map((item) => (
           <Step key={item.label}>
@@ -81,7 +90,7 @@ function BidFlow({
           </Step>
         ))}
       </Stepper>
-      <Box>
+      <Box sx={{ textAlign: recorded ? 'center' : 'left' }}>
         <Typography variant="h1" component="h1">
           {current.title}
         </Typography>
@@ -92,13 +101,17 @@ function BidFlow({
           display: 'grid',
           gap: 2,
           alignItems: 'start',
-          gridTemplateColumns: { xs: '1fr', md: 'minmax(0, 1fr) 300px' },
+          gridTemplateColumns: recorded ? '1fr' : { xs: '1fr', md: 'minmax(0, 1fr) 300px' },
         }}
       >
         <Box>
-          {live ? <Outlet context={{ vehicle } satisfies BidOutletContext} /> : <AuctionClosed remainingMs={remainingMs} />}
+          {live || recorded ? (
+            <Outlet context={{ vehicle } satisfies BidOutletContext} />
+          ) : (
+            <AuctionClosed remainingMs={remainingMs} />
+          )}
         </Box>
-        <BidSummary vehicle={vehicle} live={live} />
+        {recorded ? null : <BidSummary vehicle={vehicle} live={live} />}
       </Box>
     </Box>
   )

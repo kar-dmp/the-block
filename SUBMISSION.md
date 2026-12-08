@@ -12,13 +12,14 @@ See [How to run locally](README.md#how-to-run-locally) in the README.
 - 1 Hour spent on initial setup (majority of time playing with gh-pages, I wanted the demo easily viewable: https://chrishsieh.com/the-block/)
 - 45mins - 1 Hour Spent on creating a simple prototype to play with.
 - ~1 Hour spent using prototype to think through the design, hands-on, and different requirements.
-- ~2 Hours Building application. Here is the order I built things:
+- ~2-3 Hours Building application. Here is the order I built things:
     - Shareable Nav/Header
     - Vehicle Cards (Inventory Page)
     - Inventory Page (re-using Vehicle Card Components)
     - Creating a CTA on Inventory Page to walk through Bid flow with Bid specific screens.
     - Bid Flow
     - Bids view
+    - Inventory Search
     
 
 <!-- Roughly how much time you spent and how you approached the time box. -->

@@ -16,6 +16,7 @@ export type VehicleCardLayout = 'grid' | 'list'
 type VehicleCardProps = {
   vehicle: Vehicle
   layout: VehicleCardLayout
+  showYourBid?: boolean
 }
 
 function VehicleCardListDetails({ vehicle }: { vehicle: Vehicle }) {
@@ -36,7 +37,7 @@ function VehicleCardListDetails({ vehicle }: { vehicle: Vehicle }) {
   )
 }
 
-export function VehicleCard({ vehicle, layout }: VehicleCardProps) {
+export function VehicleCard({ vehicle, layout, showYourBid = false }: VehicleCardProps) {
   return (
     <Box component="li" sx={{ display: 'flex', minWidth: 0 }}>
       <Card
@@ -65,7 +66,7 @@ export function VehicleCard({ vehicle, layout }: VehicleCardProps) {
       >
         <VehicleCardMedia vehicle={vehicle} layout={layout} />
         <CardContent sx={{ flex: 1, minWidth: 0 }}>
-          <VehicleCardAuction vehicle={vehicle}>
+          <VehicleCardAuction vehicle={vehicle} showYourBid={showYourBid}>
             <VehicleCardSummary vehicle={vehicle} linked={false} includeTrim={false} fit />
             {vehicle.trim ? (
               <Typography variant="body2" color="text.secondary" sx={{ mt: 0.25 }}>

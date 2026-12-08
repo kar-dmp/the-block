@@ -6,6 +6,7 @@ import {
   highestBid,
   currentBids,
   formatCountdown,
+  previousBid,
   isAuctionLive,
   isBelowReserve,
   minimumBid,
@@ -74,6 +75,12 @@ test('lists the current bid for every vehicle that has one', () => {
   expect(currentBids([vehicle()], [bid(16000), bid(16500)])).toEqual([
     { vehicleId: 'jeep', amount: 16500, yours: true },
   ])
+})
+
+test('previous bid is the high bid before the latest one you placed', () => {
+  expect(previousBid(vehicle(), [bid(16000)])).toBe(15500)
+  expect(previousBid(vehicle(), [bid(16000), bid(16500)])).toBe(16000)
+  expect(previousBid(vehicle({ current_bid: null }), [bid(16000)])).toBeNull()
 })
 
 test('steps the amount without going below the minimum', () => {

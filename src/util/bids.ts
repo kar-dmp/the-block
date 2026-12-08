@@ -26,6 +26,16 @@ export function latestUserBid(bids: PlacedBid[], vehicleId: string) {
   return null
 }
 
+export function previousBid(vehicle: PricedVehicle, bids: PlacedBid[]) {
+  const latest = latestUserBid(bids, vehicle.id)
+  const amounts = userBids(bids, vehicle.id)
+    .filter((bid) => bid !== latest)
+    .map((bid) => bid.amount)
+  if (vehicle.current_bid != null) amounts.push(vehicle.current_bid)
+  if (amounts.length === 0) return null
+  return Math.max(...amounts)
+}
+
 export function currentBids(listings: PricedVehicle[], bids: PlacedBid[]): CurrentBid[] {
   return listings.flatMap((listing) => {
     const amount = highestBid(listing, bids)

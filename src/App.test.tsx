@@ -40,8 +40,37 @@ test('navigates to the bids page', async () => {
   await user.click(screen.getByRole('link', { name: 'Bids' }))
 
   expect(screen.getByRole('heading', { name: 'Bids' })).toBeInTheDocument()
-  expect(screen.getByRole('link', { name: '2025 Mazda CX-5 Turbo' })).toBeInTheDocument()
-  expect(screen.getByText(/current bids/)).toBeInTheDocument()
+  expect(screen.getByText('No current bids yet.')).toBeInTheDocument()
+  expect(screen.queryByRole('link', { name: /2025 Mazda CX-5 Turbo/ })).not.toBeInTheDocument()
+  expect(screen.queryByRole('textbox', { name: 'Search by make, model, or VIN' })).not.toBeInTheDocument()
+})
+
+test('searches and filters inventory', async () => {
+  const user = userEvent.setup()
+  renderAt('/')
+
+  const search = screen.getByRole('textbox', { name: 'Search by make, model, or VIN' })
+  await user.click(search)
+  await user.paste('CX-5')
+
+  expect(screen.getByRole('link', { name: /Mazda CX-5/ })).toBeInTheDocument()
+  expect(screen.queryByRole('link', { name: /Jeep Grand Cherokee/ })).not.toBeInTheDocument()
+  expect(screen.queryByText('200 vehicles listed by selling dealerships.')).not.toBeInTheDocument()
+
+  await user.clear(search)
+  await user.paste('nomatch-xyz')
+
+  expect(screen.getByText('No vehicles match your search.')).toBeInTheDocument()
+  expect(screen.getByText('0 vehicles listed by selling dealerships.')).toBeInTheDocument()
+  expect(screen.queryByRole('link', { name: /Mazda CX-5/ })).not.toBeInTheDocument()
+
+  await user.clear(search)
+  await user.click(screen.getByRole('button', { name: 'Make' }))
+  await user.click(screen.getByRole('menuitem', { name: 'Mazda' }))
+
+  expect(screen.getByRole('button', { name: 'Make: Mazda' })).toBeInTheDocument()
+  expect(screen.getByRole('link', { name: /Mazda CX-5/ })).toBeInTheDocument()
+  expect(screen.queryByRole('link', { name: /Jeep Grand Cherokee/ })).not.toBeInTheDocument()
 })
 
 test('places a bid on an open auction and lists it', async () => {
@@ -58,11 +87,19 @@ test('places a bid on an open auction and lists it', async () => {
   expect(screen.getByText(/does not meet the seller's minimum/)).toBeInTheDocument()
 
   await user.click(screen.getByRole('button', { name: 'Confirm bid' }))
+  expect(screen.getByRole('heading', { name: 'Bid recorded' })).toBeInTheDocument()
+  expect(screen.getByText('Your bid')).toBeInTheDocument()
+  expect(screen.getByRole('link', { name: 'Back to inventory' })).toHaveAttribute('href', '/')
+
+  await user.click(screen.getByRole('link', { name: 'View your current bids' }))
   expect(screen.getByRole('heading', { name: 'Bids' })).toBeInTheDocument()
 
-  const jeep = screen.getByRole('link', { name: '2020 Jeep Grand Cherokee Overland' })
-  expect(jeep.closest('li')).toHaveTextContent('Your bid')
-  expect(jeep.closest('li')).toHaveTextContent('$16,000')
+  const jeep = screen.getByRole('link', { name: /2020 Jeep Grand Cherokee/ })
+  expect(jeep).toHaveTextContent('Your bid')
+  expect(jeep).toHaveTextContent('$16,000')
+  expect(jeep).toHaveTextContent('Previous bid')
+  expect(jeep).toHaveTextContent('$15,500')
+  expect(screen.queryByRole('link', { name: /2025 Mazda CX-5/ })).not.toBeInTheDocument()
 })
 
 test('keeps bidding closed until a future auction opens', async () => {

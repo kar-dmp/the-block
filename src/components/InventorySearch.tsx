@@ -53,6 +53,7 @@ const fieldMeta: Record<FilterField, { label: string; anyLabel: string }> = {
 const controlSx = {
   '&&': { borderRadius: '12px' },
   height: 44,
+  transition: 'border-color 180ms ease, background-color 180ms ease',
   bgcolor: 'background.paper',
   borderColor: 'grey.300',
   color: 'text.primary',

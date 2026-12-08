@@ -153,6 +153,17 @@ export const theme = createTheme({
           fontWeight: 600,
           textTransform: 'none',
         },
+        contained: {
+          transition: 'transform 180ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 180ms ease, background-color 180ms ease',
+          '&:hover:not(.Mui-disabled)': {
+            transform: 'translateY(-1px)',
+            boxShadow: '0 10px 24px rgba(10, 27, 96, 0.18)',
+          },
+          '&:active:not(.Mui-disabled)': {
+            transform: 'translateY(0)',
+            boxShadow: 'none',
+          },
+        },
       },
     },
   },

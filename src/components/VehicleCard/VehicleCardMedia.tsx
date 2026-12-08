@@ -60,9 +60,10 @@ export function VehicleCardMedia({ vehicle, layout, imageIndex = 0 }: VehicleCar
 
   if (layout === 'list') {
     return (
-      <Box sx={frame}>
+      <Box sx={{ ...frame, overflow: 'hidden' }}>
         <Box
           component="img"
+          className="vehicle-photo"
           src={src}
           alt={`${name} photo ${imageIndex + 1}`}
           loading="lazy"
@@ -73,16 +74,22 @@ export function VehicleCardMedia({ vehicle, layout, imageIndex = 0 }: VehicleCar
   }
 
   return (
-    <Box
-      component="img"
-      src={src}
-      alt={`${name} photo ${imageIndex + 1}`}
-      loading="lazy"
-      sx={{
-        ...frame,
-        display: 'block',
-        objectFit: 'cover',
-      }}
-    />
+    <Box sx={{ ...frame, position: 'relative', overflow: 'hidden' }}>
+      <Box
+        component="img"
+        className={layout === 'detail' ? 'vehicle-photo photo-in' : 'vehicle-photo'}
+        src={src}
+        alt={`${name} photo ${imageIndex + 1}`}
+        loading="lazy"
+        sx={{
+          position: 'absolute',
+          inset: 0,
+          width: '100%',
+          height: '100%',
+          display: 'block',
+          objectFit: 'cover',
+        }}
+      />
+    </Box>
   )
 }

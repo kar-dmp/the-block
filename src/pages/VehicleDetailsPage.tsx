@@ -23,7 +23,7 @@ export function VehicleDetailsPage() {
       <section>
         <h1>Vehicle not found</h1>
         <p>
-          <Link to="/">Back to inventory</Link>
+          <Link className="back-link" to="/">Back to inventory</Link>
         </p>
       </section>
     )
@@ -69,7 +69,7 @@ function VehicleDetail({ vehicle }: { vehicle: Vehicle }) {
   return (
     <>
       <p>
-        <Link to="/">Back to inventory</Link>
+        <Link className="back-link" to="/">Back to inventory</Link>
       </p>
       <Box component="article" sx={{ display: 'grid', gap: 2, mt: 2 }}>
         <VehicleCardSummary
@@ -89,7 +89,7 @@ function VehicleDetail({ vehicle }: { vehicle: Vehicle }) {
         >
           <Box>
             <Box sx={{ position: 'relative' }}>
-              <VehicleCardMedia vehicle={vehicle} layout="detail" imageIndex={imageIndex} />
+              <VehicleCardMedia key={imageIndex} vehicle={vehicle} layout="detail" imageIndex={imageIndex} />
               {hasImages ? (
                 <Typography
                   variant="body2"
@@ -134,6 +134,10 @@ function VehicleDetail({ vehicle }: { vehicle: Vehicle }) {
                       cursor: 'pointer',
                       bgcolor: 'transparent',
                       lineHeight: 0,
+                      transition: 'transform 180ms cubic-bezier(0.22, 1, 0.36, 1), border-color 180ms ease',
+                      '&:hover': {
+                        transform: 'translateY(-2px)',
+                      },
                     }}
                   >
                     <VehicleCardMedia vehicle={vehicle} layout="thumb" imageIndex={index} />

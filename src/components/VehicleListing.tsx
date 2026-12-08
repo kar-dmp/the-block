@@ -59,6 +59,7 @@ export function VehicleListing({
               color: '#24332c',
               px: 1.25,
               py: 1,
+              transition: 'background-color 180ms ease, color 180ms ease',
               '&:hover': {
                 bgcolor: 'action.hover',
               },
@@ -87,6 +88,7 @@ export function VehicleListing({
         </Box>
       ) : (
         <Box
+          key={layout}
           component="ul"
           sx={{
             listStyle: 'none',
@@ -100,8 +102,14 @@ export function VehicleListing({
               layout === 'list' ? '1fr' : { xs: '1fr', sm: '1fr 1fr', md: 'repeat(3, 1fr)' },
           }}
         >
-          {vehicles.map((vehicle) => (
-            <VehicleCard key={vehicle.id} vehicle={vehicle} layout={layout} showYourBid={showYourBid} />
+          {vehicles.map((vehicle, index) => (
+            <VehicleCard
+              key={vehicle.id}
+              index={index}
+              vehicle={vehicle}
+              layout={layout}
+              showYourBid={showYourBid}
+            />
           ))}
         </Box>
       )}

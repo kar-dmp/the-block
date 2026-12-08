@@ -2,7 +2,7 @@ import AppBar from '@mui/material/AppBar'
 import Box from '@mui/material/Box'
 import Button from '@mui/material/Button'
 import Toolbar from '@mui/material/Toolbar'
-import { NavLink, Outlet } from 'react-router'
+import { NavLink, Outlet, useLocation } from 'react-router'
 
 const links = [
   { to: '/', label: 'Inventory', end: true },
@@ -10,13 +10,21 @@ const links = [
 ]
 
 export function Layout() {
+  const { pathname } = useLocation()
+
   return (
     <div className="app">
       <AppBar
         position="sticky"
         color="transparent"
         elevation={0}
-        sx={{ bgcolor: 'background.paper', color: 'text.primary', borderBottom: 1, borderColor: 'divider' }}
+        sx={{
+          bgcolor: 'rgba(255, 255, 255, 0.82)',
+          color: 'text.primary',
+          borderBottom: 1,
+          borderColor: 'divider',
+          backdropFilter: 'saturate(1.4) blur(16px)',
+        }}
       >
         <Toolbar sx={{ position: 'relative' }}>
           <Box sx={{ minWidth: 0 }}>
@@ -61,17 +69,34 @@ export function Layout() {
                 color="inherit"
                 disableElevation
                 sx={{
+                  position: 'relative',
                   px: 1.5,
                   color: 'grey.500',
                   fontSize: '1.0625rem',
                   fontWeight: 500,
+                  transition: 'color 180ms ease, background-color 180ms ease',
+                  '&::after': {
+                    content: '""',
+                    position: 'absolute',
+                    left: 14,
+                    right: 14,
+                    bottom: 6,
+                    height: 2,
+                    borderRadius: 999,
+                    bgcolor: 'primary.main',
+                    transform: 'scaleX(0)',
+                    transition: 'transform 240ms cubic-bezier(0.22, 1, 0.36, 1)',
+                  },
                   '&:hover': {
                     color: 'text.primary',
-                    backgroundColor: 'action.hover',
+                    backgroundColor: 'transparent',
                   },
                   '&.active': {
                     color: 'text.primary',
                     fontWeight: 700,
+                  },
+                  '&.active::after': {
+                    transform: 'scaleX(1)',
                   },
                 }}
               >
@@ -82,7 +107,9 @@ export function Layout() {
         </Toolbar>
       </AppBar>
       <main>
-        <Outlet />
+        <div key={pathname} className="page-enter">
+          <Outlet />
+        </div>
       </main>
     </div>
   )

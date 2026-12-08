@@ -78,6 +78,7 @@ export function AuctionPanel({ vehicle }: { vehicle: Vehicle }) {
           </Typography>
           <Typography
             variant="body2"
+            className={live ? 'live-badge' : undefined}
             sx={{
               px: 1,
               py: 0.25,

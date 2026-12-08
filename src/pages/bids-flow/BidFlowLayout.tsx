@@ -50,7 +50,7 @@ export function BidFlowLayout() {
       <section>
         <h1>Vehicle not found</h1>
         <p>
-          <Link to="/">Back to inventory</Link>
+          <Link className="back-link" to="/">Back to inventory</Link>
         </p>
       </section>
     )
@@ -80,7 +80,7 @@ function BidFlow({
     <Box component="section" sx={{ display: 'grid', gap: 2 }}>
       {recorded ? null : (
         <p>
-          <Link to={backTo}>{step === 1 ? 'Back to bid amount' : 'Back to vehicle'}</Link>
+          <Link className="back-link" to={backTo}>{step === 1 ? 'Back to bid amount' : 'Back to vehicle'}</Link>
         </p>
       )}
       <Stepper activeStep={step} alternativeLabel>

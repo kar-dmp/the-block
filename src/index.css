@@ -19,6 +19,10 @@ a {
 
 .app {
   min-height: 100vh;
+  background:
+    radial-gradient(ellipse 80% 50% at 0% -10%, rgba(0, 109, 177, 0.1), transparent 55%),
+    radial-gradient(ellipse 60% 42% at 100% 0%, rgba(10, 27, 96, 0.07), transparent 50%),
+    #f6f6f0;
 }
 
 .brand {
@@ -64,4 +68,125 @@ main {
 .bid {
   font-size: 1.25rem;
   font-weight: 650;
+}
+
+.page-enter {
+  animation: page-enter 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rise-in {
+  animation: rise-in 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.photo-in {
+  animation: photo-in 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.amount-tick {
+  display: inline-block;
+  animation: amount-tick 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pop-in {
+  animation: pop-in 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.live-badge {
+  animation: live-pulse 1.8s ease-out infinite;
+}
+
+.vehicle-photo {
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.vehicle-card:hover .vehicle-photo,
+.vehicle-card:focus-visible .vehicle-photo {
+  transform: scale(1.06);
+}
+
+.back-link {
+  display: inline-block;
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.back-link:hover {
+  transform: translateX(-3px);
+}
+
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes photo-in {
+  from {
+    opacity: 0;
+    transform: scale(1.035);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes amount-tick {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes pop-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.86);
+  }
+  60% {
+    transform: scale(1.04);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes live-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(126, 175, 212, 0.7);
+  }
+  100% {
+    box-shadow: 0 0 0 8px rgba(126, 175, 212, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

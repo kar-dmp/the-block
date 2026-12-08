@@ -35,7 +35,7 @@ export function BidRecordedPage() {
         textAlign: 'center',
       }}
     >
-      <Chip icon={<CheckCircleIcon />} label="Bid recorded" color="success" sx={{ fontWeight: 600 }} />
+      <Chip className="pop-in" icon={<CheckCircleIcon />} label="Bid recorded" color="success" sx={{ fontWeight: 600 }} />
       <Box>
         <Typography color="text.secondary">Your bid</Typography>
         <Typography variant="h3" component="p" sx={{ m: 0 }}>

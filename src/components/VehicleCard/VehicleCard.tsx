@@ -17,6 +17,7 @@ type VehicleCardProps = {
   vehicle: Vehicle
   layout: VehicleCardLayout
   showYourBid?: boolean
+  index?: number
 }
 
 function VehicleCardListDetails({ vehicle }: { vehicle: Vehicle }) {
@@ -37,10 +38,16 @@ function VehicleCardListDetails({ vehicle }: { vehicle: Vehicle }) {
   )
 }
 
-export function VehicleCard({ vehicle, layout, showYourBid = false }: VehicleCardProps) {
+export function VehicleCard({ vehicle, layout, showYourBid = false, index = 0 }: VehicleCardProps) {
   return (
-    <Box component="li" sx={{ display: 'flex', minWidth: 0 }}>
+    <Box
+      component="li"
+      className="rise-in"
+      style={{ animationDelay: `${Math.min(index, 8) * 45}ms` }}
+      sx={{ display: 'flex', minWidth: 0 }}
+    >
       <Card
+        className="vehicle-card"
         component={RouterLink}
         to={`/vehicles/${vehicle.id}`}
         sx={{
@@ -53,14 +60,11 @@ export function VehicleCard({ vehicle, layout, showYourBid = false }: VehicleCar
           flexDirection: layout === 'grid' ? 'column' : { xs: 'column', sm: 'row' },
           textDecoration: 'none',
           color: 'inherit',
-          transition: (theme) =>
-            theme.transitions.create(['border-color', 'box-shadow'], {
-              duration: theme.transitions.duration.shorter,
-              easing: theme.transitions.easing.easeInOut,
-            }),
+          transition: 'transform 280ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 280ms ease, border-color 280ms ease',
           '&:hover, &:focus-visible': {
+            transform: 'translateY(-4px)',
             borderColor: '#4a90d0',
-            boxShadow: '0 0 0 1px #4a90d0',
+            boxShadow: '0 18px 40px rgba(10, 27, 96, 0.12)',
           },
         }}
       >

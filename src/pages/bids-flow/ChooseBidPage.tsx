@@ -50,7 +50,9 @@ export function ChooseBidPage() {
             −
           </Button>
           <Typography variant="h3" component="p" sx={{ m: 0, flex: 1, textAlign: 'center' }} aria-live="polite">
-            {formatMoney(amount)}
+            <Box key={amount} component="span" className="amount-tick">
+              {formatMoney(amount)}
+            </Box>
           </Typography>
           <Button
             variant="outlined"

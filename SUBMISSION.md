@@ -1,111 +1,99 @@
-# Submission Template
+# Submission the-block — Hsieh
 
-View the Demo Site Here:  https://chrishsieh.com/the-block/
-
-# [the-block Hsieh]
+View the demo: https://chrishsieh.com/the-block/
 
 ## How to Run
 
 See [How to run locally](README.md#how-to-run-locally) in the README.
 
 ## Time Spent
-- 1 Hour spent on initial setup (majority of time playing with gh-pages, I wanted the demo easily viewable: https://chrishsieh.com/the-block/)
-- 45mins - 1 Hour Spent on creating a simple prototype to play with.
-- ~1 Hour spent using prototype to think through the design, hands-on, and different requirements.
-- ~2-3 Hours Building application. Here is the order I built things:
-    - Shareable Nav/Header
-    - Vehicle Cards (Inventory Page)
-    - Inventory Page (re-using Vehicle Card Components)
-    - Creating a CTA on Inventory Page to walk through Bid flow with Bid specific screens.
-    - Bid Flow
-    - Bids view
-    - Inventory Search
-    
 
-<!-- Roughly how much time you spent and how you approached the time box. -->
-ß
+- 1 hour on initial setup. Most of that time went to GitHub Pages; I wanted the demo easy to view: https://chrishsieh.com/the-block/
+- 45 minutes to 1 hour creating a simple prototype to play with.
+- ~1 hour using the prototype hands-on to think through the design and the different requirements.
+- ~2–3 hours building the application, in this order:
+  - Shareable nav/header
+  - Vehicle cards (inventory page)
+  - Inventory page (reusing the vehicle card components)
+  - A call to action on the inventory page that leads into the bid flow
+  - Bid flow
+  - Bids view
+  - Inventory search
+
 ## Assumptions and Scope
-<!-- What you intentionally included, skipped, or simplified. -->
-- Added simple gh-pages flow for ease of sharing demo. https://chrishsieh.com/the-block/
-- Bid flow is limited. It shows an example of a working happy path.
-- No Loading states, or error states. 
-- Included multiple views for browsing inventory (grid, list), in attempt for better experience on different platforms.
-- No E2E tests, but I'd likely add playwright. 
+
+- Added a simple GitHub Pages flow so the demo is easy to share: https://chrishsieh.com/the-block/
+- The bid flow is limited. It shows a working happy path.
+- No loading states or error states.
+- Included grid and list views for browsing inventory, to improve the experience on different screen sizes.
+- No end-to-end tests, but I would likely add Playwright.
 
 ## Stack
+
 - **Frontend:** React 19, TypeScript, Vite, React Router
 - **Tests:** Vitest, Testing Library, jsdom
-- **Backend/Data:** [`data/vehicles.json`](data/vehicles.json), generated from `npm run generate:vehicles` 
+- **Backend/Data:** [`data/vehicles.json`](data/vehicles.json), generated with `npm run generate:vehicles`
 
 ## What I Built
-<!-- A brief description of your project and your approach. -->
-I built what I believe is a good starting point for the frontend portion of OPENLANE's vehicle inventory browsing and buyer bidding experience.
 
-My process was scaffolding a basic UI project using React and Vite, then working with AI to create an initial POC for me to personally play with. Once I setup the basics and got hands on, I then switched back to designing the experience and created a flow in Figma: [`docs/DesignFrames.pdf`](docs/DesignFrames.pdf)
+I built what I believe is a good starting point for the frontend of OPENLANE's vehicle inventory browsing and buyer bidding experience.
+
+My process was to scaffold a basic UI with React and Vite, then work with AI to create an initial proof of concept I could play with. Once I set up the basics and got hands-on, I switched back to designing the experience and created a flow in Figma: [`docs/DesignFrames.pdf`](docs/DesignFrames.pdf)
 
 <details><summary>Example design</summary><img alt="Example design" src="docs/ExDesign.png" /></details>
 
-Once the design was created, I wanted to build dynamic cards to display for the inventory, much of which was re-usable for the Details page. After the read-only portions were complete I built out the bid flow on top of it.
+Once the design was in place, I built dynamic cards for the inventory. Much of that was reusable on the details page. After the read-only portions were complete, I built the bid flow on top of them.
 
-List of Main Views
-1. Vehicle Inventory - A 'wall' display with multiple vehicles, where a user can search and select one.
-2. Vehicle Details Page - Upon selection of a vehicle, a user can see more detailed information on a standalone page dynamically rendered based off the vehicles info.
-3. Bid Flow - If allowed, a user may select to start a dedicated flow to place a bid. 
-    1. Bid Amount selection.
-    2. Review.
-    3. Confirmation.
-4. Active Bids Page - After placing one or more bids, a user can refer back to this page to view a list of their current bids.
+Main views:
 
+1. **Vehicle inventory.** A wall of vehicles the user can search and select.
+2. **Vehicle details.** After selecting a vehicle, the user sees more detail on a standalone page rendered from that vehicle's info.
+3. **Bid flow.** When bidding is open, the user can start a dedicated flow to place a bid.
+   1. Bid amount
+   2. Review
+   3. Confirmation
+4. **Active bids.** After placing one or more bids, the user can return to this page to see their current bids.
 
 ## Notable Decisions
-<!-- What choices did you make and why? What tradeoffs did you consider? -->
+
 ### MUI Component Library
-I chose [`MUI`](https://mui.com/) as a dependency so I could leverage pre-built UI components. The most important reason I chose it was for the theme provider - to help ensure the different components across the site had the same look and feel and I could define it in a core location (`src/theme.ts`).
-It does limit overarching control and creates a larger bundle, but MUI has a longstanding in the community and I knew it would be robust enough for this implementation. 
+
+I chose [MUI](https://mui.com/) so I could use pre-built UI components. The most important reason was the theme provider: it keeps components across the site consistent, and the look is defined in one place (`src/theme.ts`).
+
+It limits fine-grained control and adds bundle size, but MUI is longstanding in the community and robust enough for this implementation.
 
 ### Bid Flow Setup
-I placed the Bid Flow into it's own dedicated pages (versus having a selector integrated onto the details or inventory page) for a few different reasons: In a realworld application there is some logic that needs to happen in lock-step and the transactions are non-trivial. Having the different steps to officially place a bid eases development by isolating the transaction related actions. Also, it felt like having a clean interface for a 'purchase' type portion would help the user. It is essentially a checkout page/flow similar to many ecommerce experiences, but I ensured it was easy to navigate back to see the vehicle's details.
+
+I put the bid flow on its own pages, rather than a selector on the details or inventory page, for a few reasons. In a real-world application, some of this logic has to happen in lockstep, and the transactions are non-trivial. Separate steps for placing a bid make that easier to build by isolating the transaction-related actions. A clear interface for the purchase-like portion also felt clearer for the user. It is essentially a checkout flow, similar to many e-commerce experiences, and I kept it easy to go back and see the vehicle's details.
 
 ### Inventory Grid and Card
-I setup the Inventory screen to have two possible ways of viewing the listings: Grid view and list view. 
-Knowing we are also building for mobile, I knew that we would want smaller form factor cards, but given the abundance of info each vehicle has I also wanted a way for a user to scroll on the desktop experience. Having the toggle supports both. 
+
+The inventory screen has two ways to view listings: grid and list.
+
+The app also needs to work on mobile, so I wanted smaller cards. Each vehicle still has a lot of information, and on desktop I wanted a view the user can scroll through. The toggle supports both.
 
 ### Zustand State Management
-I try to avoid adding state at all costs (stateless components are easier to test!), but I added Zustand to handle a few simple things such as recording a session's existing bids. I chose it because it's a familiar API that's easy to use, and if the state grew I could adapt it. If this was a production application we would definetely need state, and Zustand could possible suffice, but I would begin to heavily consider things such as authentication, user profile and permissions, then advanced actions such as setting bids ahead of time or subscribing for real-time updates on exisiting auctions. 
 
+I try to avoid adding state at all costs (stateless components are easier to test), but I added Zustand for a few simple things, such as recording the bids in a session. I chose it because the API is familiar and easy to use, and it could grow with the state. In a production application we would definitely need state. Zustand could possibly suffice, but I would also think hard about authentication, user profiles and permissions, and more advanced actions such as setting bids ahead of time or subscribing to real-time updates on existing auctions.
 
 ## Testing
-1. Standard test cases for utility type files (date formatting, currency transforms etc.)
-2. I also added react testing library to test different renders appearing for different actions.
-3. I would like to integrate something such as playwright for E2E tests, test different browsers, mobile and desktop view, and the full flow.
-4. I would also highly reccomend adding fail states and tests, such as a bid not processing, or failing to load some information and graceful handling. 
+
+1. Standard tests for utility files (date formatting, currency transforms, and so on).
+2. React Testing Library tests for what renders after different actions.
+3. I would like to add something like Playwright for end-to-end tests across browsers, and across mobile and desktop views, covering the full flow.
+4. I would also recommend failure states and tests, such as a bid that does not go through or a page that fails to load, with graceful handling.
 
 ## What I'd Do With More Time
-<!-- What would you add, improve, or change? -->
-- See 3 & 4 above on the tests. Add Playwright.
-- I'd like to see some performance tests and fallback behavior.
-- I'd cleanup under `src/util/*` and test the files further. They are static utility files, but can be and should be further organized.
-- You could take the experience very far, additional features I thought of were:
-    - Adding favorites.
-    - Profile Page.
-    - Alerting and notifications for updates on auctions currently involved with.
-    - Error Pages.
-    - Loading States.
-- Would update the nav bar more to try and very fine tune. E.g. Consider having an entirely seperate component for mobile / desktop breakpoints. It is core to the expereience. 
-- More tinkering with the tsconfig, also I'd add prettier for ensuring synced formatting.
 
-<!-- At a minimum, we want to see:
-
-- Inventory browsing and search
-- A clear vehicle detail experience
-- A bid flow with updated visible state
-- A usable experience on desktop and mobile
-- A repo we can clone and run by following your README -->
-
-<!-- ## Stretch Ideas
-
-These are optional. Only do them if the basics are solid.
-
-- We care more about judgment than about any specific extra feature.
-- If you go beyond the basics, focus on improvements that make the buyer experience clearer, more useful, or more trustworthy.
-- That could show up in product decisions, UX details, implementation quality, or any other thoughtful extension that fits the timebox. -->
+- See items 3 and 4 above. Add Playwright.
+- Performance tests and fallback behavior.
+- Clean up `src/util/*` and test those files further. They are static utilities and should be organized more carefully.
+- The experience could go much further. A few features I thought about:
+  - Favorites
+  - A profile page
+  - Alerts and notifications for auctions the buyer is involved in
+  - Error pages
+  - Loading states
+- Spend more time on the tsconfig, and add Prettier so formatting stays consistent.
+- Reorganize the react components and pages. You can see how I started with the Vehicle Card component. Keeping the related parts together and isolating their interactions. 
+- I could work on the styling forever to make it perfect. There's some colors and pages that don't feel right. Many things need to be examined to make the best use of screen real estate.

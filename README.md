@@ -2,7 +2,8 @@
 Prototype for an OPENLANE vehicle auction.
 
 ## View the Demo
-View the Demo Site Here:  https://chrishsieh.com/the-block/
+
+https://chrishsieh.com/the-block/
 
 ## How to run locally
 
@@ -26,11 +27,13 @@ Open [http://localhost:5173/the-block/](http://localhost:5173/the-block/). The a
 
 ## Build
 
-The app is TypeScript. `npm run build` runs `tsc -b` to typecheck the project, then Vite bundles it and writes the production site to `dist/` (HTML, JS, CSS, and source maps), with asset paths rooted at `/the-block/`.
+The app is written in TypeScript. `npm run build` runs `tsc -b` to typecheck the project, then Vite bundles it and writes the production site to `dist/` (HTML, JS, CSS, and source maps), with asset paths rooted at `/the-block/`.
 
 A push to `master` runs that same build in GitHub Actions and publishes the `dist/` folder to GitHub Pages.
 
 
 ## Additional Info
-See project description, decisions, and more at [`SUBMISSION.md`](SUBMISSION.md).
+
+The project description, decisions, and more are in [`SUBMISSION.md`](SUBMISSION.md).
+
 The original challenge brief is in [`docs/Original_README.md`](docs/Original_README.md).

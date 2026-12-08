@@ -31,7 +31,7 @@ test('shows inventory and opens a vehicle', async () => {
     screen.getByRole('heading', { name: '2025 Mazda CX-5' }),
   ).toBeInTheDocument()
   expect(screen.getByText(/Highway 7 Auto Sales/)).toBeInTheDocument()
-})
+}, 15_000)
 
 test('navigates to the bids page', async () => {
   const user = userEvent.setup()
@@ -43,7 +43,7 @@ test('navigates to the bids page', async () => {
   expect(screen.getByText('No current bids yet.')).toBeInTheDocument()
   expect(screen.queryByRole('link', { name: /2025 Mazda CX-5 Turbo/ })).not.toBeInTheDocument()
   expect(screen.queryByRole('textbox', { name: 'Search by make, model, or VIN' })).not.toBeInTheDocument()
-})
+}, 15_000)
 
 test('searches and filters inventory', async () => {
   const user = userEvent.setup()

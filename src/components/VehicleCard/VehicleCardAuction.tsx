@@ -12,10 +12,12 @@ import { useSession } from '../../util/session/store.ts'
 export function VehicleCardAuction({
   vehicle,
   children,
+  details,
   showYourBid = false,
 }: {
   vehicle: Vehicle
   children: ReactNode
+  details?: ReactNode
   showYourBid?: boolean
 }) {
   const bids = useSession((state) => state.bids)
@@ -26,7 +28,7 @@ export function VehicleCardAuction({
   const count = bidCount(vehicle, bids)
 
   return (
-    <>
+    <Box sx={{ flex: 1, display: 'flex', flexDirection: 'column', minWidth: 0 }}>
       <Box
         sx={{
           display: 'flex',
@@ -66,8 +68,21 @@ export function VehicleCardAuction({
               </Typography>
             </>
           )}
+        </Box>
+      </Box>
+      <Box sx={{ mt: 'auto', pt: 1.5 }}>
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'flex-end',
+            justifyContent: 'space-between',
+            gap: 2,
+            mb: 1.5,
+          }}
+        >
+          <Box sx={{ minWidth: 0 }}>{details}</Box>
           {vehicle.reserve_price != null || vehicle.buy_now_price != null ? (
-            <Box sx={{ display: 'grid', gap: 0.25, mt: 1 }}>
+            <Box sx={{ flexShrink: 0, display: 'grid', gap: 0.25, textAlign: 'right' }}>
               {vehicle.reserve_price != null ? (
                 <Typography variant="body2" color="text.secondary">
                   Reserve {formatMoney(vehicle.reserve_price)}
@@ -81,15 +96,13 @@ export function VehicleCardAuction({
             </Box>
           ) : null}
         </Box>
-      </Box>
-      <Box sx={{ mt: 1.5 }}>
         <Divider />
-        <Typography variant="body2" color="text.secondary" sx={{ mt: 1.5 }}>
+        <Typography variant="body2" color="text.secondary" sx={{ mt: 1.5, minHeight: '1.5em' }}>
           {bidCountLabel(count)}
           {' · '}
           {live ? 'Live' : formatAuctionDate(vehicle.auction_start)}
         </Typography>
       </Box>
-    </>
+    </Box>
   )
 }

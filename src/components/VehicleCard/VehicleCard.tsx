@@ -65,23 +65,30 @@ export function VehicleCard({ vehicle, layout, showYourBid = false }: VehicleCar
         }}
       >
         <VehicleCardMedia vehicle={vehicle} layout={layout} />
-        <CardContent sx={{ flex: 1, minWidth: 0 }}>
-          <VehicleCardAuction vehicle={vehicle} showYourBid={showYourBid}>
+        <CardContent sx={{ flex: 1, minWidth: 0, display: 'flex', flexDirection: 'column' }}>
+          <VehicleCardAuction
+            vehicle={vehicle}
+            showYourBid={showYourBid}
+            details={
+              <>
+                <Typography
+                  variant="body2"
+                  color="text.secondary"
+                  sx={{ display: 'flex', alignItems: 'center', gap: 0.5 }}
+                >
+                  <SpeedIcon aria-hidden sx={{ fontSize: 16 }} />
+                  {formatOdometer(vehicle)}
+                </Typography>
+                {layout === 'list' ? <VehicleCardListDetails vehicle={vehicle} /> : null}
+              </>
+            }
+          >
             <VehicleCardSummary vehicle={vehicle} linked={false} includeTrim={false} fit />
             {vehicle.trim ? (
               <Typography variant="body2" color="text.secondary" sx={{ mt: 0.25 }}>
                 {vehicle.trim}
               </Typography>
             ) : null}
-            <Typography
-              variant="body2"
-              color="text.secondary"
-              sx={{ display: 'flex', alignItems: 'center', gap: 0.5, mt: 1.5 }}
-            >
-              <SpeedIcon aria-hidden sx={{ fontSize: 16 }} />
-              {formatOdometer(vehicle)}
-            </Typography>
-            {layout === 'list' ? <VehicleCardListDetails vehicle={vehicle} /> : null}
           </VehicleCardAuction>
         </CardContent>
       </Card>

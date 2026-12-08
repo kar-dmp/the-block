@@ -1,34 +1,35 @@
 # Submission Template
 
-Use this as a starting point for your repo's README in your fork of this challenge.
-
-When you're finished, send the link to your repo to your contact at **OPENLANE**.
-
-Delete what you don't need, add what you want.
-
----
+View the Demo Site Here:  https://chrishsieh.com/the-block/
 
 # [the-block Hsieh]
 
 ## How to Run
 
-Step-by-step instructions to get the project running locally.
+See [How to run locally](README.md#how-to-run-locally) in the README.
 
 ## Time Spent
 - 1 Hour spent on initial setup (majority of time playing with gh-pages, I wanted the demo easily viewable: https://chrishsieh.com/the-block/)
-- 
+- 45mins - 1 Hour Spent on creating a simple prototype to play with.
+- ~1 Hour spent using prototype to think through the design, hands-on, and different requirements.
+- ~2 Hours Building application. Here is the order I built things:
+    - Shareable Nav/Header
+    - Vehicle Cards (Inventory Page)
+    - Inventory Page (re-using Vehicle Card Components)
+    - Creating a CTA on Inventory Page to walk through Bid flow:
+        - Bid specific screen to isolate from too much info on Details page.
+        - 
 
-Roughly how much time you spent and how you approached the time box.
+<!-- Roughly how much time you spent and how you approached the time box. -->
 
 ## Assumptions and Scope
 
 What you intentionally included, skipped, or simplified.
 
 ## Stack
-
-- **Frontend:**
-- **Backend:**
-- **Database:**
+- **Frontend:** React 19, TypeScript, Vite, React Router
+- **Tests:** Vitest, Testing Library, jsdom
+- **Backend/Data:** [`data/vehicles.json`](data/vehicles.json), generated from `npm run generate:vehicles` 
 
 ## What I Built
 
@@ -36,15 +37,15 @@ A brief description of your project and your approach.
 
 ## Notable Decisions
 
-What choices did you make and why? What tradeoffs did you consider?
+<!-- What choices did you make and why? What tradeoffs did you consider? -->
 
 ## Testing
 
-What you tested and how.
+<!-- What you tested and how. -->
 
 ## What I'd Do With More Time
 
-What would you add, improve, or change?
+<!-- What would you add, improve, or change? -->
 
 
 ### Personal Notes

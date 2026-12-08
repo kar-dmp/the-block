@@ -25,10 +25,6 @@ Open [http://localhost:5173/the-block/](http://localhost:5173/the-block/). The a
 
 ## Stack
 
-- **Frontend:** React 19, TypeScript, Vite, React Router
-- **Tests:** Vitest, Testing Library, jsdom
-- **Data:** [`data/vehicles.json`](data/vehicles.json), imported at build time
-- **Backend:** none
 
 
 The original challenge brief is in [`docs/Original_README.md`](docs/Original_README.md).

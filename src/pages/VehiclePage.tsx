@@ -1,6 +1,6 @@
 import { Link, useParams } from 'react-router'
 import { VehicleDetail } from '../components/VehicleDetail/VehicleDetail.tsx'
-import { getVehicle } from '../data/vehicles.ts'
+import { getVehicle } from '../util/data/vehicles.ts'
 
 export function VehiclePage() {
   const { id } = useParams()

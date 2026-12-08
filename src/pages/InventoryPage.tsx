@@ -3,7 +3,7 @@ import Box from '@mui/material/Box'
 import ToggleButton from '@mui/material/ToggleButton'
 import ToggleButtonGroup from '@mui/material/ToggleButtonGroup'
 import { VehicleCard, type VehicleCardLayout } from '../components/VehicleCard/index.ts'
-import { vehicles } from '../data/vehicles.ts'
+import { vehicles } from '../util/data/vehicles.ts'
 
 function ListIcon() {
   return (
@@ -28,7 +28,7 @@ function GridIcon() {
 }
 
 export function InventoryPage() {
-  const [layout, setLayout] = useState<VehicleCardLayout>('grid')
+  const [layout, setLayout] = useState<VehicleCardLayout>('list')
 
   return (
     <section>

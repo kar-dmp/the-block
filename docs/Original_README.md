@@ -46,8 +46,6 @@ These are optional. Only do them if the basics are solid.
 
 ## What to Submit
 
-1. **Fork this repo** to your own GitHub account
-2. Complete the challenge work in your fork
 3. Include a **README** in your repo with setup instructions and notable decisions
 4. When you're finished, share the link to your repo with your contact at **OPENLANE**
 
@@ -55,11 +53,7 @@ We've included a [submission template](SUBMISSION.md) if you want a starting poi
 
 We should be able to clone your repo and have it running locally by following your README.
 
-## Timeline
 
-You have **5 days** from when you receive this challenge to submit it.
-
-This is not a speed run. We care more about your decisions and tradeoffs than the total number of features.
 
 ## What Happens Next
 

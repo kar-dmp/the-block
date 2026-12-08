@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import Box from '@mui/material/Box'
 import Typography from '@mui/material/Typography'
-import { formatMoney } from '../../data/vehicles.ts'
+import { formatMoney } from '../../util/data/vehicles.ts'
 import type { Vehicle } from '../../types/vehicle.ts'
 import { formatAuctionDate } from '../../util/formatAuctionDate.ts'
 import { moneyOr } from '../../util/moneyOr.ts'

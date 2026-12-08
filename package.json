@@ -9,7 +9,7 @@
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "generate:vehicles": "node scripts/generate_vehicles.mjs"
+    "generate:vehicles": "node src/util/generate_vehicles.mjs"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",

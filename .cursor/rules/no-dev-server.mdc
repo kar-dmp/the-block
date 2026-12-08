@@ -1,0 +1,17 @@
+---
+description: Do not start Vite or a browser to verify changes
+alwaysApply: true
+---
+
+# Do not start the dev server to check work
+
+The user runs the app themselves. Do not start, restart, or leave a Vite (or other) dev server running in order to review a change. Do not open a browser against localhost for that check either.
+
+<!-- - Read the code, and run `npm test` when a behavioral check is warranted.
+- Start the dev server or drive the browser only when the user explicitly asks you to.
+- If a server is already running, leave it alone. Do not start a second one, and do not stop theirs. -->
+
+```text
+❌ BAD: change a component, then `npm run dev` and open http://localhost:5173 to confirm it
+✅ GOOD: change the component, have the user review
+```

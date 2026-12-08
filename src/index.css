@@ -22,9 +22,19 @@ a {
 }
 
 .brand {
-  font-weight: 700;
-  letter-spacing: 0.02em;
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
   text-decoration: none;
+}
+
+.brand img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: 24px;
+  object-fit: contain;
+  object-position: left center;
 }
 
 nav {

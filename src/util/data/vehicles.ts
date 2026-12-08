@@ -1,5 +1,5 @@
-import rawVehicles from '../../data/vehicles.json'
-import type { Vehicle } from '../types/vehicle.ts'
+import rawVehicles from '../../../data/vehicles.json'
+import type { Vehicle } from '../../types/vehicle.ts'
 
 export const vehicles = rawVehicles as Vehicle[]
 

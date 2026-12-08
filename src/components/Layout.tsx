@@ -26,9 +26,14 @@ export function Layout() {
             },
           }}
         >
-          <Box sx={{ gridArea: 'brand' }}>
+          <Box sx={{ gridArea: 'brand', minWidth: 0 }}>
             <NavLink to="/" className="brand" end>
-              The Block
+              <img
+                src={`${import.meta.env.BASE_URL}logo-light.svg`}
+                alt="The Block"
+                width={175}
+                height={24}
+              />
             </NavLink>
           </Box>
           <Box sx={{ gridArea: 'search', minWidth: 0 }}>

@@ -1,4 +1,4 @@
-import type { Vehicle } from '../types/vehicle.ts'
+import type { Vehicle } from '../../types/vehicle.ts'
 import { vehicles } from './vehicles.ts'
 
 function normalize(value: string) {

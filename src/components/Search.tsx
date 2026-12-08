@@ -4,7 +4,7 @@ import Box from '@mui/material/Box'
 import TextField from '@mui/material/TextField'
 import Typography from '@mui/material/Typography'
 import { useNavigate } from 'react-router'
-import { searchVehicles } from '../data/search.ts'
+import { searchVehicles } from '../util/data/search.ts'
 import type { Vehicle } from '../types/vehicle.ts'
 
 function vehicleLabel(vehicle: Vehicle) {

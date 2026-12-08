@@ -13,7 +13,7 @@ import {
 } from '../../util/bids.ts'
 import { formatMoney } from '../../util/data/vehicles.ts'
 import { moneyOr } from '../../util/moneyOr.ts'
-import { getSessionState, placeBid, useSession } from '../../util/session/store.ts'
+import { useSession } from '../../util/session/store.ts'
 import type { BidOutletContext } from './BidFlowLayout.tsx'
 
 function AmountRow({ label, value }: { label: string; value: string }) {
@@ -27,11 +27,11 @@ function AmountRow({ label, value }: { label: string; value: string }) {
 
 export function ReviewBidPage() {
   const { vehicle } = useOutletContext<BidOutletContext>()
-  const session = useSession()
+  const bids = useSession((state) => state.bids)
   const [params] = useSearchParams()
   const navigate = useNavigate()
   const amount = readBidAmount(params.get('amount'))
-  const valid = amount != null && canPlaceBid(vehicle, session.bids, amount, true)
+  const valid = amount != null && canPlaceBid(vehicle, bids, amount, true)
   const [placing, setPlacing] = useState(false)
   const placed = useRef(false)
 
@@ -43,14 +43,15 @@ export function ReviewBidPage() {
   if (!valid || amount == null) return null
 
   const offer = amount
-  const highest = highestBid(vehicle, session.bids)
+  const highest = highestBid(vehicle, bids)
   const belowReserve = isBelowReserve(vehicle, offer)
 
   function confirm() {
-    if (placed.current || !canPlaceBid(vehicle, getSessionState().bids, offer, true)) return
+    const session = useSession.getState()
+    if (placed.current || !canPlaceBid(vehicle, session.bids, offer, true)) return
     placed.current = true
     setPlacing(true)
-    placeBid(vehicle.id, offer)
+    session.placeBid(vehicle.id, offer)
     navigate(`/vehicles/${vehicle.id}/bid/done`, { replace: true })
   }
 

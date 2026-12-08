@@ -1,4 +1,5 @@
-import { useSyncExternalStore } from 'react'
+import { create } from 'zustand'
+import { createJSONStorage, persist } from 'zustand/middleware'
 
 export type PlacedBid = {
   vehicleId: string
@@ -6,12 +7,23 @@ export type PlacedBid = {
   placedAt: string
 }
 
-export type SessionState = {
+export type SessionData = {
   bids: PlacedBid[]
   biddingOpensAt: Record<string, number>
 }
 
+type SessionStore = SessionData & {
+  placeBid: (vehicleId: string, amount: number, placedAt?: string) => void
+  rememberBiddingOpensAt: (vehicleId: string, opensAt: number) => void
+  resetSession: () => void
+}
+
 export const sessionStorageKey = 'the-block.session'
+
+const emptySession = (): SessionData => ({
+  bids: [],
+  biddingOpensAt: {},
+})
 
 function isPlacedBid(value: unknown): value is PlacedBid {
   if (!value || typeof value !== 'object') return false
@@ -28,74 +40,59 @@ function isOpensMap(value: unknown): value is Record<string, number> {
   return Object.values(value).every((opensAt) => typeof opensAt === 'number')
 }
 
-export function parseSession(raw: string | null): SessionState {
-  if (!raw) return { bids: [], biddingOpensAt: {} }
-  try {
-    const value = JSON.parse(raw) as Partial<SessionState>
-    return {
-      bids: Array.isArray(value.bids) ? value.bids.filter(isPlacedBid) : [],
-      biddingOpensAt: isOpensMap(value.biddingOpensAt) ? { ...value.biddingOpensAt } : {},
+export function parseSession(raw: unknown): SessionData {
+  let value = raw
+  if (typeof raw === 'string') {
+    if (!raw) return emptySession()
+    try {
+      value = JSON.parse(raw) as unknown
+    } catch {
+      return emptySession()
     }
-  } catch {
-    return { bids: [], biddingOpensAt: {} }
+  }
+
+  if (!value || typeof value !== 'object') return emptySession()
+
+  const record = value as Record<string, unknown>
+  const source =
+    record.state && typeof record.state === 'object'
+      ? (record.state as Record<string, unknown>)
+      : record
+
+  return {
+    bids: Array.isArray(source.bids) ? source.bids.filter(isPlacedBid) : [],
+    biddingOpensAt: isOpensMap(source.biddingOpensAt) ? { ...source.biddingOpensAt } : {},
   }
 }
 
-function readStorage() {
-  try {
-    return parseSession(sessionStorage.getItem(sessionStorageKey))
-  } catch {
-    return { bids: [], biddingOpensAt: {} }
-  }
-}
-
-function writeStorage(next: SessionState) {
-  try {
-    sessionStorage.setItem(sessionStorageKey, JSON.stringify(next))
-  } catch {
-    // Ignore private-mode and quota failures. The in-memory session still works.
-  }
-}
-
-let state = readStorage()
-const listeners = new Set<() => void>()
-
-function setState(next: SessionState) {
-  state = next
-  writeStorage(state)
-  listeners.forEach((listener) => listener())
-}
-
-export function getSessionState() {
-  return state
-}
-
-export function subscribeSession(listener: () => void) {
-  listeners.add(listener)
-  return () => {
-    listeners.delete(listener)
-  }
-}
-
-export function useSession() {
-  return useSyncExternalStore(subscribeSession, getSessionState, getSessionState)
-}
-
-export function resetSession() {
-  setState({ bids: [], biddingOpensAt: {} })
-}
-
-export function placeBid(vehicleId: string, amount: number, placedAt = new Date().toISOString()) {
-  setState({
-    ...state,
-    bids: [...state.bids, { vehicleId, amount, placedAt }],
-  })
-}
-
-export function rememberBiddingOpensAt(vehicleId: string, opensAt: number) {
-  if (state.biddingOpensAt[vehicleId] != null) return
-  setState({
-    ...state,
-    biddingOpensAt: { ...state.biddingOpensAt, [vehicleId]: opensAt },
-  })
-}
+export const useSession = create<SessionStore>()(
+  persist(
+    (set, get) => ({
+      ...emptySession(),
+      placeBid: (vehicleId, amount, placedAt = new Date().toISOString()) => {
+        set({ bids: [...get().bids, { vehicleId, amount, placedAt }] })
+      },
+      rememberBiddingOpensAt: (vehicleId, opensAt) => {
+        if (get().biddingOpensAt[vehicleId] != null) return
+        set({
+          biddingOpensAt: { ...get().biddingOpensAt, [vehicleId]: opensAt },
+        })
+      },
+      resetSession: () => {
+        set(emptySession())
+      },
+    }),
+    {
+      name: sessionStorageKey,
+      storage: createJSONStorage(() => sessionStorage),
+      partialize: (state) => ({
+        bids: state.bids,
+        biddingOpensAt: state.biddingOpensAt,
+      }),
+      merge: (persisted, current) => ({
+        ...current,
+        ...parseSession(persisted),
+      }),
+    },
+  ),
+)

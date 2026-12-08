@@ -1,11 +1,11 @@
 import { useEffect, useState } from 'react'
 import type { Vehicle } from '../types/vehicle.ts'
 import { DEMO_COUNTDOWN_MS, biddingDeadline, isAuctionLive, secondsUntilOpen } from './bids.ts'
-import { rememberBiddingOpensAt, useSession } from './session/store.ts'
+import { useSession } from './session/store.ts'
 
 export function useAuction(vehicle: Vehicle) {
-  const session = useSession()
-  const stored = session.biddingOpensAt[vehicle.id]
+  const stored = useSession((state) => state.biddingOpensAt[vehicle.id])
+  const bids = useSession((state) => state.bids)
   const [now, setNow] = useState(() => Date.now())
   const live = isAuctionLive(vehicle.auction_start, now, stored)
 
@@ -13,7 +13,7 @@ export function useAuction(vehicle: Vehicle) {
     if (stored != null) return
     const deadline = biddingDeadline(vehicle.auction_start, Date.now())
     if (deadline == null) return
-    rememberBiddingOpensAt(vehicle.id, deadline)
+    useSession.getState().rememberBiddingOpensAt(vehicle.id, deadline)
   }, [stored, vehicle.auction_start, vehicle.id])
 
   useEffect(() => {
@@ -28,5 +28,5 @@ export function useAuction(vehicle: Vehicle) {
       ? DEMO_COUNTDOWN_MS / 1000
       : secondsUntilOpen(stored, now)
 
-  return { live, secondsLeft, bids: session.bids }
+  return { live, secondsLeft, bids }
 }

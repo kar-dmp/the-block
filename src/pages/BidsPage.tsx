@@ -6,8 +6,8 @@ import { formatMoney, getVehicle } from '../util/data/vehicles.ts'
 import { useSession } from '../util/session/store.ts'
 
 export function BidsPage() {
-  const session = useSession()
-  const rows = latestBidsByVehicle(session.bids).flatMap((bid) => {
+  const bids = useSession((state) => state.bids)
+  const rows = latestBidsByVehicle(bids).flatMap((bid) => {
     const vehicle = getVehicle(bid.vehicleId)
     return vehicle ? [{ bid, vehicle }] : []
   })

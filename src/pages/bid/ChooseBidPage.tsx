@@ -21,14 +21,14 @@ function AmountRow({ label, value }: { label: string; value: string }) {
 
 export function ChooseBidPage() {
   const { vehicle } = useOutletContext<BidOutletContext>()
-  const session = useSession()
+  const bids = useSession((state) => state.bids)
   const [params] = useSearchParams()
-  const minimum = minimumBid(vehicle, session.bids)
+  const minimum = minimumBid(vehicle, bids)
   const queried = readBidAmount(params.get('amount'))
   const [amount, setAmount] = useState(() =>
     queried != null && queried >= minimum ? queried : minimum,
   )
-  const highest = highestBid(vehicle, session.bids)
+  const highest = highestBid(vehicle, bids)
 
   return (
     <Card>

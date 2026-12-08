@@ -1,25 +1,22 @@
-import { parseSession, sessionStorageKey } from './store.ts'
-import {
-  getSessionState,
-  placeBid,
-  rememberBiddingOpensAt,
-  resetSession,
-} from './store.ts'
+import { parseSession, sessionStorageKey, useSession } from './store.ts'
 
 beforeEach(() => {
-  resetSession()
+  useSession.getState().resetSession()
 })
 
 test('starts with no bids', () => {
-  expect(getSessionState()).toEqual({ bids: [], biddingOpensAt: {} })
+  const { bids, biddingOpensAt } = useSession.getState()
+  expect(bids).toEqual([])
+  expect(biddingOpensAt).toEqual({})
 })
 
 test('records bids in the order they were placed, including another bid on the same vehicle', () => {
+  const { placeBid } = useSession.getState()
   placeBid('jeep', 16000, 't1')
   placeBid('mazda', 21500, 't2')
   placeBid('jeep', 16500, 't3')
 
-  expect(getSessionState().bids).toEqual([
+  expect(useSession.getState().bids).toEqual([
     { vehicleId: 'jeep', amount: 16000, placedAt: 't1' },
     { vehicleId: 'mazda', amount: 21500, placedAt: 't2' },
     { vehicleId: 'jeep', amount: 16500, placedAt: 't3' },
@@ -27,13 +24,15 @@ test('records bids in the order they were placed, including another bid on the s
 })
 
 test('remembers when bidding opens and does not restart the countdown', () => {
+  const { rememberBiddingOpensAt } = useSession.getState()
   rememberBiddingOpensAt('mazda', 100)
   rememberBiddingOpensAt('mazda', 999)
 
-  expect(getSessionState().biddingOpensAt).toEqual({ mazda: 100 })
+  expect(useSession.getState().biddingOpensAt).toEqual({ mazda: 100 })
 })
 
 test('persists the session so a refresh keeps the bids', () => {
+  const { placeBid, rememberBiddingOpensAt } = useSession.getState()
   placeBid('jeep', 16000, 't1')
   rememberBiddingOpensAt('mazda', 100)
 

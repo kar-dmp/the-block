@@ -38,7 +38,7 @@ export function VehiclePage() {
 
 function VehicleDetail({ vehicle }: { vehicle: Vehicle }) {
   const [selection, setSelection] = useState({ id: vehicle.id, index: 0 })
-  const { bids } = useSession()
+  const bids = useSession((state) => state.bids)
   const count = bidCount(vehicle, bids)
   const hasImages = vehicle.images.length > 0
   const imageIndex =

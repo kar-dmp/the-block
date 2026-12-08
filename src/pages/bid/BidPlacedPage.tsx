@@ -11,8 +11,8 @@ import type { BidOutletContext } from './BidFlowLayout.tsx'
 
 export function BidPlacedPage() {
   const { vehicle } = useOutletContext<BidOutletContext>()
-  const session = useSession()
-  const latest = latestUserBid(session.bids, vehicle.id)
+  const bids = useSession((state) => state.bids)
+  const latest = latestUserBid(bids, vehicle.id)
 
   if (!latest) return <Navigate to={`/vehicles/${vehicle.id}`} replace />
 

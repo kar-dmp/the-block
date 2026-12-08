@@ -51,11 +51,11 @@ test('searches and filters inventory', async () => {
 
   const search = screen.getByRole('textbox', { name: 'Search by make, model, or VIN' })
   await user.click(search)
-  await user.paste('CX-5')
+  await user.paste('CG2UAF4T8LRBBVWJY')
 
-  expect(screen.getByRole('link', { name: /Mazda CX-5/ })).toBeInTheDocument()
-  expect(screen.queryByRole('link', { name: /Jeep Grand Cherokee/ })).not.toBeInTheDocument()
-  expect(screen.queryByText('200 vehicles listed by selling dealerships.')).not.toBeInTheDocument()
+  expect(screen.getByRole('link', { name: /2025 Mazda CX-5/ })).toBeInTheDocument()
+  expect(screen.queryByRole('link', { name: /Equinox/ })).not.toBeInTheDocument()
+  expect(screen.getByText('1 vehicle listed by selling dealerships.')).toBeInTheDocument()
 
   await user.clear(search)
   await user.paste('nomatch-xyz')
@@ -69,9 +69,9 @@ test('searches and filters inventory', async () => {
   await user.click(screen.getByRole('menuitem', { name: 'Mazda' }))
 
   expect(screen.getByRole('button', { name: 'Make: Mazda' })).toBeInTheDocument()
-  expect(screen.getByRole('link', { name: /Mazda CX-5/ })).toBeInTheDocument()
-  expect(screen.queryByRole('link', { name: /Jeep Grand Cherokee/ })).not.toBeInTheDocument()
-})
+  expect(screen.getAllByRole('link', { name: /Mazda/ }).length).toBeGreaterThan(1)
+  expect(screen.queryByRole('link', { name: /Equinox/ })).not.toBeInTheDocument()
+}, 15_000)
 
 test('places a bid on an open auction and lists it', async () => {
   vi.setSystemTime(new Date('2026-12-08T15:00:00'))

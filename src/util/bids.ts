@@ -2,7 +2,6 @@ import type { Vehicle } from '../types/vehicle.ts'
 import type { PlacedBid } from './session/store.ts'
 
 export const BID_STEP = 500
-export const DEMO_COUNTDOWN_MS = 15_000
 
 export type PricedVehicle = Pick<
   Vehicle,
@@ -84,19 +83,30 @@ export function isBelowReserve(vehicle: PricedVehicle, amount: number) {
   return vehicle.reserve_price != null && amount < vehicle.reserve_price
 }
 
-export function isAuctionLive(auctionStart: string, now: number, stored?: number) {
+export function isAuctionLive(auctionStart: string, now: number) {
   const start = new Date(auctionStart).getTime()
   if (Number.isNaN(start)) return false
-  if (start <= now) return true
-  return stored != null && now >= stored
+  return start <= now
 }
 
-export function biddingDeadline(auctionStart: string, now: number, stored?: number) {
+export function timeUntilStart(auctionStart: string, now: number) {
   const start = new Date(auctionStart).getTime()
-  if (Number.isNaN(start) || start <= now) return null
-  return stored ?? now + DEMO_COUNTDOWN_MS
+  if (Number.isNaN(start)) return 0
+  return Math.max(0, start - now)
 }
 
-export function secondsUntilOpen(opensAt: number, now: number) {
-  return Math.max(0, Math.ceil((opensAt - now) / 1000))
+export function formatCountdown(ms: number) {
+  const totalSeconds = Math.max(0, Math.ceil(ms / 1000))
+  const days = Math.floor(totalSeconds / 86_400)
+  const hours = Math.floor((totalSeconds % 86_400) / 3_600)
+  const minutes = Math.floor((totalSeconds % 3_600) / 60)
+  const seconds = totalSeconds % 60
+  const unit = (count: number, word: string) => `${count} ${word}${count === 1 ? '' : 's'}`
+
+  if (days > 0) return hours > 0 ? `${unit(days, 'day')} ${unit(hours, 'hour')}` : unit(days, 'day')
+  if (hours > 0) return minutes > 0 ? `${unit(hours, 'hour')} ${unit(minutes, 'minute')}` : unit(hours, 'hour')
+  if (minutes > 0) {
+    return seconds > 0 ? `${unit(minutes, 'minute')} ${unit(seconds, 'second')}` : unit(minutes, 'minute')
+  }
+  return unit(seconds, 'second')
 }

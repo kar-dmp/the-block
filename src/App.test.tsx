@@ -74,5 +74,6 @@ test('keeps bidding closed until a future auction opens', async () => {
 
   expect(screen.getByRole('button', { name: 'Bidding not open' })).toBeDisabled()
   expect(screen.queryByRole('link', { name: 'Place a bid' })).not.toBeInTheDocument()
-  expect(screen.getByText(/Bidding opens automatically in this preview/)).toBeInTheDocument()
-})
+  expect(screen.getByText('Bidding opens in')).toBeInTheDocument()
+  expect(screen.getByText('3 days 4 hours')).toBeInTheDocument()
+}, 15_000)

@@ -1,22 +1,18 @@
 import { useState } from 'react'
+import PlaceOutlinedIcon from '@mui/icons-material/PlaceOutlined'
+import StorefrontOutlinedIcon from '@mui/icons-material/StorefrontOutlined'
 import Box from '@mui/material/Box'
+import Card from '@mui/material/Card'
+import CardContent from '@mui/material/CardContent'
 import Typography from '@mui/material/Typography'
 import { Link, useParams } from 'react-router'
 import { AuctionPanel } from '../components/AuctionPanel.tsx'
-import { VehicleCardFact, VehicleCardMedia, VehicleCardSummary } from '../components/VehicleCard/index.ts'
+import { ConditionReport } from '../components/ConditionReport.tsx'
+import { VehicleSpecifications } from '../components/VehicleSpecifications.tsx'
+import { VehicleCardMedia, VehicleCardSummary } from '../components/VehicleCard/index.ts'
 import type { Vehicle } from '../types/vehicle.ts'
-import { bidCount } from '../util/bids.ts'
-import { formatMoney, getVehicle } from '../util/data/vehicles.ts'
-import { formatAuctionDate } from '../util/formatAuctionDate.ts'
-import { moneyOr } from '../util/moneyOr.ts'
-import { useSession } from '../util/session/store.ts'
-import { formatLocation, formatOdometer } from '../util/vehicleDisplay.ts'
-
-const factGrid = {
-  display: 'grid',
-  gap: 1.5,
-  gridTemplateColumns: { xs: '1fr', sm: '1fr 1fr', md: '1fr 1fr 1fr' },
-} as const
+import { getVehicle } from '../util/data/vehicles.ts'
+import { formatLocation } from '../util/vehicleDisplay.ts'
 
 export function VehicleDetailsPage() {
   const { id } = useParams()
@@ -36,10 +32,34 @@ export function VehicleDetailsPage() {
   return <VehicleDetail vehicle={vehicle} />
 }
 
+function Dealership({ vehicle }: { vehicle: Vehicle }) {
+  return (
+    <Card>
+      <CardContent sx={{ display: 'grid', gap: 1 }}>
+        <Box sx={{ display: 'flex', alignItems: 'flex-start', gap: 1 }}>
+          <StorefrontOutlinedIcon sx={{ fontSize: 18, color: 'text.secondary', mt: 0.25 }} />
+          <Box>
+            <Typography variant="body2" color="text.secondary">
+              Selling dealership
+            </Typography>
+            <Typography sx={{ fontWeight: 700 }}>{vehicle.selling_dealership}</Typography>
+          </Box>
+        </Box>
+        <Typography
+          variant="body2"
+          color="text.secondary"
+          sx={{ display: 'flex', alignItems: 'center', gap: 0.75 }}
+        >
+          <PlaceOutlinedIcon sx={{ fontSize: 16 }} />
+          {formatLocation(vehicle)}
+        </Typography>
+      </CardContent>
+    </Card>
+  )
+}
+
 function VehicleDetail({ vehicle }: { vehicle: Vehicle }) {
   const [selection, setSelection] = useState({ id: vehicle.id, index: 0 })
-  const bids = useSession((state) => state.bids)
-  const count = bidCount(vehicle, bids)
   const hasImages = vehicle.images.length > 0
   const imageIndex =
     selection.id === vehicle.id && hasImages
@@ -51,104 +71,85 @@ function VehicleDetail({ vehicle }: { vehicle: Vehicle }) {
       <p>
         <Link to="/">Back to inventory</Link>
       </p>
-      <Box component="article" sx={{ display: 'grid', gap: 3 }}>
-        <Box>
-          <VehicleCardMedia vehicle={vehicle} layout="detail" imageIndex={imageIndex} />
-          {hasImages ? (
-            <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 1, mt: 1 }}>
-              {vehicle.images.map((src, index) => (
-                <Box
-                  key={`${src}-${index}`}
-                  component="button"
-                  type="button"
-                  aria-label={`Photo ${index + 1}`}
-                  aria-pressed={index === imageIndex}
-                  onClick={() => setSelection({ id: vehicle.id, index })}
-                  sx={{
-                    p: 0,
-                    border: 2,
-                    borderColor: index === imageIndex ? 'primary.main' : 'transparent',
-                    borderRadius: 1,
-                    overflow: 'hidden',
-                    cursor: 'pointer',
-                    bgcolor: 'transparent',
-                    lineHeight: 0,
-                  }}
-                >
-                  <VehicleCardMedia vehicle={vehicle} layout="thumb" imageIndex={index} />
-                </Box>
-              ))}
-            </Box>
-          ) : null}
-        </Box>
-
+      <Box component="article" sx={{ display: 'grid', gap: 2, mt: 2 }}>
+        <VehicleCardSummary
+          vehicle={vehicle}
+          component="h1"
+          variant="h1"
+          linked={false}
+          includeTrim={false}
+        />
         <Box
           sx={{
-            display: 'flex',
-            justifyContent: 'space-between',
-            alignItems: 'flex-start',
+            display: 'grid',
             gap: 2,
-            flexWrap: 'wrap',
+            alignItems: 'start',
+            gridTemplateColumns: { xs: '1fr', md: 'minmax(0, 1fr) 320px' },
           }}
         >
           <Box>
-            <VehicleCardSummary
-              vehicle={vehicle}
-              component="h1"
-              variant="h1"
-              linked={false}
-              includeTrim={false}
-            />
-            <Typography color="text.secondary">
-              {vehicle.trim} · Lot {vehicle.lot} · {vehicle.selling_dealership}
-            </Typography>
-          </Box>
-          <AuctionPanel vehicle={vehicle} />
-        </Box>
-
-        <Box sx={factGrid}>
-          <VehicleCardFact label="VIN" value={vehicle.vin} />
-          <VehicleCardFact label="Body style" value={vehicle.body_style} />
-          <VehicleCardFact label="Exterior" value={vehicle.exterior_color} />
-          <VehicleCardFact label="Interior" value={vehicle.interior_color} />
-          <VehicleCardFact label="Engine" value={vehicle.engine} />
-          <VehicleCardFact label="Transmission" value={vehicle.transmission} />
-          <VehicleCardFact label="Drivetrain" value={vehicle.drivetrain} />
-          <VehicleCardFact label="Fuel" value={vehicle.fuel_type} />
-          <VehicleCardFact label="Odometer" value={formatOdometer(vehicle)} />
-          <VehicleCardFact label="Condition" value={String(vehicle.condition_grade)} />
-          <VehicleCardFact label="Title" value={vehicle.title_status} />
-          <Box sx={{ gridColumn: '1 / -1' }}>
-            <VehicleCardFact label="Condition report" value={vehicle.condition_report} />
-          </Box>
-          <Box sx={{ gridColumn: '1 / -1' }}>
-            <Typography variant="body2" color="text.secondary">
-              Damage
-            </Typography>
-            {vehicle.damage_notes.length === 0 ? (
-              <Typography variant="body2">None reported</Typography>
-            ) : (
-              <Box component="ul" sx={{ m: 0, pl: 2.5 }}>
-                {vehicle.damage_notes.map((note, index) => (
-                  <Typography component="li" key={`${note}-${index}`} variant="body2">
-                    {note}
-                  </Typography>
+            <Box sx={{ position: 'relative' }}>
+              <VehicleCardMedia vehicle={vehicle} layout="detail" imageIndex={imageIndex} />
+              {hasImages ? (
+                <Typography
+                  variant="body2"
+                  sx={{
+                    position: 'absolute',
+                    top: 12,
+                    left: 12,
+                    px: 1,
+                    py: 0.25,
+                    borderRadius: 999,
+                    bgcolor: 'background.paper',
+                    fontWeight: 600,
+                  }}
+                >
+                  {vehicle.images.length} photos
+                </Typography>
+              ) : null}
+            </Box>
+            {hasImages ? (
+              <Box
+                sx={{
+                  display: 'grid',
+                  gap: 1,
+                  mt: 1,
+                  gridTemplateColumns: `repeat(${Math.min(vehicle.images.length, 4)}, minmax(0, 1fr))`,
+                }}
+              >
+                {vehicle.images.map((src, index) => (
+                  <Box
+                    key={`${src}-${index}`}
+                    component="button"
+                    type="button"
+                    aria-label={`Photo ${index + 1}`}
+                    aria-pressed={index === imageIndex}
+                    onClick={() => setSelection({ id: vehicle.id, index })}
+                    sx={{
+                      p: 0,
+                      border: 2,
+                      borderColor: index === imageIndex ? 'primary.main' : 'transparent',
+                      borderRadius: 1,
+                      overflow: 'hidden',
+                      cursor: 'pointer',
+                      bgcolor: 'transparent',
+                      lineHeight: 0,
+                    }}
+                  >
+                    <VehicleCardMedia vehicle={vehicle} layout="thumb" imageIndex={index} />
+                  </Box>
                 ))}
               </Box>
-            )}
+            ) : null}
           </Box>
-        </Box>
 
-        <Box sx={factGrid}>
-          <VehicleCardFact label="Location" value={formatLocation(vehicle)} />
-          <VehicleCardFact
-            label="Auction"
-            value={formatAuctionDate(vehicle.auction_start)}
-          />
-          <VehicleCardFact label="Starting bid" value={formatMoney(vehicle.starting_bid)} />
-          <VehicleCardFact label="Reserve" value={moneyOr(vehicle.reserve_price)} />
-          <VehicleCardFact label="Buy now" value={moneyOr(vehicle.buy_now_price)} />
-          <VehicleCardFact label="Bids" value={String(count)} />
+          <Box sx={{ display: 'grid', gap: 2, alignContent: 'start' }}>
+            <AuctionPanel vehicle={vehicle} />
+            <Dealership vehicle={vehicle} />
+          </Box>
+
+          <VehicleSpecifications vehicle={vehicle} />
+          <ConditionReport vehicle={vehicle} />
         </Box>
       </Box>
     </>

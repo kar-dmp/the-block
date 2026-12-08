@@ -1,12 +1,11 @@
 import {
   BID_STEP,
-  DEMO_COUNTDOWN_MS,
   adjustBid,
   bidCount,
-  biddingDeadline,
   canPlaceBid,
   highestBid,
   currentBids,
+  formatCountdown,
   isAuctionLive,
   isBelowReserve,
   minimumBid,
@@ -82,15 +81,14 @@ test('steps the amount without going below the minimum', () => {
   expect(adjustBid(16000, 16000, 1)).toBe(16500)
 })
 
-test('opens a past auction immediately and a future auction after the demo countdown', () => {
+test('is live only after the auction start in the data', () => {
   expect(isAuctionLive('2026-12-06T17:00:00', now)).toBe(true)
-  expect(biddingDeadline('2026-12-06T17:00:00', now)).toBeNull()
-
   expect(isAuctionLive('2026-12-11T19:00:00', now)).toBe(false)
-  expect(biddingDeadline('2026-12-11T19:00:00', now)).toBe(now + DEMO_COUNTDOWN_MS)
-  expect(isAuctionLive('2026-12-11T19:00:00', now, now + DEMO_COUNTDOWN_MS)).toBe(false)
-  expect(isAuctionLive('2026-12-11T19:00:00', now + DEMO_COUNTDOWN_MS, now + DEMO_COUNTDOWN_MS)).toBe(
-    true,
-  )
-  expect(biddingDeadline('2026-12-11T19:00:00', now, now + 5_000)).toBe(now + 5_000)
+  expect(isAuctionLive('not-a-date', now)).toBe(false)
+})
+
+test('counts down to the scheduled start', () => {
+  expect(formatCountdown(3 * 86_400_000 + 4 * 3_600_000)).toBe('3 days 4 hours')
+  expect(formatCountdown(90_000)).toBe('1 minute 30 seconds')
+  expect(formatCountdown(1_000)).toBe('1 second')
 })

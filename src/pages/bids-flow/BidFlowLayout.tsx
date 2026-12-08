@@ -62,7 +62,7 @@ function BidFlow({
   step: number
   amount: string | null
 }) {
-  const { live, secondsLeft } = useAuction(vehicle)
+  const { live, remainingMs } = useAuction(vehicle)
   const current = steps[step] ?? steps[0]
   const backTo =
     step === 1
@@ -96,7 +96,7 @@ function BidFlow({
         }}
       >
         <Box>
-          {live ? <Outlet context={{ vehicle } satisfies BidOutletContext} /> : <AuctionClosed secondsLeft={secondsLeft} />}
+          {live ? <Outlet context={{ vehicle } satisfies BidOutletContext} /> : <AuctionClosed remainingMs={remainingMs} />}
         </Box>
         <BidSummary vehicle={vehicle} live={live} />
       </Box>

@@ -9,12 +9,10 @@ export type PlacedBid = {
 
 export type SessionData = {
   bids: PlacedBid[]
-  biddingOpensAt: Record<string, number>
 }
 
 type SessionStore = SessionData & {
   placeBid: (vehicleId: string, amount: number, placedAt?: string) => void
-  rememberBiddingOpensAt: (vehicleId: string, opensAt: number) => void
   resetSession: () => void
 }
 
@@ -22,7 +20,6 @@ export const sessionStorageKey = 'the-block.session'
 
 const emptySession = (): SessionData => ({
   bids: [],
-  biddingOpensAt: {},
 })
 
 function isPlacedBid(value: unknown): value is PlacedBid {
@@ -33,11 +30,6 @@ function isPlacedBid(value: unknown): value is PlacedBid {
     typeof bid.amount === 'number' &&
     typeof bid.placedAt === 'string'
   )
-}
-
-function isOpensMap(value: unknown): value is Record<string, number> {
-  if (!value || typeof value !== 'object') return false
-  return Object.values(value).every((opensAt) => typeof opensAt === 'number')
 }
 
 export function parseSession(raw: unknown): SessionData {
@@ -61,7 +53,6 @@ export function parseSession(raw: unknown): SessionData {
 
   return {
     bids: Array.isArray(source.bids) ? source.bids.filter(isPlacedBid) : [],
-    biddingOpensAt: isOpensMap(source.biddingOpensAt) ? { ...source.biddingOpensAt } : {},
   }
 }
 
@@ -72,12 +63,6 @@ export const useSession = create<SessionStore>()(
       placeBid: (vehicleId, amount, placedAt = new Date().toISOString()) => {
         set({ bids: [...get().bids, { vehicleId, amount, placedAt }] })
       },
-      rememberBiddingOpensAt: (vehicleId, opensAt) => {
-        if (get().biddingOpensAt[vehicleId] != null) return
-        set({
-          biddingOpensAt: { ...get().biddingOpensAt, [vehicleId]: opensAt },
-        })
-      },
       resetSession: () => {
         set(emptySession())
       },
@@ -87,7 +72,6 @@ export const useSession = create<SessionStore>()(
       storage: createJSONStorage(() => sessionStorage),
       partialize: (state) => ({
         bids: state.bids,
-        biddingOpensAt: state.biddingOpensAt,
       }),
       merge: (persisted, current) => ({
         ...current,

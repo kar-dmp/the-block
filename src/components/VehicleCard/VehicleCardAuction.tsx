@@ -17,8 +17,7 @@ export function VehicleCardAuction({
   children: ReactNode
 }) {
   const bids = useSession((state) => state.bids)
-  const opensAt = useSession((state) => state.biddingOpensAt[vehicle.id])
-  const live = isAuctionLive(vehicle.auction_start, Date.now(), opensAt)
+  const live = isAuctionLive(vehicle.auction_start, Date.now())
   const highest = highestBid(vehicle, bids)
   const count = bidCount(vehicle, bids)
 

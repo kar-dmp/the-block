@@ -20,8 +20,8 @@ const frames = {
     position: 'relative',
     overflow: 'hidden',
   },
-  detail: { width: '100%', aspectRatio: '4 / 3' },
-  thumb: { width: 96, aspectRatio: '4 / 3', display: 'block' },
+  detail: { width: '100%', aspectRatio: '16 / 10', borderRadius: 2 },
+  thumb: { width: '100%', aspectRatio: '4 / 3', display: 'block' },
 } as const
 
 const listImage = {
